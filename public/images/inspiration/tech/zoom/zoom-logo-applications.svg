@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title>Zoom logo applications mockups</title>
+  <desc>A set of four original UI mockups showing a Zoom-inspired camera token across desktop meetings, mobile calls, webinar tiles, and scheduling touchpoints.</desc>
+<defs>
+  <linearGradient id="heroBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#0B5CFF"/>
+    <stop offset="100%" stop-color="#55B8FF"/>
+  </linearGradient>
+  <filter id="softShadow" x="-20%" y="-20%" width="140%" height="160%">
+    <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#7AAEFF" flood-opacity="0.22"/>
+  </filter>
+</defs>
+<rect width="1200" height="720" fill="#F6FAFF"/>
+<text x="74" y="64" fill="#12304A" font-family="Inter, Arial, Helvetica, sans-serif" font-size="34" font-weight="800">Logo applications across product touchpoints</text>
+<text x="74" y="96" fill="#6B7280" font-family="Inter, Arial, Helvetica, sans-serif" font-size="18">Original mockups focused on context, contrast, and recurring blue-white recognition.</text>
+
+<g transform="translate(74 136)">
+  <g transform="translate(0 0)">
+    <rect x="0" y="0" width="488" height="250" rx="30" fill="#FFFFFF" stroke="#D6E7FF" filter="url(#softShadow)"/>
+    <text x="28" y="36" fill="#1F2937" font-family="Inter, Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Desktop meeting layout</text>
+    <rect x="28" y="58" width="432" height="138" rx="24" fill="#DCEBFF"/>
+    <rect x="48" y="78" width="186" height="98" rx="18" fill="url(#heroBlue)"/>
+    <rect x="254" y="78" width="186" height="98" rx="18" fill="#EAF3FF"/>
+    <g><circle cx="141" cy="127" r="36.4" fill="#FFFFFF" opacity="1.0"/><rect x="126.44" y="114.0" width="44.72" height="26.0" rx="8.32" fill="#0B5CFF" opacity="1.0"/><path d="M 154.52 119.72 L 171.16 111.4 L 171.16 142.6 L 154.52 134.28 Z" fill="#0B5CFF" opacity="1.0"/></g>
+    <circle cx="307" cy="117" r="26" fill="#9FD1FF"/>
+    <circle cx="387" cy="117" r="26" fill="#9FD1FF"/>
+    <path d="M307 117 h80" stroke="#0B5CFF" stroke-width="10" stroke-linecap="round"/>
+    <rect x="28" y="210" width="96" height="18" rx="9" fill="#D9E8FF"/>
+    <rect x="136" y="210" width="62" height="18" rx="9" fill="#EAF3FF"/>
+  </g>
+
+  <g transform="translate(562 0)">
+    <rect x="0" y="0" width="488" height="250" rx="30" fill="#FFFFFF" stroke="#D6E7FF" filter="url(#softShadow)"/>
+    <text x="28" y="36" fill="#1F2937" font-family="Inter, Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Mobile call screen</text>
+    <rect x="174" y="56" width="140" height="168" rx="34" fill="#0F172A"/>
+    <rect x="186" y="68" width="116" height="144" rx="28" fill="url(#heroBlue)"/>
+    <g><circle cx="244" cy="124" r="40.599999999999994" fill="#FFFFFF" opacity="1.0"/><rect x="227.76" y="109.5" width="49.879999999999995" height="28.999999999999996" rx="9.28" fill="#0B5CFF" opacity="1.0"/><path d="M 259.08 115.88 L 277.64 106.6 L 277.64 141.4 L 259.08 132.12 Z" fill="#0B5CFF" opacity="1.0"/></g>
+    <rect x="225" y="182" width="38" height="8" rx="4" fill="#C4E2FF"/>
+    <circle cx="244" cy="32" r="4" fill="#94A3B8"/>
+    <circle cx="106" cy="140" r="38" fill="#EAF3FF"/>
+    <path d="M86 140 h40" stroke="#0B5CFF" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="382" cy="140" r="38" fill="#EAF3FF"/>
+    <path d="M362 140 h40" stroke="#55B8FF" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(0 286)">
+    <rect x="0" y="0" width="488" height="250" rx="30" fill="#FFFFFF" stroke="#D6E7FF" filter="url(#softShadow)"/>
+    <text x="28" y="36" fill="#1F2937" font-family="Inter, Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Webinar / event tile</text>
+    <rect x="28" y="60" width="432" height="144" rx="26" fill="#EAF3FF"/>
+    <rect x="48" y="82" width="120" height="100" rx="24" fill="url(#heroBlue)"/>
+    <g><rect x="94.56" y="120.0" width="41.28" height="24.0" rx="7.68" fill="#FFFFFF" opacity="1.0"/><path d="M 120.48 125.28 L 135.84 117.6 L 135.84 146.4 L 120.48 138.72 Z" fill="#FFFFFF" opacity="1.0"/></g>
+    <rect x="192" y="92" width="194" height="18" rx="9" fill="#BDD9FF"/>
+    <rect x="192" y="122" width="224" height="12" rx="6" fill="#D6E7FF"/>
+    <rect x="192" y="146" width="184" height="12" rx="6" fill="#D6E7FF"/>
+    <rect x="192" y="176" width="100" height="18" rx="9" fill="#0B5CFF"/>
+    <rect x="28" y="218" width="84" height="14" rx="7" fill="#D9E8FF"/>
+  </g>
+
+  <g transform="translate(562 286)">
+    <rect x="0" y="0" width="488" height="250" rx="30" fill="#FFFFFF" stroke="#D6E7FF" filter="url(#softShadow)"/>
+    <text x="28" y="36" fill="#1F2937" font-family="Inter, Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Scheduling and brand touchpoint</text>
+    <rect x="28" y="60" width="432" height="144" rx="26" fill="#F8FBFF" stroke="#DCEBFF"/>
+    <rect x="48" y="78" width="110" height="110" rx="28" fill="#0B5CFF"/>
+    <g><rect x="87.32" y="119.0" width="48.160000000000004" height="28.000000000000004" rx="8.96" fill="#FFFFFF" opacity="1.0"/><path d="M 117.56 125.16 L 135.48000000000002 116.2 L 135.48000000000002 149.8 L 117.56 140.84 Z" fill="#FFFFFF" opacity="1.0"/></g>
+    <text x="188" y="108" fill="#12304A" font-family="Inter, Arial, Helvetica, sans-serif" font-size="24" font-weight="800">Design review meeting</text>
+    <text x="188" y="138" fill="#6B7280" font-family="Inter, Arial, Helvetica, sans-serif" font-size="16">Tuesday · 10:00 AM · Product team</text>
+    <rect x="188" y="160" width="110" height="24" rx="12" fill="#EAF3FF"/>
+    <text x="208" y="177" fill="#0B5CFF" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Join with video</text>
+    <circle cx="412" cy="96" r="16" fill="#DCEBFF"/>
+    <circle cx="412" cy="136" r="16" fill="#DCEBFF"/>
+    <circle cx="412" cy="176" r="16" fill="#DCEBFF"/>
+    <rect x="28" y="218" width="120" height="14" rx="7" fill="#D9E8FF"/>
+  </g>
+</g>
+</svg>

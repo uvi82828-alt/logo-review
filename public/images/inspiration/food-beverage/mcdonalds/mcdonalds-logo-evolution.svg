@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 600" width="2400" height="600">
+  <defs>
+    <linearGradient id="archGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD54F"/>
+      <stop offset="100%" style="stop-color:#FFC72C"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="2400" height="600" fill="#ffffff"/>
+  
+  <!-- Timeline base -->
+  <line x1="100" y1="550" x2="2300" y2="550" stroke="#e0e0e0" stroke-width="3"/>
+  
+  <!-- 1940s - Speedee Mascot -->
+  <g transform="translate(200, 50)">
+    <!-- Speedee simplified representation -->
+    <circle cx="150" cy="200" r="80" fill="#DA291C" opacity="0.8"/>
+    <circle cx="130" cy="180" r="15" fill="#ffffff"/>
+    <circle cx="170" cy="180" r="15" fill="#ffffff"/>
+    <path d="M 120 220 Q 150 250 180 220" stroke="#ffffff" stroke-width="4" fill="none"/>
+    <!-- Chef hat suggestion -->
+    <rect x="100" y="100" width="100" height="60" rx="10" fill="#ffffff" opacity="0.9"/>
+    
+    <!-- Era label -->
+    <text x="150" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#333">1940s</text>
+    <text x="150" y="380" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#666">Speedee Mascot</text>
+    
+    <!-- Timeline marker -->
+    <circle cx="150" cy="550" r="8" fill="#DA291C"/>
+  </g>
+  
+  <!-- 1960s - Double Arches -->
+  <g transform="translate(900, 50)">
+    <!-- Double arches representation -->
+    <path d="M 50 350 Q 50 150 100 80 Q 120 50 150 50 Q 180 50 200 80 Q 250 150 250 350"
+          fill="url(#archGrad)" stroke="#FFC72C" stroke-width="3"/>
+    <path d="M 250 350 Q 250 150 300 80 Q 320 50 350 50 Q 380 50 400 80 Q 450 150 450 350"
+          fill="url(#archGrad)" stroke="#FFC72C" stroke-width="3"/>
+    
+    <!-- Era label -->
+    <text x="250" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#333">1960s</text>
+    <text x="250" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#666">Double Arches</text>
+    
+    <!-- Timeline marker -->
+    <circle cx="250" cy="550" r="8" fill="#FFC72C"/>
+  </g>
+  
+  <!-- Present - Simplified M -->
+  <g transform="translate(1600, 50)">
+    <!-- Simplified M arch -->
+    <path d="M 100 350 
+             Q 100 200 120 100
+             Q 130 50 160 50
+             Q 190 50 210 100
+             Q 250 200 250 350"
+          fill="url(#archGrad)" stroke="#FFC72C" stroke-width="3"/>
+    <path d="M 250 350 
+             Q 250 200 280 100
+             Q 300 50 340 50
+             Q 380 50 400 100
+             Q 440 200 440 350"
+          fill="url(#archGrad)" stroke="#FFC72C" stroke-width="3"/>
+    
+    <!-- Era label -->
+    <text x="270" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#333">Present</text>
+    <text x="270" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#666">Golden Arches</text>
+    
+    <!-- Timeline marker -->
+    <circle cx="270" cy="550" r="8" fill="#FFC72C"/>
+  </g>
+  
+  <!-- Arrows between stages -->
+  <path d="M 420 300 L 800 300" stroke="#999" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrowhead)"/>
+  <path d="M 1120 300 L 1500 300" stroke="#999" stroke-width="2" stroke-dasharray="5,5"/>
+  
+  <!-- Title -->
+  <text x="1200" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#333">
+    McDonald's Logo Evolution
+  </text>
+</svg>

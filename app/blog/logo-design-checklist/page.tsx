@@ -1,0 +1,89 @@
+import type { Metadata } from 'next';
+import Image from 'next/image';
+import Link from 'next/link';
+import { Header } from '@/components/header';
+import { Footer } from '@/components/footer';
+
+const canonical = 'https://logoreview.org/blog/logo-design-checklist';
+const title = 'Logo Design Checklist: 15 Checks for Logo Review | Guide';
+const description = 'Use this logo design checklist to review clarity, contrast, scalability, and fit before launch. Apply the checks, then try the Logo Review Tool today.';
+const heroImage = '/images/blog/logo-checklist/brand-application-checklist.png';
+const contrastImage = '/images/blog/logo-checklist/contrast-background-check.png';
+
+export const metadata: Metadata = {
+  title: { absolute: title },
+  description,
+  keywords: ['logo design checklist', 'logo review checklist', 'logo evaluation', 'logo critique', 'logo review tool'],
+  alternates: { canonical },
+  openGraph: { type: 'article', url: canonical, title, description, images: [{ url: heroImage, width: 1265, height: 1413, alt: 'Logo Review Tool showing a structured logo analysis report for reviewing an existing logo' }] },
+  twitter: { card: 'summary_large_image', title, description, images: [heroImage] },
+};
+
+type Block = { kind: 'p' | 'h2' | 'h3'; text: string };
+const blocks: Block[] = [
+  { kind: 'p', text: 'A logo can look polished in a presentation and still struggle in the places your brand is actually seen: a browser tab, a mobile header, a dark interface, a social avatar, or a crowded competitor page. If you are deciding whether to keep, refine, or replace an existing logo, use evidence before personal preference.' },
+  { kind: 'p', text: 'This logo design checklist gives founders, brand leads, and designers a repeatable review process. It is for judging an existing mark, not browsing inspiration or diagnosing a single sample case. Work through the checks in order, record what fails, and separate production fixes from deeper identity questions.' },
+  { kind: 'h2', text: 'Before you start: define the job of the logo' },
+  { kind: 'p', text: 'Write down where the logo must work, who needs to recognise it, and what decision you are making. Are you checking a new identity before launch, reviewing a refresh, or trying to make an inherited logo easier to use? Collect the actual files and contexts: the vector master, exports, website header, favicon, social profile, pitch deck, packaging, signage, or product interface.' },
+  { kind: 'p', text: 'Do not treat every observation as equally important. A missing dark-background version is a practical system problem. A mark that consistently resembles a direct competitor may be a strategic concern. The [logo evaluation criteria](/evaluation-criteria) page explains the broader dimensions behind a structured review.' },
+  { kind: 'h2', text: 'The 15-item logo design checklist' },
+  { kind: 'h3', text: '1. Confirm the logo has one clear first read' },
+  { kind: 'p', text: 'View the mark for a few seconds, then describe what your eye notices first. The symbol, wordmark, and supporting detail should not compete equally for attention. A clear silhouette and deliberate hierarchy make the logo easier to recognise without requiring an explanation.' },
+  { kind: 'h3', text: '2. Check relevance without forcing a literal symbol' },
+  { kind: 'p', text: 'Ask whether the logo feels appropriate for the brand’s category, audience, and role. It does not need to draw the product literally. A simple mark can be relevant through tone, proportion, or a distinctive visual idea. Avoid rewarding obvious symbolism if it makes the logo generic.' },
+  { kind: 'h3', text: '3. Test recognition in black and white' },
+  { kind: 'p', text: 'Remove colour and inspect the shape, wordmark, and spacing. If the logo becomes unrecognisable, colour may be carrying too much of the identity. A monochrome version is also useful for invoices, stamps, documents, and production environments where full colour is unavailable.' },
+  { kind: 'h3', text: '4. Compare it with real competitors' },
+  { kind: 'p', text: 'Place the logo beside five to ten direct competitors at the same scale. Hide the names if possible. Look for category conventions that make the set blur together, such as identical gradients, familiar swooshes, or interchangeable monograms. Distinctiveness is not novelty for its own sake; it is a recognisable feature used consistently.' },
+  { kind: 'h3', text: '5. Inspect the silhouette at small sizes' },
+  { kind: 'p', text: 'Preview the mark at the sizes your business actually uses, including a favicon, app icon, mobile header, and social avatar. Thin strokes can disappear, counters can close, and separate shapes can merge. Decide whether the core form remains readable or needs a simplified small-size variant.' },
+  { kind: 'h3', text: '6. Test the full lockup and icon separately' },
+  { kind: 'p', text: 'Review the complete symbol-and-wordmark lockup, then review the icon alone. The lockup may work on a website while the icon fails as a profile image. Conversely, a strong icon may need a better relationship with the wordmark. Record which version is intended for each context.' },
+  { kind: 'h3', text: '7. Check spacing and optical balance' },
+  { kind: 'p', text: 'Look at the gap between symbol and wordmark, letter spacing, clear space, and the visual weight of each part. Equal mathematical spacing is not always equal optical spacing. Flip the logo horizontally or reduce it dramatically to reveal tangencies, awkward gaps, or an oversized symbol.' },
+  { kind: 'h3', text: '8. Review typography as part of the identity' },
+  { kind: 'p', text: 'Inspect typeface choice, weight, case, alignment, and distinctive letterforms. Ask whether the typography supports the brand’s audience and job without relying on trend language. For a wordmark, small adjustments to spacing or proportions may solve the problem without replacing the entire identity.' },
+  { kind: 'h3', text: '9. Test contrast on real backgrounds' },
+  { kind: 'p', text: 'Place the logo on white, near-black, brand-colour panels, and image backgrounds that appear in normal use. The mark should remain visible without a designer improvising a shadow or container every time. For supporting interface text and controls, use the [W3C Web Content Accessibility Guidelines](https://www.w3.org/WAI/standards-guidelines/wcag/) as the authoritative reference.' },
+  { kind: 'h3', text: '10. Check colour behaviour and colour-vision differences' },
+  { kind: 'p', text: 'Review the palette in full colour, grayscale, and common colour-vision simulations. Note whether two close colours become difficult to separate or whether a meaningful part of the mark disappears. Logos have specific treatment in accessibility standards, but the surrounding brand system still needs readable text and usable interfaces.' },
+  { kind: 'h3', text: '11. Verify file quality and export readiness' },
+  { kind: 'p', text: 'Confirm that an editable vector master exists and that exports are available in the formats your team needs. Check transparent, light-background, dark-background, one-colour, and raster versions. A good design can become unusable when the only available file is a small compressed image.' },
+  { kind: 'h3', text: '12. Place it in everyday brand situations' },
+  { kind: 'p', text: 'Test the logo in a product navigation bar, email signature, invoice, presentation slide, social profile, printed document, and any physical application that matters. Review the actual layout, not an isolated artboard. Note where the logo feels cramped, too quiet, or difficult to align.' },
+  { kind: 'h3', text: '13. Check whether the system can grow' },
+  { kind: 'p', text: 'Consider likely extensions: new products, sub-brands, languages, campaigns, or markets. Does the logo have a clear relationship between master brand and product name? A mark does not need to predict every future use, but it should not make normal expansion unnecessarily confusing.' },
+  { kind: 'h3', text: '14. Separate visual fixes from strategic problems' },
+  { kind: 'p', text: 'Classify each issue as production, system, visual, or strategic. Missing variants and inconsistent spacing are often fixable. A mark that attracts the wrong audience, resembles a competitor too closely, or represents an outdated business direction may require a broader identity discussion.' },
+  { kind: 'h3', text: '15. Record the next action and owner' },
+  { kind: 'p', text: 'Turn observations into decisions. For every issue, write what to change, why it matters, who owns it, and where the result must be checked. Choose the highest-impact next step rather than trying to perfect every detail at once. A checklist is useful when it produces a clear action, not just a longer list of opinions.' },
+  { kind: 'h2', text: 'How to use the results without over-scoring' },
+  { kind: 'p', text: 'You do not need a single number to decide whether a logo is ready. First, identify failures that block recognition or use. Next, address issues that make the mark harder to distinguish or apply consistently. Finally, refine details that improve polish but do not change the logo’s basic performance.' },
+  { kind: 'p', text: 'For a worked, clearly labelled demonstration, see the [SaaS startup logo review example](/examples/saas-startup-logo-review). It shows how scalability, differentiation, and context can be discussed without presenting a sample analysis as a customer result. For another practical perspective, read [how to critique a logo](/blog/how-to-critique-a-logo) and [how to know if your logo is good](/blog/how-to-know-if-your-logo-is-good).' },
+  { kind: 'h2', text: 'Turn the checklist into a review workflow' },
+  { kind: 'p', text: 'Run the checklist with the same files, sizes, backgrounds, and applications each time. Keep screenshots or notes so your team can compare versions without relying on memory. If reviewers disagree, return to the context and the specific evidence: what was tested, where it failed, and which audience or use case is affected.' },
+  { kind: 'p', text: 'The [Logo Review Tool](/tools/logo-analysis) can help organise a structured first pass on an existing logo. Use the output as a discussion aid, then apply your own brand context and design judgement. [Try the Logo Review Tool](/tools/logo-analysis) before your next review, and use the findings to choose between a production fix, a system update, or a deeper identity conversation.' },
+];
+
+function renderInline(text: string) {
+  return text.split(/(\[[^\]]+\]\([^)]*\)|\*\*[^*]+\*\*)/g).map((part, i) => {
+    const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (match) return match[2].startsWith('http') ? <a key={i} href={match[2]} target="_blank" rel="noreferrer" className="font-medium text-solar-amber underline underline-offset-4">{match[1]}</a> : <Link key={i} href={match[2]} className="font-medium text-solar-amber underline underline-offset-4">{match[1]}</Link>;
+    const bold = part.match(/^\*\*(.+)\*\*$/);
+    return bold ? <strong key={i}>{bold[1]}</strong> : part;
+  });
+}
+
+const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, image: [`https://logoreview.org${heroImage}`, `https://logoreview.org${contrastImage}`], datePublished: '2026-10-17', dateModified: '2026-10-17', author: { '@type': 'Organization', name: 'Logo Review', url: 'https://logoreview.org' }, publisher: { '@type': 'Organization', name: 'Logo Review', url: 'https://logoreview.org' }, mainEntityOfPage: { '@type': 'WebPage', '@id': canonical }, keywords: 'logo design checklist, logo review checklist, logo evaluation, logo critique' };
+const breadcrumbSchema = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://logoreview.org/' }, { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://logoreview.org/blog' }, { '@type': 'ListItem', position: 3, name: title, item: canonical }] };
+const faqItems = [
+  { question: 'What should I check first when reviewing a logo?', answer: 'Start with the first read: view the logo briefly and describe what stands out. Then test whether the symbol, wordmark, and supporting details have a clear hierarchy before reviewing fine visual details.' },
+  { question: 'How small should I test a logo?', answer: 'Test the logo in the smallest real contexts where it will appear, such as a favicon, mobile header, app icon, and social avatar. If strokes disappear or counters close, prepare a simplified small-size variant.' },
+  { question: 'Does a good logo need to work in black and white?', answer: 'A logo should retain a recognisable structure without relying entirely on colour. Black-and-white testing also exposes weak contrast, spacing, and shape decisions that can create problems in print or limited-production contexts.' },
+  { question: 'How do I decide whether to refine or redesign a logo?', answer: 'Classify each issue as production, system, visual, or strategic. Missing exports or inconsistent spacing may need refinement, while persistent confusion with competitors or a mismatch with the business direction may justify a broader identity review.' },
+];
+const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqItems.map(({ question, answer }) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })) };
+
+export default function LogoDesignChecklistPage() {
+  return <><div className="flex min-h-screen flex-col bg-white"><Header /><main className="flex-1"><article className="mx-auto max-w-5xl px-5 pb-24 pt-8 md:px-8 md:pt-14"><nav aria-label="Breadcrumb" className="mb-8 text-sm text-muted-foreground"><Link href="/" className="hover:text-graphite-ink">Home</Link><span className="mx-2">/</span><Link href="/blog" className="hover:text-graphite-ink">Blog</Link><span className="mx-2">/</span><span>Logo Design Checklist</span></nav><header className="mb-14 rounded-3xl border border-border bg-whisper-gray/60 px-6 py-10 shadow-sm md:px-10 md:py-12"><p className="mb-4 text-sm font-semibold uppercase tracking-[0.18em] text-solar-amber">Logo Review Guide</p><h1 className="max-w-4xl text-balance text-4xl font-bold leading-[1.08] tracking-tight text-graphite-ink md:text-6xl">{title}</h1><p className="mt-6 max-w-3xl text-lg leading-8 text-muted-foreground md:text-xl">{description}</p><div className="mt-8 flex flex-wrap gap-3 text-sm text-muted-foreground"><span className="rounded-full border border-border bg-white px-4 py-2">15 practical checks</span><span className="rounded-full border border-border bg-white px-4 py-2">For founders and designers</span><span className="rounded-full border border-border bg-white px-4 py-2">Before launch</span></div></header><div className="blog-prose mx-auto max-w-3xl"><figure className="my-14 overflow-hidden rounded-2xl border border-border bg-whisper-gray shadow-sm"><Image src={heroImage} alt="Logo Review Tool showing a structured logo analysis report for reviewing an existing logo" width={1265} height={1413} className="h-auto w-full" sizes="(max-width: 768px) 100vw, 768px" priority /><figcaption className="px-5 py-3 text-sm text-muted-foreground">A structured first pass for reviewing a logo across real-world criteria.</figcaption></figure><figure className="my-14 overflow-hidden rounded-2xl border border-border bg-whisper-gray shadow-sm"><Image src={contrastImage} alt="Logo tested on white, black, blue, and photographic backgrounds for contrast" width={1536} height={1024} className="h-auto w-full" sizes="(max-width: 768px) 100vw, 768px" /><figcaption className="px-5 py-3 text-sm text-muted-foreground">Contrast testing should include the backgrounds used by the product and brand system.</figcaption></figure>{blocks.map((block, i) => block.kind === 'h2' ? <h2 key={i} className="mt-16 border-b border-border pb-3 text-2xl font-bold leading-tight tracking-tight text-graphite-ink first:mt-0 md:text-3xl">{block.text}</h2> : block.kind === 'h3' ? <h3 key={i} className="mt-10 border-l-4 border-solar-amber pl-4 text-xl font-bold leading-snug text-graphite-ink md:text-2xl">{block.text}</h3> : <p key={i} className="mt-5 text-[1.05rem] leading-8 text-graphite-ink/85">{renderInline(block.text)}</p>)}</div><section aria-labelledby="faq-heading" className="mx-auto mt-20 max-w-3xl rounded-3xl border border-border bg-whisper-gray/60 p-6 shadow-sm md:p-9"><div className="mb-7 max-w-2xl"><p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-solar-amber">Common questions</p><h2 id="faq-heading" className="m-0 text-2xl font-bold tracking-tight text-graphite-ink md:text-3xl">Logo design checklist FAQ</h2><p className="mt-3 text-muted-foreground">Practical answers for reviewing an existing logo before launch.</p></div><div className="space-y-3">{faqItems.map((item) => <details key={item.question} className="group rounded-2xl border border-border bg-white px-5 py-4 shadow-sm transition-colors open:border-solar-amber/60"><summary className="cursor-pointer list-none pr-8 font-semibold leading-6 text-graphite-ink marker:hidden">{item.question}<span aria-hidden="true" className="float-right text-xl font-normal text-solar-amber transition-transform group-open:rotate-45">+</span></summary><p className="mb-0 mt-3 max-w-3xl text-base leading-7 text-muted-foreground">{item.answer}</p></details>)}</div></section></article></main><Footer /></div><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} /></>;
+}

@@ -1,0 +1,62 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"main": "worker-entry.js",
+	"name": "logo-review",
+	"compatibility_date": "2026-07-24",
+	"account_id": "6618a19036fe38efc763ff042df29671",
+	"compatibility_flags": [
+		"nodejs_compat",
+		"global_fetch_strictly_public"
+	],
+	"assets": {
+		"directory": ".open-next/assets",
+		"binding": "ASSETS"
+	},
+	"vars": {
+		"TEST_AI_IP_ALLOWLIST": "198.2.206.81",
+		"NEXT_PRIVATE_MINIMAL_MODE": "1"
+	},
+	"services": [
+		{
+			"binding": "WORKER_SELF_REFERENCE",
+			"service": "logo-review"
+		}
+	],
+	"r2_buckets": [
+		{
+			"binding": "STORAGE",
+			"bucket_name": "logo-review-storage"
+		}
+	],
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "logo-review-db",
+			"database_id": "cbe8fa7e-ac15-4dba-b2ce-c6dc75aec65d",
+			"migrations_dir": "database/migrations"
+		}
+	],
+	"kv_namespaces": [
+		{
+			"binding": "CACHE",
+			"id": "b91d3ef3678b4c51be68132ba5056034"
+		}
+	],
+	"images": {
+		"binding": "IMAGES"
+	},
+	"durable_objects": {
+		"bindings": [
+			{ "name": "NEXT_CACHE_DO_QUEUE", "class_name": "DOQueueHandler" },
+			{ "name": "NEXT_TAG_CACHE_DO_SHARDED", "class_name": "DOShardedTagCache" },
+			{ "name": "NEXT_CACHE_DO_PURGE", "class_name": "BucketCachePurge" }
+		]
+	},
+	"migrations": [
+		{
+			"tag": "v1",
+			"existing_classes": ["DOQueueHandler", "DOShardedTagCache", "BucketCachePurge"]
+		}
+	],
+	"routes": []
+}

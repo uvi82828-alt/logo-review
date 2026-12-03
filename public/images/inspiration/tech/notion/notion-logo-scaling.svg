@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <defs>
+    <style>
+      .bg { fill: #f9fafb; }
+      .card { fill: #ffffff; stroke: #e5e7eb; stroke-width: 2; rx: 14; }
+      .lbl { fill: #9ca3af; font-family: system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 2px; }
+      .size { fill: #374151; font-family: system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 700; }
+      .px { fill: #9ca3af; font-family: system-ui, -apple-system, sans-serif; font-size: 11px; }
+      .head { fill: #111827; font-family: system-ui, -apple-system, sans-serif; font-size: 22px; font-weight: 800; letter-spacing: -0.5px; }
+      .foot { fill: #6b7280; font-family: system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; }
+      .arrow { fill: #d1d5db; font-family: system-ui, -apple-system, sans-serif; font-size: 24px; }
+      .n-white { fill: none; stroke: #ffffff; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+      .n-dark { fill: none; stroke: #111827; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="800" height="400"/>
+
+  <text class="head" x="40" y="44">Notion Logo Scaling</text>
+  <text class="lbl" x="40" y="66">THE SAME HAND-DRAWN N, ANY SIZE</text>
+
+  <!-- 1 favicon -->
+  <rect class="card" x="40" y="96" width="150" height="200"/>
+  <text class="lbl" x="58" y="122">FAVICON</text>
+  <rect x="78" y="140" width="76" height="76" rx="18" fill="#111827"/>
+  <path class="n-white" d="M 100 158 C 99 172, 100 182, 102 184 C 103 186, 106 187, 107 184 L 123 159 C 125 156, 128 159, 127 161 L 122 184 C 121 187, 125 189, 127 186 C 129 183, 129 170, 128 158" stroke-width="5"/>
+  <text class="size" x="115" y="248" text-anchor="middle">Browser tab</text>
+  <text class="px" x="115" y="268" text-anchor="middle">16 × 16 px</text>
+
+  <!-- 2 app icon -->
+  <rect class="card" x="208" y="96" width="150" height="200"/>
+  <text class="lbl" x="226" y="122">APP ICON</text>
+  <rect x="238" y="136" width="92" height="92" rx="22" fill="#111827"/>
+  <path class="n-white" d="M 262 152 C 261 170, 262 182, 264 185 C 266 188, 269 189, 270 186 L 290 153 C 292 150, 296 153, 295 156 L 288 185 C 287 188, 292 191, 294 188 C 296 185, 296 172, 295 152" stroke-width="6"/>
+  <text class="size" x="283" y="262" text-anchor="middle">Home screen</text>
+  <text class="px" x="283" y="282" text-anchor="middle">180 × 180 px</text>
+
+  <!-- arrow -->
+  <text class="arrow" x="370" y="200">→</text>
+
+  <!-- 3 product tile -->
+  <rect class="card" x="392" y="96" width="150" height="200"/>
+  <text class="lbl" x="410" y="122">PRODUCT UI</text>
+  <rect x="422" y="140" width="90" height="56" rx="14" fill="#111827"/>
+  <path class="n-white" d="M 441 150 C 440 162, 441 170, 442 172 C 443 174, 446 175, 447 173 L 462 151 C 464 149, 466 151, 466 153 L 460 172 C 459 174, 462 176, 464 174 C 466 172, 466 163, 465 150" stroke-width="5"/>
+  <text class="size" x="467" y="238" text-anchor="middle">Sidebar + workspace</text>
+  <text class="px" x="467" y="258" text-anchor="middle">32 × 32 px</text>
+
+  <!-- arrow -->
+  <text class="arrow" x="554" y="200">→</text>
+
+  <!-- 4 brand mark -->
+  <rect class="card" x="576" y="96" width="184" height="200"/>
+  <text class="lbl" x="594" y="122">BRAND MARK</text>
+  <rect x="600" y="132" width="136" height="136" rx="34" fill="#111827"/>
+  <path class="n-white" d="M 636 156 C 635 182, 636 200, 639 204 C 641 208, 645 209, 647 205 L 675 157 C 678 153, 682 157, 681 161 L 670 204 C 669 208, 674 212, 677 208 C 680 204, 680 184, 679 156" stroke-width="8"/>
+  <text class="size" x="668" y="300" text-anchor="middle">Web + press</text>
+  <text class="px" x="668" y="320" text-anchor="middle">512 × 512 px</text>
+
+  <text class="foot" x="40" y="338">The hand-drawn N stays legible from a browser tab to a billboard — one stroke, no fine detail to lose.</text>
+  <text class="foot" x="40" y="358" fill="#9ca3af" style="font-size:11px; font-weight:500;">Original editorial demonstration; simplified representation, not official artwork.</text>
+</svg>

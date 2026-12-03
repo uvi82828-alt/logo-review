@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <defs>
+    <style>
+      .label { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+      .caption { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #6b7280; }
+      .year { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; }
+    </style>
+    <!-- Circular path for UBER ring text (defined before use) -->
+    <path id="oldring" d="M 190,118 A 82,82 0 1 1 189.9,118"/>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="400" fill="#f9fafb"/>
+  
+  <!-- ============ OLD LOGO (2016-2018) ============ -->
+  <!-- Panel -->
+  <rect x="40" y="40" width="300" height="300" fill="#ffffff" stroke="#e5e7eb" stroke-width="2" rx="12"/>
+  <text x="190" y="80" class="label" fill="#9ca3af" text-anchor="middle">2016-2018 · OLD</text>
+  
+  <!-- Badge circle -->
+  <circle cx="190" cy="200" r="95" fill="#8b8f96"/>
+  <circle cx="190" cy="200" r="95" fill="none" stroke="#6e7278" stroke-width="4"/>
+  
+  <!-- Outer ring text "UBER" -->
+  <text font-family="system-ui" font-size="26" font-weight="700" fill="#f3f4f6" letter-spacing="10" text-anchor="middle">
+    <textPath href="#oldring">UBER</textPath>
+  </text>
+  
+  <!-- Inner circle with U -->
+  <circle cx="190" cy="200" r="58" fill="#5b5e63"/>
+  <text x="190" y="222" font-family="system-ui" font-size="58" font-weight="700" fill="#ffffff" text-anchor="middle">U</text>
+  
+  <!-- ============ ARROW ============ -->
+  <rect x="355" y="100" width="90" height="180" fill="none"/>
+  <text x="400" y="175" font-family="system-ui" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">2018</text>
+  <text x="400" y="193" font-family="system-ui" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">Rebrand</text>
+  <line x1="400" y1="205" x2="400" y2="255" stroke="#9ca3af" stroke-width="2"/>
+  <path d="M394 255 L400 268 L406 255 Z" fill="#9ca3af"/>
+  
+  <!-- ============ NEW LOGO (2018-present) ============ -->
+  <rect x="460" y="40" width="300" height="300" fill="#111827" rx="12"/>
+  <text x="610" y="80" class="label" fill="#9ca3af" text-anchor="middle">2018-PRESENT · NEW</text>
+  
+  <!-- Uber wordmark (Move-style geometric) -->
+  <text x="610" y="220" font-family="system-ui, 'Helvetica Neue', sans-serif" font-size="76" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="-1">Uber</text>
+  
+  <!-- Subtle underline accent -->
+  <line x1="545" y1="245" x2="675" y2="245" stroke="#ffffff" stroke-width="2" opacity="0.25"/>
+  
+  <!-- Bottom note -->
+  <text x="400" y="375" class="caption" text-anchor="middle">From icon + wordmark → Wordmark only</text>
+</svg>

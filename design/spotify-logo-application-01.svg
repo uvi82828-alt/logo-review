@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Spotify logo applications across listening devices</title>
+  <desc id="desc">An original editorial illustration showing a green sound-wave identity applied to a smartphone app, wireless headphones, a laptop Now Playing interface, and a smart speaker on a dark surface.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E130F"/>
+      <stop offset="52%" stop-color="#151A16"/>
+      <stop offset="100%" stop-color="#191414"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#1DB954" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#1DB954" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1DB954" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1F3D2A"/>
+      <stop offset="100%" stop-color="#12241A"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2C3730"/>
+      <stop offset="100%" stop-color="#161C18"/>
+    </linearGradient>
+    <linearGradient id="plinth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#232C26"/>
+      <stop offset="100%" stop-color="#10150F"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="glowsoft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <style>
+      .arc { fill: none; stroke: #FFFFFF; stroke-linecap: round; }
+      .kicker { font-family: Inter, Arial, Helvetica, sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 3.4px; fill: #7FE0A2; }
+      .head { font-family: Inter, Arial, Helvetica, sans-serif; font-size: 34px; font-weight: 800; fill: #EAF7EE; }
+      .sub { font-family: Inter, Arial, Helvetica, sans-serif; font-size: 17px; fill: #8FA79A; }
+      .cap { font-family: Inter, Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 700; fill: #CFe9D8; }
+      .capnote { font-family: Inter, Arial, Helvetica, sans-serif; font-size: 12px; fill: #7C9186; }
+      .row { fill: #4E7C5E; }
+      .rowdim { fill: #33513F; }
+      .foot { font-family: Inter, Arial, Helvetica, sans-serif; font-size: 13px; fill: #6E8479; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="700" fill="url(#bg)"/>
+  <ellipse cx="600" cy="300" rx="470" ry="300" fill="url(#glow)"/>
+  <ellipse cx="600" cy="640" rx="520" ry="60" fill="url(#plinth)"/>
+
+  <!-- header -->
+  <text class="kicker" x="72" y="66">BRAND APPLICATION</text>
+  <text class="head" x="72" y="112">One green signal, every listening moment</text>
+  <text class="sub" x="72" y="142">The same circle and three arcs travel from pocket to laptop to living room without losing recognition.</text>
+
+  <!-- ============ 1. Smartphone app ============ -->
+  <g transform="translate(78 196)" filter="url(#soft)">
+    <rect x="0" y="0" width="196" height="374" rx="30" fill="url(#metal)" stroke="#3A4740" stroke-width="3"/>
+    <rect x="12" y="14" width="172" height="346" rx="22" fill="url(#screen)"/>
+    <rect x="78" y="22" width="40" height="6" rx="3" fill="#31453A"/>
+    <!-- app mark -->
+    <circle cx="98" cy="86" r="34" fill="#1DB954"/>
+    <path class="arc" d="M 74 94 Q 98 100 122 91" stroke-width="4"/>
+    <path class="arc" d="M 75 82 Q 98 88 122 79" stroke-width="4"/>
+    <path class="arc" d="M 76 70 Q 99 75 121 67" stroke-width="4"/>
+    <!-- now playing card -->
+    <rect x="26" y="140" width="144" height="52" rx="12" fill="#1B3A28"/>
+    <rect x="36" y="150" width="32" height="32" rx="8" fill="#1DB954"/>
+    <path class="arc" d="M 44 168 Q 52 171 60 167" stroke-width="2.4"/>
+    <path class="arc" d="M 45 162 Q 52 165 60 161" stroke-width="2.4"/>
+    <path class="arc" d="M 46 156 Q 53 158 59 155" stroke-width="2.4"/>
+    <rect class="row" x="78" y="156" width="74" height="7" rx="3.5"/>
+    <rect class="rowdim" x="78" y="170" width="46" height="6" rx="3"/>
+    <!-- playlist rows -->
+    <rect class="rowdim" x="26" y="208" width="144" height="9" rx="4.5"/>
+    <rect class="rowdim" x="26" y="230" width="112" height="9" rx="4.5"/>
+    <rect class="rowdim" x="26" y="252" width="130" height="9" rx="4.5"/>
+    <rect class="rowdim" x="26" y="274" width="96" height="9" rx="4.5"/>
+    <!-- tab bar -->
+    <rect x="12" y="308" width="172" height="52" rx="20" fill="#0F1B14"/>
+    <circle cx="46" cy="334" r="12" fill="#1DB954"/>
+    <path class="arc" d="M 39 337 Q 46 340 53 336" stroke-width="2"/>
+    <path class="arc" d="M 40 331 Q 46 334 53 330" stroke-width="2"/>
+    <path class="arc" d="M 41 325 Q 47 328 52 324" stroke-width="2"/>
+    <circle cx="98" cy="334" r="7" fill="#4E7C5E"/>
+    <circle cx="150" cy="334" r="7" fill="#4E7C5E"/>
+  </g>
+  <text class="cap" x="78" y="600">01 · Mobile app icon</text>
+  <text class="capnote" x="78" y="620">The circle alone carries the brand at 48px.</text>
+
+  <!-- ============ 2. Wireless headphones ============ -->
+  <g transform="translate(310 250)" filter="url(#soft)">
+    <!-- headband -->
+    <path d="M 30 150 C 30 44, 190 44, 190 150" fill="none" stroke="#39443D" stroke-width="22" stroke-linecap="round"/>
+    <path d="M 30 150 C 30 44, 190 44, 190 150" fill="none" stroke="#1DB954" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+    <!-- ear cups -->
+    <rect x="4" y="132" width="56" height="86" rx="20" fill="url(#metal)" stroke="#3A4740" stroke-width="3"/>
+    <rect x="160" y="132" width="56" height="86" rx="20" fill="url(#metal)" stroke="#3A4740" stroke-width="3"/>
+    <circle cx="32" cy="175" r="19" fill="#12211A"/>
+    <circle cx="192" cy="175" r="19" fill="#12211A"/>
+    <circle cx="32" cy="175" r="18" fill="#1DB954"/>
+    <path class="arc" d="M 20 181 Q 32 185 44 180" stroke-width="2.6"/>
+    <path class="arc" d="M 21 173 Q 32 177 44 172" stroke-width="2.6"/>
+    <path class="arc" d="M 22 165 Q 33 168 43 164" stroke-width="2.6"/>
+    <circle cx="192" cy="175" r="18" fill="#1DB954"/>
+    <path class="arc" d="M 180 181 Q 192 185 204 180" stroke-width="2.6"/>
+    <path class="arc" d="M 181 173 Q 192 177 204 172" stroke-width="2.6"/>
+    <path class="arc" d="M 182 165 Q 193 168 203 164" stroke-width="2.6"/>
+  </g>
+  <text class="cap" x="310" y="600">02 · Headphone accent</text>
+  <text class="capnote" x="310" y="620">Green ear-cup detail frames the mark.</text>
+
+  <!-- ============ 3. Laptop Now Playing ============ -->
+  <g transform="translate(520 214)" filter="url(#soft)">
+    <rect x="0" y="0" width="380" height="242" rx="16" fill="url(#metal)" stroke="#3A4740" stroke-width="3"/>
+    <rect x="16" y="16" width="348" height="210" rx="10" fill="#0F1B14"/>
+    <!-- sidebar -->
+    <rect x="16" y="16" width="74" height="210" fill="#0C1710"/>
+    <circle cx="40" cy="44" r="11" fill="#1DB954"/>
+    <path class="arc" d="M 34 47 Q 40 50 46 46" stroke-width="1.8"/>
+    <path class="arc" d="M 35 41 Q 40 44 46 40" stroke-width="1.8"/>
+    <path class="arc" d="M 36 36 Q 41 38 45 35" stroke-width="1.8"/>
+    <rect class="rowdim" x="30" y="72" width="46" height="6" rx="3"/>
+    <rect class="rowdim" x="30" y="90" width="38" height="6" rx="3"/>
+    <rect class="rowdim" x="30" y="108" width="42" height="6" rx="3"/>
+    <rect class="rowdim" x="30" y="126" width="34" height="6" rx="3"/>
+    <!-- now playing hero -->
+    <rect x="106" y="38" width="118" height="118" rx="12" fill="#1DB954"/>
+    <circle cx="165" cy="97" r="30" fill="#1DB954"/>
+    <path class="arc" d="M 146 105 Q 165 111 184 103" stroke-width="3.4"/>
+    <path class="arc" d="M 147 94 Q 165 100 184 92" stroke-width="3.4"/>
+    <path class="arc" d="M 148 83 Q 166 88 183 80" stroke-width="3.4"/>
+    <rect class="row" x="242" y="60" width="104" height="11" rx="5.5"/>
+    <rect class="rowdim" x="242" y="82" width="72" height="8" rx="4"/>
+    <!-- progress -->
+    <rect x="106" y="176" width="240" height="7" rx="3.5" fill="#2A3A30"/>
+    <rect x="106" y="176" width="138" height="7" rx="3.5" fill="#1DB954"/>
+    <circle cx="244" cy="179.5" r="8" fill="#EAF7EE"/>
+    <rect class="rowdim" x="106" y="198" width="26" height="6" rx="3"/>
+    <rect class="rowdim" x="320" y="198" width="26" height="6" rx="3"/>
+  </g>
+  <!-- laptop base -->
+  <path d="M 512 462 L 908 462 L 932 484 L 488 484 Z" fill="#232C26" stroke="#3A4740" stroke-width="2"/>
+  <text class="cap" x="520" y="600">03 · Desktop Now Playing</text>
+  <text class="capnote" x="520" y="620">Album art stays the hero; the mark anchors.</text>
+
+  <!-- ============ 4. Smart speaker ============ -->
+  <g transform="translate(966 250)" filter="url(#soft)">
+    <rect x="0" y="0" width="160" height="184" rx="30" fill="url(#metal)" stroke="#3A4740" stroke-width="3"/>
+    <!-- mesh -->
+    <rect x="16" y="20" width="128" height="98" rx="18" fill="#101A14"/>
+    <g opacity="0.75">
+      <line x1="16" y1="38" x2="144" y2="38" stroke="#243029" stroke-width="2"/>
+      <line x1="16" y1="52" x2="144" y2="52" stroke="#243029" stroke-width="2"/>
+      <line x1="16" y1="66" x2="144" y2="66" stroke="#243029" stroke-width="2"/>
+      <line x1="16" y1="80" x2="144" y2="80" stroke="#243029" stroke-width="2"/>
+      <line x1="16" y1="94" x2="144" y2="94" stroke="#243029" stroke-width="2"/>
+      <line x1="16" y1="108" x2="144" y2="108" stroke="#243029" stroke-width="2"/>
+    </g>
+    <!-- glowing mark ring -->
+    <circle cx="80" cy="70" r="30" fill="#1DB954" filter="url(#glowsoft)" opacity="0.45"/>
+    <circle cx="80" cy="70" r="24" fill="#1DB954"/>
+    <path class="arc" d="M 64 77 Q 80 82 96 75" stroke-width="3"/>
+    <path class="arc" d="M 65 67 Q 80 72 96 65" stroke-width="3"/>
+    <path class="arc" d="M 66 57 Q 81 61 95 55" stroke-width="3"/>
+    <rect x="34" y="136" width="92" height="8" rx="4" fill="#2A3A30"/>
+    <rect x="34" y="136" width="58" height="8" rx="4" fill="#1DB954"/>
+    <circle cx="80" cy="164" r="6" fill="#4E7C5E"/>
+  </g>
+  <text class="cap" x="966" y="600">04 · Connected speaker</text>
+  <text class="capnote" x="966" y="620">Green reads from across the room.</text>
+
+  <!-- footer note -->
+  <line x1="72" y1="652" x2="1128" y2="652" stroke="#25302A" stroke-width="1.5"/>
+  <text class="foot" x="72" y="676">Original editorial illustration for Logo Review — no official Spotify screenshots or trademark files have been reused.</text>
+</svg>

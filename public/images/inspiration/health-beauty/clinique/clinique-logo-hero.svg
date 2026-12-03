@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Clinique logo wordmark</title>
+  <desc id="desc">The Clinique wordmark with horizontal lines on a clean white background showing clinical elegance.</desc>
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <circle cx="985" cy="120" r="270" fill="#f0f7f0"/>
+  <path d="M0 530h1200" stroke="#ACE1AF" stroke-opacity=".25" stroke-width="2"/>
+  <!-- Horizontal lines above and below wordmark -->
+  <rect x="400" y="275" width="400" height="2" fill="#111"/>
+  <text x="600" y="332" text-anchor="middle" font-family="Georgia, serif" font-size="96" fill="#111">CLINIQUE</text>
+  <rect x="400" y="355" width="400" height="2" fill="#111"/>
+  <text x="600" y="405" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" letter-spacing="4" fill="#ACE1AF">ALLERGY TESTED · 100% FRAGRANCE FREE</text>
+</svg>

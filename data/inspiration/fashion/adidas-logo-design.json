@@ -1,0 +1,27 @@
+{
+  "slug": "adidas-logo-design",
+  "brand": "Adidas",
+  "title": "Adidas Logo Design Analysis - Three Stripes Identity",
+  "category": "fashion",
+  "industry": "Fashion / Sportswear",
+  "styles": ["Modern", "Geometric"],
+  "colors": ["Black", "White"],
+  "description": "Adidas three stripes logo analysis covering design philosophy, functional origin, color strategy, evolution from 1949, and product integration across sportswear and lifestyle.",
+  "assets": [
+    {"file": "adidas-hero.jpg", "role": "hero", "width": 1200, "height": 630},
+    {"file": "adidas-evolution.jpg", "role": "evolution", "width": 1000, "height": 400},
+    {"file": "adidas-application-1.jpg", "role": "application", "width": 800, "height": 600},
+    {"file": "adidas-application-2.jpg", "role": "application", "width": 800, "height": 600},
+    {"file": "adidas-application-3.jpg", "role": "application", "width": 800, "height": 600}
+  ],
+  "brandFacts": {
+    "founded": "1949",
+    "founder": "Adolf Dassler",
+    "headquarters": "Herzogenaurach, Germany",
+    "businessScope": "Sportswear, footwear, accessories"
+  },
+  "seo": {
+    "canonical": "https://logoreview.org/inspiration/fashion/adidas-logo-design",
+    "keywords": ["adidas logo", "three stripes logo", "sportswear logo", "athletic logo", "adidas trefoil", "logo design analysis"]
+  }
+}

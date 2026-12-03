@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <title>Detailed view of the Starbucks siren symbol showing twin-tailed mermaid design</title>
+  <desc>Design breakdown of the Starbucks siren with key design elements highlighted</desc>
+  
+  <!-- Background -->
+  <rect width="600" height="600" fill="#FFFFFF"/>
+  
+  <!-- Main siren circle -->
+  <circle cx="300" cy="300" r="200" fill="#00704A"/>
+  <circle cx="300" cy="300" r="195" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+  
+  <!-- Large siren figure -->
+  <ellipse cx="300" cy="270" rx="80" ry="100" fill="#FFFFFF"/>
+  
+  <!-- Crown/Star element -->
+  <polygon points="300,180 315,215 350,215 322,238 332,275 300,250 268,275 278,238 250,215 285,215" fill="#00704A"/>
+  
+  <!-- Hair waves (left) -->
+  <path d="M220,280 Q200,340 210,400 Q220,440 250,460" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round"/>
+  <path d="M235,290 Q225,350 235,410 Q245,445 270,470" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  
+  <!-- Hair waves (right) -->
+  <path d="M380,280 Q400,340 390,400 Q380,440 350,460" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round"/>
+  <path d="M365,290 Q375,350 365,410 Q355,445 330,470" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  
+  <!-- Twin tails -->
+  <path d="M260,350 Q240,420 210,480 Q190,520 170,550" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M340,350 Q360,420 390,480 Q410,520 430,550" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  
+  <!-- Annotation lines -->
+  <g stroke="#E0E0E0" stroke-width="1" stroke-dasharray="5,3">
+    <line x1="300" y1="150" x2="520" y2="80"/>
+    <line x1="380" y1="270" x2="520" y2="270"/>
+    <line x1="170" y1="500" x2="80" y2="500"/>
+    <line x1="430" y1="500" x2="520" y2="500"/>
+  </g>
+  
+  <!-- Annotation labels -->
+  <text x="530" y="80" font-family="Arial, sans-serif" font-size="13" fill="#333333">Crown Element</text>
+  <text x="530" y="270" font-family="Arial, sans-serif" font-size="13" fill="#333333">Symmetric Flow</text>
+  <text x="20" y="500" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="start">Twin Tail (Left)</text>
+  <text x="530" y="500" font-family="Arial, sans-serif" font-size="13" fill="#333333">Twin Tail (Right)</text>
+  
+  <!-- Title -->
+  <text x="300" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#00704A">Siren Design Breakdown</text>
+  <text x="300" y="580" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#666666">Twin-Tailed Mermaid • Symbol of Seduction</text>
+</svg>

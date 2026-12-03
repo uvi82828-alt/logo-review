@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="title desc">
+<title id="title">Slack workspace on a laptop with the four-color eight-petal flower logo</title>
+<desc id="desc">Editorial illustration of the Slack desktop workspace open on a laptop: a deep aubergine sidebar carrying the four-color eight-petal flower mark beside channel and direct-message lists, and a white conversation pane accented in red, yellow, green and blue.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4A154B"/><stop offset=".55" stop-color="#3B103D"/><stop offset="1" stop-color="#220726"/></linearGradient>
+  <radialGradient id="glowR" cx=".5" cy=".5" r=".5"><stop stop-color="#E01E5A" stop-opacity=".55"/><stop offset="1" stop-color="#E01E5A" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowY" cx=".5" cy=".5" r=".5"><stop stop-color="#ECB22E" stop-opacity=".45"/><stop offset="1" stop-color="#ECB22E" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowG" cx=".5" cy=".5" r=".5"><stop stop-color="#2EB67D" stop-opacity=".45"/><stop offset="1" stop-color="#2EB67D" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowB" cx=".5" cy=".5" r=".5"><stop stop-color="#36C5F0" stop-opacity=".5"/><stop offset="1" stop-color="#36C5F0" stop-opacity="0"/></radialGradient>
+  <radialGradient id="spill" cx=".5" cy="0" r=".8"><stop stop-color="#ffffff" stop-opacity=".16"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f8f6f9"/></linearGradient>
+  <linearGradient id="bezel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2b0d2e"/><stop offset="1" stop-color="#150517"/></linearGradient>
+  <linearGradient id="deck" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3a153d"/><stop offset="1" stop-color="#1b091e"/></linearGradient>
+  <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2b0f2e"/><stop offset="1" stop-color="#100312"/></linearGradient>
+  <filter id="lgshadow" x="-25%" y="-25%" width="150%" height="170%"><feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#0d0311" flood-opacity=".6"/></filter>
+  <filter id="cardshadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#0d0311" flood-opacity=".42"/></filter>
+  <filter id="blur44"><feGaussianBlur stdDeviation="44"/></filter>
+
+  <g id="mk">
+    <path d="M27.2 80c0 7.3-5.9 13.2-13.2 13.2C6.7 93.2.8 87.3.8 80c0-7.3 5.9-13.2 13.2-13.2h13.2V80zm6.6 0c0-7.3 5.9-13.2 13.2-13.2 7.3 0 13.2 5.9 13.2 13.2v33c0 7.3-5.9 13.2-13.2 13.2-7.3 0-13.2-5.9-13.2-13.2V80z" fill="#E01E5A"/>
+    <path d="M47 27c-7.3 0-13.2-5.9-13.2-13.2C33.8 6.5 39.7.6 47 .6c7.3 0 13.2 5.9 13.2 13.2V27H47zm0 6.7c7.3 0 13.2 5.9 13.2 13.2 0 7.3-5.9 13.2-13.2 13.2H13.9C6.6 60.1.7 54.2.7 46.9c0-7.3 5.9-13.2 13.2-13.2H47z" fill="#36C5F0"/>
+    <path d="M99.9 46.9c0-7.3 5.9-13.2 13.2-13.2 7.3 0 13.2 5.9 13.2 13.2 0 7.3-5.9 13.2-13.2 13.2H99.9V46.9zm-6.6 0c0 7.3-5.9 13.2-13.2 13.2-7.3 0-13.2-5.9-13.2-13.2V13.8C66.9 6.5 72.8.6 80.1.6c7.3 0 13.2 5.9 13.2 13.2v33.1z" fill="#2EB67D"/>
+    <path d="M80.1 99.8c7.3 0 13.2 5.9 13.2 13.2 0 7.3-5.9 13.2-13.2 13.2-7.3 0-13.2-5.9-13.2-13.2V99.8h13.2zm0-6.6c-7.3 0-13.2-5.9-13.2-13.2 0-7.3 5.9-13.2 13.2-13.2h33.1c7.3 0 13.2 5.9 13.2 13.2 0 7.3-5.9 13.2-13.2 13.2H80.1z" fill="#ECB22E"/>
+  </g>
+  <g id="wordmark"><path d="M159.5 99.5l6.2-14.4c6.7 5 15.6 7.6 24.4 7.6 6.5 0 10.6-2.5 10.6-6.3-.1-10.6-38.9-2.3-39.2-28.9-.1-13.5 11.9-23.9 28.9-23.9 10.1 0 20.2 2.5 27.4 8.2L212 56.5c-6.6-4.2-14.8-7.2-22.6-7.2-5.3 0-8.8 2.5-8.8 5.7.1 10.4 39.2 4.7 39.6 30.1 0 13.8-11.7 23.5-28.5 23.5-12.3 0-23.6-2.9-32.2-9.1m237.9-19.6c-3.1 5.4-8.9 9.1-15.6 9.1-9.9 0-17.9-8-17.9-17.9 0-9.9 8-17.9 17.9-17.9 6.7 0 12.5 3.7 15.6 9.1l17.1-9.5c-6.4-11.4-18.7-19.2-32.7-19.2-20.7 0-37.5 16.8-37.5 37.5s16.8 37.5 37.5 37.5c14.1 0 26.3-7.7 32.7-19.2l-17.1-9.5zM228.8 2.5h21.4v104.7h-21.4zm194.1 0v104.7h21.4V75.8l25.4 31.4h27.4l-32.3-37.3 29.9-34.8h-26.2L444.3 64V2.5zM313.8 80.1c-3.1 5.1-9.5 8.9-16.7 8.9-9.9 0-17.9-8-17.9-17.9 0-9.9 8-17.9 17.9-17.9 7.2 0 13.6 4 16.7 9.2v17.7zm0-45v8.5c-3.5-5.9-12.2-10-21.3-10-18.8 0-33.6 16.6-33.6 37.4 0 20.8 14.8 37.6 33.6 37.6 9.1 0 17.8-4.1 21.3-10v8.5h21.4v-72h-21.4z" fill="#ffffff"/></g>
+</defs>
+
+<!-- background -->
+<rect width="1536" height="1024" fill="url(#bg)"/>
+<circle cx="120" cy="90" r="340" fill="url(#glowR)"/>
+<circle cx="1430" cy="180" r="310" fill="url(#glowB)"/>
+<circle cx="1250" cy="960" r="340" fill="url(#glowG)"/>
+<circle cx="180" cy="940" r="310" fill="url(#glowY)"/>
+
+<!-- faint watermark flowers -->
+<g transform="translate(1150,-40) scale(2.6)" opacity=".085"><use xlink:href="#mk"/></g>
+<g transform="translate(-70,742) scale(1.9)" opacity=".075"><use xlink:href="#mk"/></g>
+
+<!-- desk plane -->
+<rect x="0" y="800" width="1536" height="224" fill="url(#desk)"/>
+<rect x="0" y="800" width="1536" height="2" fill="#4A154B" fill-opacity=".5"/>
+<!-- screen light spill on the desk -->
+<ellipse cx="762" cy="812" rx="430" ry="96" fill="url(#spill)"/>
+
+<!-- laptop -->
+<g filter="url(#lgshadow)">
+  <rect x="292" y="142" width="940" height="612" rx="20" fill="url(#bezel)"/>
+  <rect x="292" y="142" width="940" height="612" rx="20" fill="none" stroke="#4A154B" stroke-opacity=".5" stroke-width="2"/>
+  <circle cx="762" cy="158" r="3.2" fill="#542257"/>
+  <rect x="308" y="170" width="908" height="566" rx="8" fill="url(#screen)"/>
+
+  <!-- app chrome (designed at 1008x628, scaled to fit) -->
+  <g transform="translate(308,170) scale(0.90079)">
+    <!-- title bar -->
+    <rect x="0" y="0" width="1008" height="26" fill="#f5f2f5"/>
+    <circle cx="16" cy="13" r="4" fill="#E01E5A" opacity=".9"/>
+    <circle cx="30" cy="13" r="4" fill="#ECB22E" opacity=".9"/>
+    <circle cx="44" cy="13" r="4" fill="#2EB67D" opacity=".9"/>
+    <text x="504" y="17.5" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#9b989b">acme.slack.com</text>
+
+    <!-- sidebar -->
+    <g transform="translate(0,26)">
+      <rect x="0" y="0" width="300" height="602" fill="#4A154B"/>
+      <g transform="translate(14,14)">
+        <rect x="0" y="0" width="26" height="26" rx="6" fill="#ffffff"/>
+        <g transform="translate(3.5,3.5) scale(0.15)"><use xlink:href="#mk"/></g>
+      </g>
+      <text x="48" y="30" font-family="Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Acme Collective</text>
+      <text x="48" y="43" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#c9a6cc">4 members online</text>
+
+      <text x="14" y="76" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#c9a6cc">CHANNELS</text>
+      <rect x="8" y="86" width="284" height="24" rx="6" fill="#ffffff" fill-opacity=".16"/>
+      <text x="18" y="102" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">#  design-ops</text>
+      <text x="18" y="128" font-family="Helvetica,Arial,sans-serif" font-size="12.5" fill="#e3cbe4">#  general</text>
+      <text x="18" y="152" font-family="Helvetica,Arial,sans-serif" font-size="12.5" fill="#e3cbe4">#  engineering</text>
+      <text x="18" y="176" font-family="Helvetica,Arial,sans-serif" font-size="12.5" fill="#e3cbe4">#  launch-day</text>
+      <rect x="238" y="164" width="24" height="15" rx="7.5" fill="#E01E5A"/>
+      <text x="250" y="175.5" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">3</text>
+
+      <text x="14" y="212" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#c9a6cc">DIRECT MESSAGES</text>
+      <circle cx="24" cy="232" r="6.5" fill="#36C5F0"/>
+      <text x="40" y="236" font-family="Helvetica,Arial,sans-serif" font-size="12.5" fill="#e3cbe4">Maya Chen</text>
+      <circle cx="24" cy="258" r="6.5" fill="#ECB22E"/>
+      <text x="40" y="262" font-family="Helvetica,Arial,sans-serif" font-size="12.5" fill="#e3cbe4">Stewart B.</text>
+      <circle cx="24" cy="284" r="6.5" fill="#2EB67D"/>
+      <text x="40" y="288" font-family="Helvetica,Arial,sans-serif" font-size="12.5" fill="#e3cbe4">Priya N.</text>
+
+      <rect x="8" y="556" width="284" height="34" rx="8" fill="#ffffff" fill-opacity=".08"/>
+      <circle cx="26" cy="573" r="10" fill="#E01E5A"/>
+      <text x="26" y="576.5" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">QY</text>
+      <text x="44" y="577" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#ffffff">qiu yue</text>
+      <circle cx="272" cy="577" r="4.5" fill="#2EB67D"/>
+    </g>
+
+    <!-- main pane -->
+    <g transform="translate(300,26)">
+      <rect x="0" y="0" width="708" height="52" fill="#ffffff"/>
+      <line x1="0" y1="52" x2="708" y2="52" stroke="#eceaec" stroke-width="1.5"/>
+      <text x="20" y="32" font-family="Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#1d1c1d">#  design-ops</text>
+      <text x="130" y="32" font-family="Helvetica,Arial,sans-serif" font-size="11.5" fill="#8d8a8d">·  12 members</text>
+      <circle cx="612" cy="26" r="12" fill="#36C5F0"/>
+      <circle cx="632" cy="26" r="12" fill="#ECB22E"/>
+      <circle cx="652" cy="26" r="12" fill="#2EB67D"/>
+      <circle cx="672" cy="26" r="12" fill="#E01E5A"/>
+
+      <circle cx="36" cy="98" r="17" fill="#E01E5A"/>
+      <text x="36" y="102" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">MC</text>
+      <text x="64" y="94" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#1d1c1d">Maya Chen</text>
+      <text x="136" y="94" font-family="Helvetica,Arial,sans-serif" font-size="10.5" fill="#9b989b">10:24 AM</text>
+      <text x="64" y="116" font-family="Helvetica,Arial,sans-serif" font-size="12.5" fill="#3f3d3f">The new pinwheel holds at every size — 16px favicon to the wall.</text>
+      <text x="64" y="134" font-family="Helvetica,Arial,sans-serif" font-size="12.5" fill="#3f3d3f">Four colors, eight petals, nothing left over.</text>
+      <rect x="64" y="148" width="52" height="26" rx="13" fill="#f2f6fb" stroke="#cddff0"/>
+      <circle cx="80" cy="161" r="6" fill="#36C5F0"/>
+      <text x="92" y="165" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#1264a3">12</text>
+      <rect x="124" y="148" width="52" height="26" rx="13" fill="#fff6e6" stroke="#f3dda6"/>
+      <circle cx="140" cy="161" r="6" fill="#ECB22E"/>
+      <text x="152" y="165" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#94640a">7</text>
+
+      <line x1="20" y1="196" x2="688" y2="196" stroke="#f2f0f2" stroke-width="1.5"/>
+      <circle cx="36" cy="240" r="17" fill="#2EB67D"/>
+      <text x="36" y="244" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">SB</text>
+      <text x="64" y="236" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#1d1c1d">Stewart B.</text>
+      <text x="144" y="236" font-family="Helvetica,Arial,sans-serif" font-size="10.5" fill="#9b989b">10:31 AM</text>
+      <text x="64" y="258" font-family="Helvetica,Arial,sans-serif" font-size="12.5" fill="#3f3d3f">The pieces are separate but come together — the way we do when</text>
+      <text x="64" y="276" font-family="Helvetica,Arial,sans-serif" font-size="12.5" fill="#3f3d3f">we collaborate: woven together, and bursting open.</text>
+
+      <line x1="20" y1="306" x2="688" y2="306" stroke="#f2f0f2" stroke-width="1.5"/>
+      <circle cx="36" cy="350" r="17" fill="#36C5F0"/>
+      <text x="36" y="354" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PN</text>
+      <text x="64" y="346" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#1d1c1d">Priya N.</text>
+      <text x="126" y="346" font-family="Helvetica,Arial,sans-serif" font-size="10.5" fill="#9b989b">10:38 AM</text>
+      <text x="64" y="368" font-family="Helvetica,Arial,sans-serif" font-size="12.5" fill="#3f3d3f">Brand guidelines are locked: aubergine surface, four-color mark,</text>
+      <text x="64" y="386" font-family="Helvetica,Arial,sans-serif" font-size="12.5" fill="#3f3d3f">single-color fallbacks only when the ink is limited.</text>
+      <text x="64" y="408" font-family="Helvetica,Arial,sans-serif" font-size="12.5" fill="#1264a3" text-decoration="underline">slack.com/brand-guidelines</text>
+
+      <rect x="64" y="428" width="96" height="22" rx="11" fill="#f7f5f8"/>
+      <circle cx="80" cy="439" r="3.4" fill="#b9b2ba"/>
+      <circle cx="92" cy="439" r="3.4" fill="#b9b2ba"/>
+      <circle cx="104" cy="439" r="3.4" fill="#b9b2ba"/>
+
+      <rect x="20" y="486" width="668" height="52" rx="12" fill="#ffffff" stroke="#dddadd" stroke-width="1.6"/>
+      <circle cx="44" cy="512" r="9" fill="#36C5F0" fill-opacity=".18" stroke="#9fd9ee"/>
+      <text x="66" y="517" font-family="Helvetica,Arial,sans-serif" font-size="12.5" fill="#9b989b">Message #design-ops</text>
+      <rect x="592" y="500" width="80" height="26" rx="13" fill="#36C5F0"/>
+      <text x="632" y="517" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0b3b4a">Send</text>
+      <line x1="20" y1="560" x2="688" y2="560" stroke="#f2f0f2" stroke-width="1.5"/>
+      <text x="20" y="582" font-family="Helvetica,Arial,sans-serif" font-size="10.5" fill="#b9b2ba">Searchable Log of All Conversation and Knowledge</text>
+    </g>
+  </g>
+</g>
+
+<!-- laptop deck -->
+<g filter="url(#lgshadow)">
+  <rect x="232" y="754" width="1060" height="44" rx="14" fill="url(#deck)"/>
+  <rect x="232" y="754" width="1060" height="9" rx="4.5" fill="#ffffff" fill-opacity=".07"/>
+  <rect x="732" y="754" width="60" height="8" rx="4" fill="#0e0510"/>
+</g>
+<ellipse cx="762" cy="828" rx="470" ry="22" fill="#000000" opacity=".4" filter="url(#blur44)"/>
+
+<!-- accent cards, left column -->
+<g filter="url(#cardshadow)">
+  <g transform="translate(24,236)">
+    <rect x="0" y="0" width="248" height="86" rx="18" fill="#ffffff" fill-opacity=".97"/>
+    <circle cx="40" cy="43" r="19" fill="#E01E5A"/>
+    <text x="40" y="48" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">3</text>
+    <text x="72" y="37" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2b1230">Unread mentions</text>
+    <text x="72" y="56" font-family="Helvetica,Arial,sans-serif" font-size="10.5" fill="#7d6f80">Urgency, in red</text>
+  </g>
+  <g transform="translate(14,560)">
+    <rect x="0" y="0" width="266" height="128" rx="18" fill="#4A154B"/>
+    <g transform="translate(47,22) scale(0.32)"><use xlink:href="#mk"/><use xlink:href="#wordmark"/></g>
+    <text x="127" y="90" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#e2c6e4">EIGHT PETALS · FOUR COLORS</text>
+    <text x="127" y="110" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10.5" fill="#c9a6cc">Redefined January 2019 by Pentagram</text>
+  </g>
+</g>
+
+<!-- accent cards, right column -->
+<g filter="url(#cardshadow)">
+  <g transform="translate(1264,196)">
+    <rect x="0" y="0" width="256" height="86" rx="18" fill="#ffffff" fill-opacity=".97"/>
+    <circle cx="40" cy="43" r="19" fill="#2EB67D"/>
+    <circle cx="40" cy="43" r="7.5" fill="#ffffff"/>
+    <text x="72" y="37" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2b1230">4 members online</text>
+    <text x="72" y="56" font-family="Helvetica,Arial,sans-serif" font-size="10.5" fill="#7d6f80">Presence, in green</text>
+  </g>
+  <g transform="translate(1244,558)">
+    <rect x="0" y="0" width="276" height="130" rx="18" fill="#ffffff" fill-opacity=".97"/>
+    <text x="22" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#7d6f80">THE PALETTE</text>
+    <rect x="22" y="44" width="54" height="34" rx="9" fill="#E01E5A"/>
+    <rect x="82" y="44" width="54" height="34" rx="9" fill="#ECB22E"/>
+    <rect x="142" y="44" width="54" height="34" rx="9" fill="#2EB67D"/>
+    <rect x="202" y="44" width="54" height="34" rx="9" fill="#36C5F0"/>
+    <text x="22" y="102" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#7d6f80">#E01E5A   #ECB22E   #2EB67D   #36C5F0</text>
+    <text x="22" y="119" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" fill="#4A154B">Surface: aubergine #4A154B</text>
+  </g>
+</g>
+</svg>

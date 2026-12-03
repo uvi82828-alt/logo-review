@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500">
+  <!-- Light background -->
+  <rect width="1200" height="500" fill="#F9FAFB"/>
+  
+  <defs>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 24px; fill: #191414; }
+      .color-name { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 20px; fill: #191414; }
+      .hex-code { font-family: 'SF Mono', 'Consolas', 'Monaco', monospace; font-weight: 500; font-size: 16px; fill: #6B7280; }
+      .description { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-weight: 400; font-size: 14px; fill: #6B7280; }
+      .role { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: 14px; fill: #9CA3AF; }
+    </style>
+  </defs>
+  
+  <!-- Title -->
+  <text x="600" y="50" text-anchor="middle" class="title">Spotify Brand Color Palette</text>
+  
+  <!-- Color Swatch 1: Spotify Green -->
+  <g transform="translate(200, 120)">
+    <!-- Card shadow -->
+    <rect x="-5" y="-5" width="270" height="310" rx="12" fill="#000000" opacity="0.05"/>
+    <!-- Card background -->
+    <rect x="0" y="0" width="260" height="300" rx="12" fill="white"/>
+    
+    <!-- Color swatch -->
+    <rect x="20" y="20" width="220" height="160" rx="8" fill="#1DB954"/>
+    
+    <!-- Color name -->
+    <text x="130" y="210" text-anchor="middle" class="color-name">Spotify Green</text>
+    
+    <!-- Hex code -->
+    <text x="130" y="235" text-anchor="middle" class="hex-code">#1DB954</text>
+    
+    <!-- Role -->
+    <text x="130" y="260" text-anchor="middle" class="role">Primary Brand Color</text>
+    
+    <!-- Description -->
+    <text x="130" y="280" text-anchor="middle" class="description">Growth • Energy • Recognition</text>
+  </g>
+  
+  <!-- Color Swatch 2: Spotify Black -->
+  <g transform="translate(470, 120)">
+    <!-- Card shadow -->
+    <rect x="-5" y="-5" width="270" height="310" rx="12" fill="#000000" opacity="0.05"/>
+    <!-- Card background -->
+    <rect x="0" y="0" width="260" height="300" rx="12" fill="white"/>
+    
+    <!-- Color swatch -->
+    <rect x="20" y="20" width="220" height="160" rx="8" fill="#191414"/>
+    
+    <!-- Color name -->
+    <text x="130" y="210" text-anchor="middle" class="color-name">Spotify Black</text>
+    
+    <!-- Hex code -->
+    <text x="130" y="235" text-anchor="middle" class="hex-code">#191414</text>
+    
+    <!-- Role -->
+    <text x="130" y="260" text-anchor="middle" class="role">Background Color</text>
+    
+    <!-- Description -->
+    <text x="130" y="280" text-anchor="middle" class="description">Contrast • Depth • Stage-like</text>
+  </g>
+  
+  <!-- Color Swatch 3: White -->
+  <g transform="translate(740, 120)">
+    <!-- Card shadow -->
+    <rect x="-5" y="-5" width="270" height="310" rx="12" fill="#000000" opacity="0.05"/>
+    <!-- Card background -->
+    <rect x="0" y="0" width="260" height="300" rx="12" fill="white"/>
+    
+    <!-- Color swatch with border for visibility -->
+    <rect x="20" y="20" width="220" height="160" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+    
+    <!-- Color name -->
+    <text x="130" y="210" text-anchor="middle" class="color-name">White</text>
+    
+    <!-- Hex code -->
+    <text x="130" y="235" text-anchor="middle" class="hex-code">#FFFFFF</text>
+    
+    <!-- Role -->
+    <text x="130" y="260" text-anchor="middle" class="role">Logo Elements</text>
+    
+    <!-- Description -->
+    <text x="130" y="280" text-anchor="middle" class="description">Sound Waves • Clarity</text>
+  </g>
+  
+  <!-- Bottom info -->
+  <text x="600" y="470" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial" font-size="13" fill="#9CA3AF">These three colors form the foundation of Spotify's distinctive visual identity</text>
+  
+  <!-- Alt text -->
+  <title>Spotify brand color palette with green, black, and white swatches</title>
+  <desc>Brand color palette showing Spotify Green (#1DB954) for primary branding, Spotify Black (#191414) for backgrounds, and White (#FFFFFF) for logo elements</desc>
+</svg>

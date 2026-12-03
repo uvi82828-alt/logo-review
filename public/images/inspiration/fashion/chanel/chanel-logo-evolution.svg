@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="900" viewBox="0 0 2400 900">
+  <rect width="2400" height="900" fill="#fbfbfa"/>
+  <text x="1200" y="86" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="34" letter-spacing="8" fill="#111">CHANEL LOGO EVOLUTION</text>
+  <text x="1200" y="128" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" letter-spacing="2" fill="#666">Historical continuity in wordmark, monogram, and luxury applications</text>
+  <line x1="220" y1="735" x2="2180" y2="735" stroke="#d7d7d3" stroke-width="3"/>
+
+  <g transform="translate(260,190)">
+    <rect width="520" height="430" rx="20" fill="#ffffff" stroke="#e5e5e1"/>
+    <text x="260" y="80" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="56" letter-spacing="10" fill="#111">CHANEL</text>
+    <line x1="120" y1="120" x2="400" y2="120" stroke="#111" stroke-width="2"/>
+    <text x="260" y="185" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="28" letter-spacing="3" fill="#222">1910</text>
+    <text x="260" y="228" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#555">Chanel Modes opens at 21 rue Cambon</text>
+    <text x="260" y="295" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#777">Early house identification centered on</text>
+    <text x="260" y="324" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#777">a disciplined all-caps wordmark system</text>
+    <text x="260" y="390" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#999">Source: CHANEL official history (1910s)</text>
+    <circle cx="260" cy="545" r="10" fill="#111"/>
+  </g>
+
+  <g transform="translate(940,145)">
+    <rect width="520" height="475" rx="20" fill="#ffffff" stroke="#e5e5e1"/>
+    
+<g transform="translate(260,165) scale(1.15)">
+  <circle cx="-88" cy="0" r="104" fill="none" stroke="#111111" stroke-width="32" stroke-linecap="round"
+          stroke-dasharray="490 170" transform="rotate(28 -88 0)"/>
+  <circle cx="88" cy="0" r="104" fill="none" stroke="#111111" stroke-width="32" stroke-linecap="round"
+          stroke-dasharray="490 170" transform="rotate(208 88 0)"/>
+</g>
+
+    <text x="260" y="315" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="28" letter-spacing="3" fill="#222">1924–1925</text>
+    <text x="260" y="357" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#555">Interlocking double C enters brand usage</text>
+    <text x="260" y="420" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#777">Monogram linked to Gabrielle “Coco” Chanel</text>
+    <text x="260" y="449" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#777">and the rise of Société des Parfums CHANEL</text>
+    <text x="260" y="515" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#999">Sources: Britannica + Chanel brand history</text>
+    <circle cx="260" cy="590" r="10" fill="#111"/>
+  </g>
+
+  <g transform="translate(1620,190)">
+    <rect width="520" height="430" rx="20" fill="#ffffff" stroke="#e5e5e1"/>
+    <rect x="120" y="90" width="280" height="170" rx="8" fill="#111"/>
+    <rect x="205" y="120" width="110" height="110" rx="12" fill="#f5f5f2"/>
+    
+<g transform="translate(260,175) scale(0.38)">
+  <circle cx="-88" cy="0" r="104" fill="none" stroke="#111111" stroke-width="32" stroke-linecap="round"
+          stroke-dasharray="490 170" transform="rotate(28 -88 0)"/>
+  <circle cx="88" cy="0" r="104" fill="none" stroke="#111111" stroke-width="32" stroke-linecap="round"
+          stroke-dasharray="490 170" transform="rotate(208 88 0)"/>
+</g>
+
+    <text x="260" y="315" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="28" letter-spacing="3" fill="#222">Today</text>
+    <text x="260" y="357" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#555">Form unchanged, applications expanded</text>
+    <text x="260" y="395" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#777">Packaging, fragrance, hardware, retail signage, digital</text>
+    <text x="260" y="425" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#999">Source: CHANEL official site product / brand ecosystem</text>
+    <circle cx="260" cy="545" r="10" fill="#111"/>
+  </g>
+
+  <path d="M 790 735 C 860 735, 900 735, 940 735" fill="none" stroke="#a0a0a0" stroke-width="2" stroke-dasharray="8 8"/>
+  <path d="M 1460 735 C 1525 735, 1565 735, 1620 735" fill="none" stroke="#a0a0a0" stroke-width="2" stroke-dasharray="8 8"/>
+</svg>

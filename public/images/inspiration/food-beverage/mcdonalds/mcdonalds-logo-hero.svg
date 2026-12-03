@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 800" width="2400" height="800">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5f5f5"/>
+      <stop offset="100%" style="stop-color:#e0e0e0"/>
+    </linearGradient>
+    <linearGradient id="archGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD54F"/>
+      <stop offset="100%" style="stop-color:#FFC72C"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="2400" height="800" fill="url(#bgGradient)"/>
+  
+  <!-- Modern restaurant environment suggestion -->
+  <rect x="0" y="600" width="2400" height="200" fill="#fafafa" opacity="0.5"/>
+  
+  <!-- Golden Arches "M" Logo - Simplified representation -->
+  <g transform="translate(900, 50)">
+    <!-- Left arch -->
+    <path d="M 150 700 
+             Q 150 350 200 150
+             Q 220 50 250 50
+             Q 280 50 300 150
+             Q 350 350 350 700"
+          fill="url(#archGradient)"
+          stroke="#FFC72C"
+          stroke-width="2"/>
+    
+    <!-- Right arch -->
+    <path d="M 350 700 
+             Q 350 350 400 150
+             Q 420 50 450 50
+             Q 480 50 500 150
+             Q 550 350 550 700"
+          fill="url(#archGradient)"
+          stroke="#FFC72C"
+          stroke-width="2"/>
+    
+    <!-- Center connection -->
+    <ellipse cx="350" cy="700" rx="200" ry="30" fill="#DA291C" opacity="0.3"/>
+  </g>
+  
+  <!-- Decorative elements -->
+  <circle cx="200" cy="100" r="3" fill="#FFC72C" opacity="0.3"/>
+  <circle cx="2200" cy="150" r="4" fill="#FFC72C" opacity="0.3"/>
+  <circle cx="1800" cy="650" r="2" fill="#DA291C" opacity="0.2"/>
+  
+  <!-- Text placeholder -->
+  <text x="1200" y="780" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#999">
+    McDonald's Golden Arches in Modern Setting
+  </text>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <!-- Light background -->
+  <rect width="1200" height="400" fill="#F9FAFB"/>
+  
+  <defs>
+    <style>
+      .year-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 28px; fill: #191414; }
+      .description { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-weight: 400; font-size: 13px; fill: #6B7280; }
+    </style>
+  </defs>
+  
+  <!-- Timeline line -->
+  <line x1="100" y1="200" x2="1100" y2="200" stroke="#E5E7EB" stroke-width="2" stroke-dasharray="5,5"/>
+  
+  <!-- Timeline dots -->
+  <circle cx="150" cy="200" r="8" fill="#1DB954"/>
+  <circle cx="450" cy="200" r="8" fill="#1DB954"/>
+  <circle cx="750" cy="200" r="8" fill="#1DB954"/>
+  <circle cx="1050" cy="200" r="8" fill="#1DB954"/>
+  
+  <!-- 2008 Logo - Rounded badge with uneven bars -->
+  <g transform="translate(150, 100)">
+    <!-- Green rounded badge -->
+    <rect x="-60" y="-40" width="120" height="80" rx="12" fill="#1DB954" opacity="0.8"/>
+    <!-- Uneven sound wave bars -->
+    <rect x="-45" y="-15" width="8" height="30" rx="3" fill="white"/>
+    <rect x="-30" y="-25" width="8" height="50" rx="3" fill="white"/>
+    <rect x="-15" y="-10" width="8" height="20" rx="3" fill="white"/>
+    <rect x="0" y="-20" width="8" height="40" rx="3" fill="white"/>
+    <rect x="15" y="-12" width="8" height="24" rx="3" fill="white"/>
+    <rect x="30" y="-18" width="8" height="36" rx="3" fill="white"/>
+    <rect x="45" y="-8" width="8" height="16" rx="3" fill="white"/>
+  </g>
+  <text x="150" y="250" text-anchor="middle" class="year-label">2008</text>
+  <text x="150" y="275" text-anchor="middle" class="description">Original Design</text>
+  <text x="150" y="290" text-anchor="middle" class="description">Rounded badge + uneven bars</text>
+  
+  <!-- 2013 Logo - Clean circle icon -->
+  <g transform="translate(450, 100)">
+    <!-- Green circle -->
+    <circle cx="0" cy="0" r="45" fill="#1DB954"/>
+    <!-- Three evenly spaced arcs -->
+    <path d="M -22 -12 A 32 32 0 0 1 22 -12 A 32 32 0 0 1 22 -2 A 22 22 0 0 0 -22 -2 A 32 32 0 0 1 -22 -12 Z" fill="white" transform="rotate(-12)"/>
+    <path d="M -28 5 A 38 38 0 0 1 28 5 A 38 38 0 0 1 28 18 A 26 26 0 0 0 -28 18 A 38 38 0 0 1 -28 5 Z" fill="white" transform="rotate(-12)"/>
+    <path d="M -35 22 A 45 45 0 0 1 35 22 A 45 45 0 0 1 35 38 A 32 32 0 0 0 -35 38 A 45 45 0 0 1 -35 22 Z" fill="white" transform="rotate(-12)"/>
+  </g>
+  <text x="450" y="250" text-anchor="middle" class="year-label">2013</text>
+  <text x="450" y="275" text-anchor="middle" class="description">Modular System</text>
+  <text x="450" y="290" text-anchor="middle" class="description">Icon + wordmark separate</text>
+  
+  <!-- 2015 Logo - Vibrant green current mark -->
+  <g transform="translate(750, 100)">
+    <!-- Vibrant green circle -->
+    <circle cx="0" cy="0" r="45" fill="#1DB954"/>
+    <!-- Three clean arcs -->
+    <path d="M -22 -12 A 32 32 0 0 1 22 -12 A 32 32 0 0 1 22 -2 A 22 22 0 0 0 -22 -2 A 32 32 0 0 1 -22 -12 Z" fill="white" transform="rotate(-12)"/>
+    <path d="M -28 5 A 38 38 0 0 1 28 5 A 38 38 0 0 1 28 18 A 26 26 0 0 0 -28 18 A 38 38 0 0 1 -28 5 Z" fill="white" transform="rotate(-12)"/>
+    <path d="M -35 22 A 45 45 0 0 1 35 22 A 45 45 0 0 1 35 38 A 32 32 0 0 0 -35 38 A 45 45 0 0 1 -35 22 Z" fill="white" transform="rotate(-12)"/>
+    <!-- Glow effect indicator -->
+    <circle cx="0" cy="0" r="50" fill="none" stroke="#1DB954" stroke-width="1" opacity="0.3"/>
+  </g>
+  <text x="750" y="250" text-anchor="middle" class="year-label">2015</text>
+  <text x="750" y="275" text-anchor="middle" class="description">Current Mark</text>
+  <text x="750" y="290" text-anchor="middle" class="description">Vibrant green + Circular font</text>
+  
+  <!-- 2024 Logo - Same icon with Spotify Mix -->
+  <g transform="translate(1050, 100)">
+    <!-- Green circle (same as 2015) -->
+    <circle cx="0" cy="0" r="45" fill="#1DB954"/>
+    <!-- Three clean arcs -->
+    <path d="M -22 -12 A 32 32 0 0 1 22 -12 A 32 32 0 0 1 22 -2 A 22 22 0 0 0 -22 -2 A 32 32 0 0 1 -22 -12 Z" fill="white" transform="rotate(-12)"/>
+    <path d="M -28 5 A 38 38 0 0 1 28 5 A 38 38 0 0 1 28 18 A 26 26 0 0 0 -28 18 A 38 38 0 0 1 -28 5 Z" fill="white" transform="rotate(-12)"/>
+    <path d="M -35 22 A 45 45 0 0 1 35 22 A 45 45 0 0 1 35 38 A 32 32 0 0 0 -35 38 A 45 45 0 0 1 -35 22 Z" fill="white" transform="rotate(-12)"/>
+    <!-- Variable font indicator -->
+    <text x="0" y="70" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial" font-size="11" font-weight="500" fill="#1DB954">Spotify Mix</text>
+  </g>
+  <text x="1050" y="250" text-anchor="middle" class="year-label">2024</text>
+  <text x="1050" y="275" text-anchor="middle" class="description">Custom Typography</text>
+  <text x="1050" y="290" text-anchor="middle" class="description">Spotify Mix variable font</text>
+  
+  <!-- Title -->
+  <text x="600" y="40" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial" font-size="20" font-weight="600" fill="#191414">Spotify Logo Evolution</text>
+  
+  <!-- Alt text -->
+  <title>Spotify logo evolution timeline from 2008 to 2024</title>
+  <desc>Timeline showing four major versions of the Spotify logo: 2008 original rounded badge, 2013 modular system, 2015 current mark, and 2024 custom typography update</desc>
+</svg>

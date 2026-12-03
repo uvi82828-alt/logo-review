@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <title>Evolution of Starbucks logo from 1971 to 2011 showing simplification over time</title>
+  <desc>Timeline showing Starbucks logo transformation through four major redesigns</desc>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="#FFFFFF"/>
+  
+  <!-- Timeline arrow -->
+  <line x1="50" y1="150" x2="1150" y2="150" stroke="#E0E0E0" stroke-width="3"/>
+  <polygon points="1150,150 1135,143 1135,157" fill="#E0E0E0"/>
+  
+  <!-- 1971 Version (Brown, detailed, circular with text) -->
+  <g transform="translate(150, 150)">
+    <circle cx="0" cy="0" r="70" fill="#8B4513"/>
+    <circle cx="0" cy="0" r="65" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+    <!-- Simplified siren in white -->
+    <ellipse cx="0" cy="-10" rx="20" ry="25" fill="#FFFFFF" opacity="0.9"/>
+    <path d="M-25,10 Q-30,40 -35,55" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <path d="M25,10 Q30,40 35,55" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <!-- Text ring suggestion -->
+    <circle cx="0" cy="0" r="55" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="8,4"/>
+  </g>
+  <text x="150" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#8B4513">1971</text>
+  <text x="150" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">Brown • Detailed</text>
+  
+  <!-- 1987 Version (Green, cleaner, stars) -->
+  <g transform="translate(450, 150)">
+    <circle cx="0" cy="0" r="70" fill="#00704A"/>
+    <circle cx="0" cy="0" r="65" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+    <!-- Stars -->
+    <polygon points="-60,0 -58,5 -53,5 -57,8 -55,13 -60,10 -65,13 -63,8 -67,5 -62,5" fill="#FFFFFF"/>
+    <polygon points="60,0 62,5 67,5 63,8 65,13 60,10 55,13 57,8 53,5 58,5" fill="#FFFFFF"/>
+    <!-- Simplified siren -->
+    <ellipse cx="0" cy="-10" rx="22" ry="28" fill="#FFFFFF"/>
+    <path d="M-28,12 Q-32,42 -38,58" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+    <path d="M28,12 Q32,42 38,58" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <text x="450" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#00704A">1987</text>
+  <text x="450" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">Green • Modernized</text>
+  
+  <!-- 1992 Version (Zoomed in, cropped) -->
+  <g transform="translate(750, 150)">
+    <circle cx="0" cy="0" r="70" fill="#00704A"/>
+    <circle cx="0" cy="0" r="65" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+    <!-- Zoomed siren face -->
+    <ellipse cx="0" cy="0" rx="35" ry="45" fill="#FFFFFF"/>
+    <!-- Crown -->
+    <polygon points="0,-35 5,-20 20,-20 8,-10 12,5 0,-5 -12,5 -8,-10 -20,-20 -5,-20" fill="#00704A"/>
+    <!-- Hair suggestion -->
+    <path d="M-30,-15 Q-35,15 -25,35" fill="none" stroke="#00704A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M30,-15 Q35,15 25,35" fill="none" stroke="#00704A" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="750" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#00704A">1992</text>
+  <text x="750" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">Cropped • Focused</text>
+  
+  <!-- 2011 Version (Minimalist, wordless) -->
+  <g transform="translate(1050, 150)">
+    <circle cx="0" cy="0" r="70" fill="#00704A"/>
+    <!-- Large simplified siren -->
+    <ellipse cx="0" cy="5" rx="40" ry="50" fill="#FFFFFF"/>
+    <!-- Crown -->
+    <polygon points="0,-45 7,-25 25,-25 10,-12 15,8 0,-2 -15,8 -10,-12 -25,-25 -7,-25" fill="#00704A"/>
+    <!-- Hair -->
+    <path d="M-35,0 Q-40,25 -30,50" fill="none" stroke="#00704A" stroke-width="8" stroke-linecap="round"/>
+    <path d="M35,0 Q40,25 30,50" fill="none" stroke="#00704A" stroke-width="8" stroke-linecap="round"/>
+    <!-- No text ring -->
+  </g>
+  <text x="1050" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#00704A">2011</text>
+  <text x="1050" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#666666">Minimalist • Wordless</text>
+  
+  <!-- Legend -->
+  <text x="600" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333">Logo Evolution: 40 Years of Simplification</text>
+</svg>

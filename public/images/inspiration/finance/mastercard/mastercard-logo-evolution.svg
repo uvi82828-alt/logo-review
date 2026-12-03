@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="timelineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EB001B" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#F79E1B" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#EB001B" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="#fafafa"/>
+  <!-- Timeline line -->
+  <line x1="80" y1="150" x2="1120" y2="150" stroke="url(#timelineGrad)" stroke-width="3"/>
+
+  <!-- 1966: Interbank "i" -->
+  <g transform="translate(120, 150)">
+    <circle r="35" fill="#1a1a1a"/>
+    <text x="0" y="8" text-anchor="middle" font-family="Arial" font-size="28" font-weight="bold" fill="white">i</text>
+    <text x="0" y="70" text-anchor="middle" font-family="Arial" font-size="14" fill="#666">1966</text>
+    <text x="0" y="88" text-anchor="middle" font-family="Arial" font-size="11" fill="#999">Interbank</text>
+  </g>
+
+  <!-- 1968: Master Charge -->
+  <g transform="translate(290, 150)">
+    <circle cx="-18" cy="0" r="32" fill="#EB001B" opacity="0.85"/>
+    <circle cx="18" cy="0" r="32" fill="#F79E1B" opacity="0.85"/>
+    <text x="0" y="75" text-anchor="middle" font-family="Arial" font-size="14" fill="#666">1968</text>
+    <text x="0" y="93" text-anchor="middle" font-family="Arial" font-size="11" fill="#999">Master Charge</text>
+  </g>
+
+  <!-- 1979: MasterCard -->
+  <g transform="translate(460, 150)">
+    <circle cx="-16" cy="0" r="28" fill="#EB001B" opacity="0.9"/>
+    <circle cx="16" cy="0" r="28" fill="#F79E1B" opacity="0.9"/>
+    <text x="0" y="70" text-anchor="middle" font-family="Arial" font-size="14" fill="#666">1979</text>
+    <text x="0" y="88" text-anchor="middle" font-family="Arial" font-size="11" fill="#999">MasterCard</text>
+  </g>
+
+  <!-- 1990: Brighter + bars -->
+  <g transform="translate(630, 150)">
+    <circle cx="-18" cy="0" r="32" fill="#EB001B"/>
+    <circle cx="18" cy="0" r="32" fill="#F79E1B"/>
+    <rect x="-18" y="-3" width="36" height="2" fill="white" opacity="0.7"/>
+    <rect x="-18" y="2" width="36" height="2" fill="white" opacity="0.7"/>
+    <text x="0" y="75" text-anchor="middle" font-family="Arial" font-size="14" fill="#666">1990</text>
+    <text x="0" y="93" text-anchor="middle" font-family="Arial" font-size="11" fill="#999">Color bars</text>
+  </g>
+
+  <!-- 2016: Pentagram -->
+  <g transform="translate(820, 150)">
+    <circle cx="-16" cy="0" r="28" fill="#EB001B"/>
+    <circle cx="16" cy="0" r="28" fill="#F79E1B"/>
+    <text x="0" y="70" text-anchor="middle" font-family="Arial" font-size="14" fill="#666">2016</text>
+    <text x="0" y="88" text-anchor="middle" font-family="Arial" font-size="11" fill="#999">Pentagram</text>
+  </g>
+
+  <!-- 2019: Text-free -->
+  <g transform="translate(1000, 150)">
+    <circle cx="-18" cy="0" r="32" fill="#EB001B"/>
+    <circle cx="18" cy="0" r="32" fill="#F79E1B"/>
+    <text x="0" y="75" text-anchor="middle" font-family="Arial" font-size="14" fill="#666">2019</text>
+    <text x="0" y="93" text-anchor="middle" font-family="Arial" font-size="11" fill="#999">Text-free</text>
+  </g>
+</svg>

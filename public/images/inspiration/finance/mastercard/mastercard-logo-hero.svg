@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#0d0d1a"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <!-- Mastercard symbol: two overlapping circles -->
+  <g transform="translate(600, 315)" filter="url(#glow)">
+    <!-- Red circle -->
+    <circle cx="-60" cy="0" r="120" fill="#EB001B" opacity="0.9"/>
+    <!-- Orange circle -->
+    <circle cx="60" cy="0" r="120" fill="#F79E1B" opacity="0.9"/>
+    <!-- Intersection blend -->
+    <circle cx="-60" cy="0" r="120" fill="#EB001B" opacity="0.5"/>
+    <circle cx="60" cy="0" r="120" fill="#F79E1B" opacity="0.5"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="600" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#888" letter-spacing="2">mastercard</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2172" height="724" viewBox="0 0 2172 724" role="img" aria-labelledby="title desc">
+<title id="title">Slack logo evolution from the 2013 eleven-color octothorpe to the 2019 four-color eight-petal flower</title>
+<desc id="desc">Two-stage editorial timeline of the Slack logo: the 2013 multi-color octothorpe hashtag rotated eighteen degrees in a plaid argyle pattern, and the 2019 Pentagram redesign composed of four droplets and four lozenges in red, yellow, green and blue.</desc>
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbf7fb"/><stop offset="1" stop-color="#f1e9f1"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#3b1440" flood-opacity=".12"/></filter>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#2a0a2b" flood-opacity=".18"/></filter>
+
+  <!-- official Slack 2019 mark, viewBox 0 0 127 127 -->
+  <g id="mark2019">
+    <path d="M27.2 80c0 7.3-5.9 13.2-13.2 13.2C6.7 93.2.8 87.3.8 80c0-7.3 5.9-13.2 13.2-13.2h13.2V80zm6.6 0c0-7.3 5.9-13.2 13.2-13.2 7.3 0 13.2 5.9 13.2 13.2v33c0 7.3-5.9 13.2-13.2 13.2-7.3 0-13.2-5.9-13.2-13.2V80z" fill="#E01E5A"/>
+    <path d="M47 27c-7.3 0-13.2-5.9-13.2-13.2C33.8 6.5 39.7.6 47 .6c7.3 0 13.2 5.9 13.2 13.2V27H47zm0 6.7c7.3 0 13.2 5.9 13.2 13.2 0 7.3-5.9 13.2-13.2 13.2H13.9C6.6 60.1.7 54.2.7 46.9c0-7.3 5.9-13.2 13.2-13.2H47z" fill="#36C5F0"/>
+    <path d="M99.9 46.9c0-7.3 5.9-13.2 13.2-13.2 7.3 0 13.2 5.9 13.2 13.2 0 7.3-5.9 13.2-13.2 13.2H99.9V46.9zm-6.6 0c0 7.3-5.9 13.2-13.2 13.2-7.3 0-13.2-5.9-13.2-13.2V13.8C66.9 6.5 72.8.6 80.1.6c7.3 0 13.2 5.9 13.2 13.2v33.1z" fill="#2EB67D"/>
+    <path d="M80.1 99.8c7.3 0 13.2 5.9 13.2 13.2 0 7.3-5.9 13.2-13.2 13.2-7.3 0-13.2-5.9-13.2-13.2V99.8h13.2zm0-6.6c-7.3 0-13.2-5.9-13.2-13.2 0-7.3 5.9-13.2 13.2-13.2h33.1c7.3 0 13.2 5.9 13.2 13.2 0 7.3-5.9 13.2-13.2 13.2H80.1z" fill="#ECB22E"/>
+  </g>
+
+  <!-- official pre-2019 Slack octothorpe, bbox approx 0 0 122 140 -->
+  <g id="mark2013">
+    <g transform="translate(14,4)">
+      <path d="M65.092,7.548 C63.238,1.841 57.109,-1.282 51.403,0.573 C45.696,2.427 42.573,8.556 44.428,14.262 L72.52,100.694 C74.449,106.025 80.208,109.021 85.736,107.43 C91.502,105.77 95.017,99.646 93.177,93.983 C93.107,93.767 65.092,7.548 65.092,7.548" fill="#DFA22F"/>
+      <path d="M21.564,21.691 C19.709,15.985 13.58,12.862 7.874,14.716 C2.167,16.57 -0.956,22.699 0.899,28.406 L28.991,114.838 C30.92,120.169 36.679,123.165 42.207,121.573 C47.973,119.914 51.488,113.79 49.648,108.126 C49.578,107.911 21.564,21.691 21.564,21.691" fill="#3CB187"/>
+    </g>
+    <path d="M114.452,83.131 C120.159,81.277 123.281,75.148 121.427,69.441 C119.573,63.735 113.444,60.612 107.738,62.466 L21.306,90.559 C15.975,92.487 12.979,98.246 14.57,103.774 C16.23,109.54 22.354,113.055 28.017,111.215 C28.233,111.145 114.452,83.131 114.452,83.131" fill="#CE1E5B"/>
+    <path d="M39.32,107.543 C44.946,105.715 52.197,103.359 59.978,100.831 C58.15,95.205 55.794,87.953 53.265,80.171 L32.606,86.886 L39.32,107.543" fill="#392538"/>
+    <g transform="translate(0,18)">
+      <path d="M82.849,75.399 C90.659,72.862 97.918,70.503 103.507,68.687 C101.679,63.061 99.322,55.807 96.793,48.023 L76.134,54.738 L82.849,75.399" fill="#BB242A"/>
+      <path d="M100.309,21.602 C106.015,19.748 109.138,13.619 107.284,7.912 C105.43,2.206 99.301,-0.917 93.594,0.937 L7.162,29.03 C1.831,30.958 -1.165,36.717 0.427,42.245 C2.086,48.011 8.21,51.526 13.874,49.686 C14.089,49.616 100.309,21.602 100.309,21.602" fill="#72C5CD"/>
+    </g>
+    <path d="M25.173,64.015 C30.799,62.187 38.052,59.83 45.834,57.302 C43.297,49.491 40.938,42.232 39.122,36.642 L18.458,43.358 L25.173,64.015" fill="#238C73"/>
+    <path d="M68.701,49.872 C76.513,47.334 83.773,44.975 89.363,43.158 C86.825,35.346 84.466,28.085 82.649,22.494 L61.986,29.21 L68.701,49.872" fill="#62803A"/>
+  </g>
+</defs>
+
+<rect width="2172" height="724" fill="url(#paper)"/>
+<rect x="54" y="42" width="2064" height="640" rx="28" fill="#ffffff" stroke="#ecdfec" stroke-width="2" filter="url(#shadow)"/>
+
+<text x="108" y="100" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="3" fill="#7a6d7d">SLACK VISUAL HISTORY · TWO STAGES</text>
+<text x="108" y="146" font-family="Helvetica,Arial,sans-serif" font-size="35" font-weight="700" fill="#2b1230">From an eleven-color octothorpe to a four-color flower</text>
+<line x1="108" y1="180" x2="2064" y2="180" stroke="#f0e4f0" stroke-width="2"/>
+
+<!-- stage 1 : 2013 -->
+<text x="140" y="230" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="2" fill="#7a6d7d">2013</text>
+<text x="140" y="268" font-family="Helvetica,Arial,sans-serif" font-size="25" font-weight="700" fill="#2b1230">The octothorpe</text>
+<text x="140" y="300" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#6b6470">Eleven colors · rotated 18° · plaid argyle</text>
+<rect x="140" y="330" width="800" height="230" rx="18" fill="#fbf7fb" stroke="#efe4ef"/>
+<g transform="translate(462,363) scale(1.28)" filter="url(#soft)"><use xlink:href="#mark2013"/></g>
+<text x="140" y="602" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#6b6470">Playful · product-linked · fragile across surfaces</text>
+<text x="140" y="632" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#9a90a0">Every channel name began with the character the mark depicted.</text>
+
+<!-- divider -->
+<line x1="1086" y1="214" x2="1086" y2="596" stroke="#f0e4f0" stroke-width="2"/>
+
+<!-- stage 2 : 2019 -->
+<text x="1136" y="230" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="2" fill="#E01E5A">2019</text>
+<text x="1136" y="268" font-family="Helvetica,Arial,sans-serif" font-size="25" font-weight="700" fill="#2b1230">The eight-petal flower</text>
+<text x="1136" y="300" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#6b6470">Four colors · droplets and lozenges · geometry</text>
+<rect x="1136" y="330" width="800" height="230" rx="18" fill="#f7f9fc" stroke="#e4e9f2"/>
+<g transform="translate(1455,364) scale(1.28)"><use xlink:href="#mark2019"/></g>
+<text x="1136" y="602" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#6b6470">Warm · scalable · legible in a single color</text>
+<text x="1136" y="632" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#9a90a0">The four diagonals of the octothorpe became the structural skeleton.</text>
+
+<!-- timeline -->
+<line x1="140" y1="664" x2="1936" y2="664" stroke="#e6d9e6" stroke-width="2"/>
+<circle cx="540" cy="664" r="8" fill="#72C5CD"/>
+<circle cx="540" cy="664" r="3.4" fill="#ffffff"/>
+<circle cx="1536" cy="664" r="8" fill="#E01E5A"/>
+<circle cx="1536" cy="664" r="3.4" fill="#ffffff"/>
+<text x="540" y="694" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#9a90a0">2013 · launch identity</text>
+<text x="1536" y="694" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#9a90a0">2019 · Pentagram deconstruction</text>
+</svg>

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fafafa"/>
+      <stop offset="100%" style="stop-color:#f5f5f5"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="420" fill="url(#bgGrad)"/>
+  
+  <!-- Title -->
+  <text x="600" y="50" font-family="Georgia, serif" font-size="24" fill="#333" text-anchor="middle" font-weight="bold">
+    Logo Evolution
+  </text>
+  
+  <!-- Timeline line -->
+  <line x1="150" y1="120" x2="1050" y2="120" stroke="#ddd" stroke-width="3"/>
+  <line x1="150" y1="120" x2="600" y2="120" stroke="#000" stroke-width="3"/>
+  
+  <!-- Timeline markers -->
+  <circle cx="200" cy="120" r="8" fill="#ccc" stroke="#999" stroke-width="2"/>
+  <circle cx="400" cy="120" r="8" fill="#ccc" stroke="#999" stroke-width="2"/>
+  <circle cx="600" cy="120" r="12" fill="#000" stroke="#000" stroke-width="2"/>
+  
+  <!-- Dates -->
+  <text x="200" y="150" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">2013</text>
+  <text x="400" y="150" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">2015</text>
+  <text x="600" y="150" font-family="Arial, sans-serif" font-size="16" fill="#000" text-anchor="middle" font-weight="bold">2016</text>
+  <text x="900" y="150" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">Present</text>
+  
+  <!-- Phase 1: Maker Group (2013-2016) -->
+  <g transform="translate(200, 250)">
+    <!-- Simple text-based logo representation for Maker Group -->
+    <rect x="-60" y="-40" width="120" height="80" fill="none" stroke="#ccc" stroke-width="2" stroke-dasharray="5,5"/>
+    <text x="0" y="-5" font-family="Arial, sans-serif" font-size="12" fill="#999" text-anchor="middle">Maker Group</text>
+    <text x="0" y="10" font-family="Arial, sans-serif" font-size="10" fill="#bbb" text-anchor="middle">(Early branding)</text>
+  </g>
+  
+  <!-- Arrow -->
+  <g transform="translate(400, 250)">
+    <line x1="-30" y1="0" x2="30" y2="0" stroke="#000" stroke-width="2"/>
+    <polygon points="30,0 20,-5 20,5" fill="#000"/>
+  </g>
+  
+  <!-- Phase 2: Notion Logo Introduction (2016) -->
+  <g transform="translate(600, 250)">
+    <!-- 3D Cube - smaller version -->
+    <g transform="scale(1.2)">
+      <!-- Left face (solid black) -->
+      <polygon points="-50,-30 -50,30 0,60 0,0" fill="#000"/>
+      
+      <!-- Right face (white with black outline) -->
+      <polygon points="0,0 0,60 50,30 50,-30" fill="#fff" stroke="#000" stroke-width="5"/>
+      
+      <!-- Top face (white with black outline) -->
+      <polygon points="-50,-30 0,-60 50,-30 0,0" fill="#fff" stroke="#000" stroke-width="5"/>
+      
+      <!-- Front face outline -->
+      <polygon points="-50,-30 0,0 50,-30 0,-60" fill="none" stroke="#000" stroke-width="5"/>
+      
+      <!-- Hand-drawn serif N -->
+      <g transform="translate(-25, -35)">
+        <path d="M5,0 L5,35 L8,35 L8,8 L32,35 L35,35 L35,0 L32,0 L32,28 L8,0 Z" fill="#000" stroke="none"/>
+        <rect x="3" y="0" width="7" height="3" fill="#000"/>
+        <rect x="3" y="32" width="7" height="3" fill="#000"/>
+        <rect x="30" y="0" width="7" height="3" fill="#000"/>
+        <rect x="30" y="32" width="7" height="3" fill="#000"/>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Arrow -->
+  <g transform="translate(800, 250)">
+    <line x1="-30" y1="0" x2="30" y2="0" stroke="#000" stroke-width="2"/>
+    <polygon points="30,0 20,-5 20,5" fill="#000"/>
+  </g>
+  
+  <!-- Phase 3: Current Notion (2016-Present) - Same logo, emphasized -->
+  <g transform="translate(950, 250)">
+    <!-- Highlight ring -->
+    <circle cx="0" cy="0" r="85" fill="none" stroke="#e8e8e8" stroke-width="2"/>
+    
+    <!-- 3D Cube -->
+    <g transform="scale(1.2)">
+      <!-- Left face (solid black) -->
+      <polygon points="-50,-30 -50,30 0,60 0,0" fill="#000"/>
+      
+      <!-- Right face (white with black outline) -->
+      <polygon points="0,0 0,60 50,30 50,-30" fill="#fff" stroke="#000" stroke-width="5"/>
+      
+      <!-- Top face (white with black outline) -->
+      <polygon points="-50,-30 0,-60 50,-30 0,0" fill="#fff" stroke="#000" stroke-width="5"/>
+      
+      <!-- Front face outline -->
+      <polygon points="-50,-30 0,0 50,-30 0,-60" fill="none" stroke="#000" stroke-width="5"/>
+      
+      <!-- Hand-drawn serif N -->
+      <g transform="translate(-25, -35)">
+        <path d="M5,0 L5,35 L8,35 L8,8 L32,35 L35,35 L35,0 L32,0 L32,28 L8,0 Z" fill="#000" stroke="none"/>
+        <rect x="3" y="0" width="7" height="3" fill="#000"/>
+        <rect x="3" y="32" width="7" height="3" fill="#000"/>
+        <rect x="30" y="0" width="7" height="3" fill="#000"/>
+        <rect x="30" y="32" width="7" height="3" fill="#000"/>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Labels -->
+  <text x="200" y="340" font-family="Arial, sans-serif" font-size="12" fill="#999" text-anchor="middle">Early Phase</text>
+  <text x="600" y="340" font-family="Arial, sans-serif" font-size="14" fill="#000" text-anchor="middle" font-weight="bold">Brand Introduction</text>
+  <text x="950" y="340" font-family="Arial, sans-serif" font-size="14" fill="#000" text-anchor="middle" font-weight="bold">Current Identity</text>
+  
+  <!-- Consistency note -->
+  <rect x="350" y="370" width="500" height="40" fill="#f9f9f9" stroke="#ddd" stroke-width="1"/>
+  <text x="600" y="395" font-family="Arial, sans-serif" font-size="14" fill="#333" text-anchor="middle">
+    ★ Remarkably unchanged since 2016 — Consistency as Brand Strategy
+  </text>
+</svg>

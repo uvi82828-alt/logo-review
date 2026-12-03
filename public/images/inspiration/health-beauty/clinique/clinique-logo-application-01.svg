@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Clinique logo applications</title>
+  <desc id="desc">Clinique logo applied across skincare packaging with signature celadon green.</desc>
+  <rect width="1200" height="630" fill="#f7f5f0"/>
+  <!-- Product bottles mockup -->
+  <rect x="100" y="150" width="180" height="300" rx="10" fill="#ACE1AF" opacity="0.9"/>
+  <text x="190" y="310" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#111">CLINIQUE</text>
+  <rect x="350" y="180" width="200" height="240" rx="8" fill="#fff" stroke="#ACE1AF" stroke-width="3"/>
+  <text x="450" y="310" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#111">CLINIQUE</text>
+  <rect x="620" y="200" width="160" height="200" rx="6" fill="#111"/>
+  <text x="700" y="310" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#ACE1AF">CLINIQUE</text>
+  <circle cx="920" cy="280" r="80" fill="#ACE1AF" opacity="0.3"/>
+  <text x="920" y="285" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#111">C</text>
+  <!-- Caption -->
+  <text x="600" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#766f66">Clean clinical aesthetics · Celadon green · Consistent wordmark</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <style>
+      .bg { fill: #f9fafb; }
+      .grid { stroke: #e5e7eb; stroke-width: 1; }
+      .card { fill: #ffffff; stroke: #e5e7eb; stroke-width: 2; }
+      .icon-bg { fill: #111827; }
+      .n-stroke { fill: none; stroke: #ffffff; stroke-width: 26; stroke-linecap: round; stroke-linejoin: round; }
+      .kicker { fill: #6b7280; font-family: system-ui, -apple-system, sans-serif; font-size: 22px; font-weight: 700; letter-spacing: 6px; }
+      .title { fill: #111827; font-family: system-ui, -apple-system, sans-serif; font-size: 52px; font-weight: 800; letter-spacing: -1px; }
+      .sub { fill: #6b7280; font-family: system-ui, -apple-system, sans-serif; font-size: 22px; }
+      .badge { fill: #f3f4f6; }
+      .badge-text { fill: #374151; font-family: system-ui, -apple-system, sans-serif; font-size: 18px; font-weight: 600; }
+      .chip-fill { fill: #ffffff; }
+      .chip-line { fill: none; stroke: #d1d5db; stroke-width: 2; }
+      .wordmark { fill: #111827; font-family: system-ui, -apple-system, sans-serif; font-size: 30px; font-weight: 700; }
+      .note { fill: #9ca3af; font-family: system-ui, -apple-system, sans-serif; font-size: 16px; }
+      .paper { fill: none; stroke: #e5e7eb; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="1200" height="630"/>
+  <!-- faint grid -->
+  <g opacity="0.6">
+    <line class="grid" x1="0" y1="105" x2="1200" y2="105"/>
+    <line class="grid" x1="0" y1="210" x2="1200" y2="210"/>
+    <line class="grid" x1="0" y1="315" x2="1200" y2="315"/>
+    <line class="grid" x1="0" y1="420" x2="1200" y2="420"/>
+    <line class="grid" x1="0" y1="525" x2="1200" y2="525"/>
+  </g>
+
+  <!-- left copy block -->
+  <text class="kicker" x="80" y="150">BRAND IDENTITY BREAKDOWN</text>
+  <text class="title" x="80" y="215">The Hand-drawn N</text>
+  <text class="title" x="80" y="275">of Notion</text>
+  <text class="sub" x="80" y="330">A single black square, one hand-drawn letter,</text>
+  <text class="sub" x="80" y="360">and the quiet confidence of minimalist design.</text>
+
+  <!-- badges -->
+  <rect class="badge" x="80" y="395" width="150" height="44" rx="22"/>
+  <text class="badge-text" x="155" y="424" text-anchor="middle">Minimalist</text>
+  <rect class="badge" x="245" y="395" width="160" height="44" rx="22"/>
+  <text class="badge-text" x="325" y="424" text-anchor="middle">Hand-drawn</text>
+  <rect class="badge" x="420" y="395" width="120" height="44" rx="22"/>
+  <text class="badge-text" x="480" y="424" text-anchor="middle">Black · White</text>
+
+  <!-- right visual: black rounded square with hand-drawn N -->
+  <g transform="translate(700 90)">
+    <!-- glow -->
+    <rect x="-30" y="-30" width="380" height="380" rx="90" fill="#ffffff" opacity="0.8"/>
+    <!-- app-icon square -->
+    <rect class="icon-bg" x="0" y="0" width="320" height="320" rx="72"/>
+    <!-- hand-drawn N, continuous stroke -->
+    <path class="n-stroke" d="M 106 92 C 102 150, 103 205, 110 236 C 112 246, 118 250, 124 244 L 216 100 C 220 92, 226 94, 226 102 L 216 238 C 215 246, 222 252, 229 244 C 233 238, 233 160, 231 92"/>
+    <!-- paper card bottom -->
+    <rect class="paper" x="20" y="352" width="280" height="46" rx="14"/>
+    <text class="wordmark" x="160" y="382" text-anchor="middle">Notion</text>
+  </g>
+
+  <!-- bottom note -->
+  <text class="note" x="80" y="580">Original editorial illustration for Logo Review; not an official Notion asset.</text>
+</svg>

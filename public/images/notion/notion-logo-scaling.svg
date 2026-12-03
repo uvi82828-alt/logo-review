@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fafafa"/>
+      <stop offset="100%" style="stop-color:#f5f5f5"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="500" fill="url(#bgGrad)"/>
+  
+  <!-- Title -->
+  <text x="600" y="40" font-family="Georgia, serif" font-size="24" fill="#333" text-anchor="middle" font-weight="bold">
+    Scaling Test — Recognition at Every Size
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="65" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">
+    How the thick lines and bold serif N maintain legibility across digital interfaces
+  </text>
+  
+  <!-- Scale 1: Favicon (16x16) -->
+  <g transform="translate(100, 180)">
+    <rect x="-30" y="-30" width="60" height="60" fill="#fff" stroke="#eee" stroke-width="1"/>
+    
+    <!-- Mini cube for favicon -->
+    <g transform="scale(0.18)">
+      <polygon points="-50,-30 -50,30 0,60 0,0" fill="#000"/>
+      <polygon points="0,0 0,60 50,30 50,-30" fill="#fff" stroke="#000" stroke-width="5"/>
+      <polygon points="-50,-30 0,-60 50,-30 0,0" fill="#fff" stroke="#000" stroke-width="5"/>
+      <g transform="translate(-25, -35)">
+        <path d="M5,0 L5,35 L8,35 L8,8 L32,35 L35,35 L35,0 L32,0 L32,28 L8,0 Z" fill="#000" stroke="none"/>
+      </g>
+    </g>
+    
+    <text x="0" y="55" font-family="Arial, sans-serif" font-size="11" fill="#666" text-anchor="middle">Favicon</text>
+    <text x="0" y="70" font-family="Arial, sans-serif" font-size="10" fill="#999" text-anchor="middle">16×16px</text>
+  </g>
+  
+  <!-- Scale 2: Browser Tab (32x32) -->
+  <g transform="translate(220, 180)">
+    <rect x="-45" y="-35" width="90" height="70" fill="#fff" stroke="#eee" stroke-width="1"/>
+    
+    <!-- Mini cube for browser tab -->
+    <g transform="scale(0.35)">
+      <polygon points="-50,-30 -50,30 0,60 0,0" fill="#000"/>
+      <polygon points="0,0 0,60 50,30 50,-30" fill="#fff" stroke="#000" stroke-width="5"/>
+      <polygon points="-50,-30 0,-60 50,-30 0,0" fill="#fff" stroke="#000" stroke-width="5"/>
+      <g transform="translate(-25, -35)">
+        <path d="M5,0 L5,35 L8,35 L8,8 L32,35 L35,35 L35,0 L32,0 L32,28 L8,0 Z" fill="#000" stroke="none"/>
+        <rect x="3" y="0" width="7" height="3" fill="#000"/>
+        <rect x="3" y="32" width="7" height="3" fill="#000"/>
+        <rect x="30" y="0" width="7" height="3" fill="#000"/>
+        <rect x="30" y="32" width="7" height="3" fill="#000"/>
+      </g>
+    </g>
+    
+    <text x="0" y="55" font-family="Arial, sans-serif" font-size="11" fill="#666" text-anchor="middle">Browser Tab</text>
+    <text x="0" y="70" font-family="Arial, sans-serif" font-size="10" fill="#999" text-anchor="middle">32×32px</text>
+  </g>
+  
+  <!-- Scale 3: App Icon (64x64) -->
+  <g transform="translate(370, 180)">
+    <rect x="-60" y="-60" width="120" height="120" fill="#fff" stroke="#eee" stroke-width="1" rx="12"/>
+    
+    <!-- App icon cube -->
+    <g transform="scale(0.7)">
+      <polygon points="-50,-30 -50,30 0,60 0,0" fill="#000"/>
+      <polygon points="0,0 0,60 50,30 50,-30" fill="#fff" stroke="#000" stroke-width="5"/>
+      <polygon points="-50,-30 0,-60 50,-30 0,0" fill="#fff" stroke="#000" stroke-width="5"/>
+      <g transform="translate(-25, -35)">
+        <path d="M5,0 L5,35 L8,35 L8,8 L32,35 L35,35 L35,0 L32,0 L32,28 L8,0 Z" fill="#000" stroke="none"/>
+        <rect x="3" y="0" width="7" height="3" fill="#000"/>
+        <rect x="3" y="32" width="7" height="3" fill="#000"/>
+        <rect x="30" y="0" width="7" height="3" fill="#000"/>
+        <rect x="30" y="32" width="7" height="3" fill="#000"/>
+      </g>
+    </g>
+    
+    <text x="0" y="80" font-family="Arial, sans-serif" font-size="11" fill="#666" text-anchor="middle">App Icon</text>
+    <text x="0" y="95" font-family="Arial, sans-serif" font-size="10" fill="#999" text-anchor="middle">64×64px</text>
+  </g>
+  
+  <!-- Scale 4: Button (128x128) -->
+  <g transform="translate(550, 180)">
+    <rect x="-85" y="-85" width="170" height="170" fill="#fff" stroke="#eee" stroke-width="1" rx="8"/>
+    
+    <!-- Button size cube -->
+    <g transform="scale(1.4)">
+      <polygon points="-50,-30 -50,30 0,60 0,0" fill="#000"/>
+      <polygon points="0,0 0,60 50,30 50,-30" fill="#fff" stroke="#000" stroke-width="5"/>
+      <polygon points="-50,-30 0,-60 50,-30 0,0" fill="#fff" stroke="#000" stroke-width="5"/>
+      <g transform="translate(-25, -35)">
+        <path d="M5,0 L5,35 L8,35 L8,8 L32,35 L35,35 L35,0 L32,0 L32,28 L8,0 Z" fill="#000" stroke="none"/>
+        <rect x="3" y="0" width="7" height="3" fill="#000"/>
+        <rect x="3" y="32" width="7" height="3" fill="#000"/>
+        <rect x="30" y="0" width="7" height="3" fill="#000"/>
+        <rect x="30" y="32" width="7" height="3" fill="#000"/>
+      </g>
+    </g>
+    
+    <text x="0" y="105" font-family="Arial, sans-serif" font-size="11" fill="#666" text-anchor="middle">Button</text>
+    <text x="0" y="120" font-family="Arial, sans-serif" font-size="10" fill="#999" text-anchor="middle">128×128px</text>
+  </g>
+  
+  <!-- Scale 5: Web Display (256x256) -->
+  <g transform="translate(780, 180)">
+    <rect x="-145" y="-145" width="290" height="290" fill="#fff" stroke="#eee" stroke-width="1" rx="4"/>
+    
+    <!-- Web display cube -->
+    <g transform="scale(2.8)">
+      <polygon points="-50,-30 -50,30 0,60 0,0" fill="#000"/>
+      <polygon points="0,0 0,60 50,30 50,-30" fill="#fff" stroke="#000" stroke-width="5"/>
+      <polygon points="-50,-30 0,-60 50,-30 0,0" fill="#fff" stroke="#000" stroke-width="5"/>
+      <g transform="translate(-25, -35)">
+        <path d="M5,0 L5,35 L8,35 L8,8 L32,35 L35,35 L35,0 L32,0 L32,28 L8,0 Z" fill="#000" stroke="none"/>
+        <rect x="3" y="0" width="7" height="3" fill="#000"/>
+        <rect x="3" y="32" width="7" height="3" fill="#000"/>
+        <rect x="30" y="0" width="7" height="3" fill="#000"/>
+        <rect x="30" y="32" width="7" height="3" fill="#000"/>
+      </g>
+    </g>
+    
+    <text x="0" y="165" font-family="Arial, sans-serif" font-size="11" fill="#666" text-anchor="middle">Web Display</text>
+    <text x="0" y="180" font-family="Arial, sans-serif" font-size="10" fill="#999" text-anchor="middle">256×256px</text>
+  </g>
+  
+  <!-- Scale 6: Presentation (512x512 equivalent - large) -->
+  <g transform="translate(1050, 180)">
+    <rect x="-130" y="-130" width="260" height="260" fill="#fff" stroke="#eee" stroke-width="1"/>
+    
+    <!-- Large presentation cube -->
+    <g transform="scale(2.5)">
+      <polygon points="-50,-30 -50,30 0,60 0,0" fill="#000"/>
+      <polygon points="0,0 0,60 50,30 50,-30" fill="#fff" stroke="#000" stroke-width="5"/>
+      <polygon points="-50,-30 0,-60 50,-30 0,0" fill="#fff" stroke="#000" stroke-width="5"/>
+      <g transform="translate(-25, -35)">
+        <path d="M5,0 L5,35 L8,35 L8,8 L32,35 L35,35 L35,0 L32,0 L32,28 L8,0 Z" fill="#000" stroke="none"/>
+        <rect x="3" y="0" width="7" height="3" fill="#000"/>
+        <rect x="3" y="32" width="7" height="3" fill="#000"/>
+        <rect x="30" y="0" width="7" height="3" fill="#000"/>
+        <rect x="30" y="32" width="7" height="3" fill="#000"/>
+      </g>
+    </g>
+    
+    <text x="0" y="150" font-family="Arial, sans-serif" font-size="11" fill="#666" text-anchor="middle">Presentation</text>
+    <text x="0" y="165" font-family="Arial, sans-serif" font-size="10" fill="#999" text-anchor="middle">512×512px+</text>
+  </g>
+  
+  <!-- Bottom annotation -->
+  <rect x="100" y="400" width="1000" height="80" fill="#f9f9f9" stroke="#ddd" stroke-width="1" rx="4"/>
+  
+  <text x="600" y="430" font-family="Arial, sans-serif" font-size="14" fill="#333" text-anchor="middle" font-weight="bold">
+    Key Design Features Enable Scalability:
+  </text>
+  
+  <text x="300" y="460" font-family="Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle">
+    ✓ Thick black outlines
+  </text>
+  <text x="600" y="460" font-family="Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle">
+    ✓ Bold geometric cube shape
+  </text>
+  <text x="900" y="460" font-family="Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle">
+    ✓ High contrast black &amp; white
+  </text>
+</svg>

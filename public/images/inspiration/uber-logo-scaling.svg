@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <defs>
+    <style>
+      .label { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+      .name { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 600; fill: #374151; }
+      .size { font-family: system-ui, -apple-system, sans-serif; font-size: 10px; fill: #9ca3af; }
+      .flow { font-family: system-ui, -apple-system, sans-serif; font-size: 22px; fill: #d1d5db; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="400" fill="#f9fafb"/>
+  
+  <!-- Header -->
+  <text x="400" y="55" class="label" fill="#9ca3af" text-anchor="middle">SCALING THE SAME WORDMARK</text>
+  
+  <!-- ============ 1. APP ICON ============ -->
+  <rect x="55" y="95" width="130" height="220" fill="#ffffff" stroke="#e5e7eb" stroke-width="2" rx="12"/>
+  
+  <!-- App icon square -->
+  <rect x="85" y="120" width="70" height="70" rx="16" fill="#111827"/>
+  <text x="120" y="166" font-family="system-ui, 'Helvetica Neue', sans-serif" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="-0.5">Uber</text>
+  
+  <text x="120" y="255" class="name" text-anchor="middle">App Icon</text>
+  <text x="120" y="272" class="size" text-anchor="middle">40 × 40 px</text>
+  
+  <!-- Flow arrow -->
+  <text x="195" y="200" class="flow" text-anchor="middle">→</text>
+  
+  <!-- ============ 2. PHONE SCREEN ============ -->
+  <rect x="215" y="95" width="150" height="220" fill="#ffffff" stroke="#e5e7eb" stroke-width="2" rx="12"/>
+  
+  <!-- Phone outline -->
+  <rect x="235" y="125" width="110" height="120" fill="#111827" rx="14"/>
+  <text x="290" y="190" font-family="system-ui, 'Helvetica Neue', sans-serif" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="-0.5">Uber</text>
+  <rect x="275" y="135" width="30" height="5" fill="#ffffff" opacity="0.3" rx="2.5"/>
+  
+  <text x="290" y="268" class="name" text-anchor="middle">Phone Screen</text>
+  <text x="290" y="285" class="size" text-anchor="middle">~200 px wide</text>
+  
+  <!-- Flow arrow -->
+  <text x="375" y="200" class="flow" text-anchor="middle">→</text>
+  
+  <!-- ============ 3. WINDSHIELD STICKER ============ -->
+  <rect x="395" y="95" width="155" height="220" fill="#ffffff" stroke="#e5e7eb" stroke-width="2" rx="12"/>
+  
+  <!-- Sticker: rounded rectangle with wordmark -->
+  <rect x="415" y="130" width="115" height="90" rx="10" fill="#111827"/>
+  <text x="472" y="188" font-family="system-ui, 'Helvetica Neue', sans-serif" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="-0.5">Uber</text>
+  
+  <text x="472" y="248" class="name" text-anchor="middle">Windshield Sticker</text>
+  <text x="472" y="265" class="size" text-anchor="middle">~4 in wide</text>
+  
+  <!-- Flow arrow -->
+  <text x="560" y="200" class="flow" text-anchor="middle">→</text>
+  
+  <!-- ============ 4. BILLBOARD ============ -->
+  <rect x="580" y="95" width="165" height="220" fill="#ffffff" stroke="#e5e7eb" stroke-width="2" rx="12"/>
+  
+  <!-- Billboard -->
+  <rect x="595" y="125" width="135" height="80" fill="#111827"/>
+  <rect x="625" y="205" width="75" height="6" fill="#d1d5db"/>
+  <rect x="620" y="211" width="6" height="35" fill="#9ca3af"/>
+  <rect x="699" y="211" width="6" height="35" fill="#9ca3af"/>
+  <text x="662" y="180" font-family="system-ui, 'Helvetica Neue', sans-serif" font-size="40" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="-0.5">Uber</text>
+  
+  <text x="662" y="258" class="name" text-anchor="middle">Billboard</text>
+  <text x="662" y="275" class="size" text-anchor="middle">20+ ft wide</text>
+  
+  <!-- Footer -->
+  <text x="400" y="355" font-family="system-ui" font-size="14" font-weight="600" fill="#111827" text-anchor="middle">Same wordmark, any size</text>
+</svg>

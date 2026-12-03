@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {"noEmit": true},
+  "include": ["next-env.d.ts", "app/blog/why-your-logo-looks-outdated/page.tsx", "lib/**/*.ts", "components/**/*.tsx"]
+}

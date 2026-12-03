@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="20" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Dark background -->
+  <rect width="1200" height="630" fill="#191414"/>
+  
+  <!-- Subtle green glow effect -->
+  <circle cx="600" cy="315" r="180" fill="#1DB954" opacity="0.15"/>
+  <circle cx="600" cy="315" r="130" fill="#1DB954" opacity="0.1"/>
+  
+  <!-- Spotify Logo Mark -->
+  <g transform="translate(600, 315)" filter="url(#glow)">
+    <!-- Green circle -->
+    <circle cx="0" cy="0" r="110" fill="#1DB954"/>
+    
+    <!-- Sound wave arcs - tilted at approximately 12 degrees -->
+    <!-- Arc 1 (bottom) -->
+    <path d="M -50 -15 
+             A 70 70 0 0 1 50 -15
+             A 70 70 0 0 1 50 5
+             A 50 50 0 0 0 -50 5
+             A 70 70 0 0 1 -50 -15 Z" 
+          fill="white" transform="rotate(-12)"/>
+    
+    <!-- Arc 2 (middle) -->
+    <path d="M -65 5 
+             A 85 85 0 0 1 65 5
+             A 85 85 0 0 1 65 30
+             A 60 60 0 0 0 -65 30
+             A 85 85 0 0 1 -65 5 Z" 
+          fill="white" transform="rotate(-12)"/>
+    
+    <!-- Arc 3 (top) -->
+    <path d="M -80 25 
+             A 100 100 0 0 1 80 25
+             A 100 100 0 0 1 80 55
+             A 70 70 0 0 0 -80 55
+             A 100 100 0 0 1 -80 25 Z" 
+          fill="white" transform="rotate(-12)"/>
+  </g>
+  
+  <!-- Alt text for accessibility -->
+  <title>Spotify logo with green sound wave arcs on a dark background</title>
+  <desc>Spotify logo featuring a green circle with three white sound wave arcs, creating a dynamic audio visualization effect</desc>
+</svg>

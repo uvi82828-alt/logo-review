@@ -1,0 +1,107 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef2f2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fee2e2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="600" fill="url(#bgGrad)"/>
+  
+  <!-- Grid lines -->
+  <g stroke="#FEE2E2" stroke-width="1" opacity="0.5">
+    <line x1="50" y1="100" x2="550" y2="100"/>
+    <line x1="50" y1="200" x2="550" y2="200"/>
+    <line x1="50" y1="300" x2="550" y2="300"/>
+    <line x1="50" y1="400" x2="550" y2="400"/>
+    <line x1="50" y1="500" x2="550" y2="500"/>
+  </g>
+  
+  <!-- Title -->
+  <text x="300" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#7F1D1D" font-weight="600">SPENCERIAN SCRIPT DETAILS</text>
+  
+  <!-- Large C demonstration -->
+  <text x="150" y="180" font-family="Georgia, serif" font-size="100" fill="#F40009" font-style="italic">C</text>
+  
+  <!-- Annotation: Lead-in stroke -->
+  <line x1="80" y1="120" x2="120" y2="140" stroke="#F40009" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="60" y="115" font-family="Arial, sans-serif" font-size="11" fill="#7F1D1D">Lead-in stroke</text>
+  
+  <!-- Annotation: Main shade -->
+  <line x1="200" y1="160" x2="170" y2="180" stroke="#F40009" stroke-width="2"/>
+  <text x="205" y="155" font-family="Arial, sans-serif" font-size="11" fill="#7F1D1D">Main shade</text>
+  
+  <!-- Lowercase 'o' demonstration -->
+  <text x="280" y="180" font-family="Georgia, serif" font-size="100" fill="#F40009" font-style="italic">o</text>
+  
+  <!-- Annotation: Oval base -->
+  <line x1="250" y1="220" x2="280" y2="200" stroke="#F40009" stroke-width="2"/>
+  <text x="220" y="230" font-family="Arial, sans-serif" font-size="11" fill="#7F1D1D">Oval base</text>
+  
+  <!-- Second 'C' demonstration -->
+  <text x="410" y="180" font-family="Georgia, serif" font-size="100" fill="#F40009" font-style="italic">C</text>
+  
+  <!-- Annotation: Exit stroke -->
+  <line x1="480" y1="160" x2="500" y2="180" stroke="#F40009" stroke-width="2"/>
+  <text x="485" y="145" font-family="Arial, sans-serif" font-size="11" fill="#7F1D1D">Exit stroke</text>
+  
+  <!-- Connector line showing flow -->
+  <path d="M 200 180 Q 240 160 260 180 T 340 180 Q 380 160 400 180" stroke="#F40009" stroke-width="2" fill="none" stroke-dasharray="5,5" opacity="0.4"/>
+  <text x="300" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#7F1D1D" font-style="italic">Continuous flow</text>
+  
+  <!-- Rhythm demonstration -->
+  <text x="80" y="360" font-family="Georgia, serif" font-size="60" fill="#F40009" font-style="italic">C</text>
+  <text x="140" y="360" font-family="Georgia, serif" font-size="60" fill="#F40009" font-style="italic">o</text>
+  <text x="190" y="360" font-family="Georgia, serif" font-size="60" fill="#F40009" font-style="italic">c</text>
+  <text x="240" y="360" font-family="Georgia, serif" font-size="60" fill="#F40009" font-style="italic">a</text>
+  
+  <!-- Rhythm arrows -->
+  <g stroke="#F40009" stroke-width="1.5" fill="none" opacity="0.6">
+    <path d="M 90 380 Q 120 400 150 380" />
+    <path d="M 150 380 Q 180 400 210 380" />
+    <path d="M 210 380 Q 240 400 270 380" />
+  </g>
+  
+  <!-- Annotation: Rhythm -->
+  <text x="175" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#7F1D1D">Rhythmic connection</text>
+  
+  <!-- Slant demonstration -->
+  <g transform="translate(350, 280)">
+    <text x="0" y="80" font-family="Georgia, serif" font-size="60" fill="#F40009" font-style="italic">C</text>
+    <!-- Slant guide lines -->
+    <line x1="30" y1="20" x2="30" y2="90" stroke="#F40009" stroke-width="1" stroke-dasharray="3,3" opacity="0.4"/>
+    <line x1="0" y1="20" x2="60" y2="20" stroke="#F40009" stroke-width="1" stroke-dasharray="3,3" opacity="0.4"/>
+    <!-- Slant angle indicator -->
+    <path d="M 30 20 L 30 90" stroke="#F40009" stroke-width="2" marker-end="url(#arrowhead)"/>
+    <text x="40" y="60" font-family="Arial, sans-serif" font-size="10" fill="#7F1D1D">52° slant</text>
+  </g>
+  
+  <!-- Weight variation demonstration -->
+  <g transform="translate(100, 450)">
+    <text x="0" y="40" font-family="Georgia, serif" font-size="50" fill="#F40009" font-style="italic">a</text>
+    <!-- Weight annotations -->
+    <line x1="5" y1="20" x2="5" y2="45" stroke="#F40009" stroke-width="1"/>
+    <text x="-20" y="35" font-family="Arial, sans-serif" font-size="9" fill="#7F1D1D">Thin</text>
+    <line x1="25" y1="20" x2="25" y2="45" stroke="#F40009" stroke-width="3"/>
+    <text x="28" y="35" font-family="Arial, sans-serif" font-size="9" fill="#7F1D1D">Shaded</text>
+  </g>
+  
+  <!-- Key characteristics box -->
+  <rect x="350" y="450" width="200" height="100" rx="8" fill="white" stroke="#FEE2E2" stroke-width="2"/>
+  <text x="360" y="475" font-family="Arial, sans-serif" font-size="12" fill="#F40009" font-weight="600">Key Characteristics:</text>
+  <text x="360" y="495" font-family="Arial, sans-serif" font-size="10" fill="#7F1D1D">• Oval-based letterforms</text>
+  <text x="360" y="510" font-family="Arial, sans-serif" font-size="10" fill="#7F1D1D">• 52° slant angle</text>
+  <text x="360" y="525" font-family="Arial, sans-serif" font-size="10" fill="#7F1D1D">• Rhythmic connections</text>
+  <text x="360" y="540" font-family="Arial, sans-serif" font-size="10" fill="#7F1D1D">• Shaded downstrokes</text>
+  
+  <!-- Arrowhead marker definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#F40009" />
+    </marker>
+  </defs>
+  
+  <!-- Source note -->
+  <text x="300" y="580" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#9CA3AF">Original editorial illustration for Logo Review analysis</text>
+</svg>

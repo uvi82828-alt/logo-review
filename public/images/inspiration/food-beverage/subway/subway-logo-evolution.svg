@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="timelineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#E0E0E0"/>
+      <stop offset="100%" style="stop-color:#F5F5F5"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#timelineGradient)"/>
+  
+  <!-- Timeline base line -->
+  <line x1="50" y1="150" x2="1150" y2="150" stroke="#008938" stroke-width="3"/>
+  
+  <!-- Timeline nodes and labels -->
+  <!-- 1965-1968: Pete's Super Submarines -->
+  <g transform="translate(100, 150)">
+    <circle cx="0" cy="0" r="25" fill="#FF6B6B" stroke="#C92A2A" stroke-width="2"/>
+    <text x="0" y="5" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle" font-weight="bold">1965</text>
+    <text x="0" y="-50" font-family="Arial, sans-serif" font-size="11" fill="#333" text-anchor="middle">Pete's Super</text>
+    <text x="0" y="-35" font-family="Arial, sans-serif" font-size="11" fill="#333" text-anchor="middle">Submarines</text>
+    <text x="0" y="70" font-family="Arial, sans-serif" font-size="9" fill="#666" text-anchor="middle">Red/Blue text</text>
+  </g>
+  
+  <!-- 1968-1972: Subway Name -->
+  <g transform="translate(320, 150)">
+    <circle cx="0" cy="0" r="25" fill="#4A90E2" stroke="#2E5BBA" stroke-width="2"/>
+    <text x="0" y="5" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle" font-weight="bold">1968</text>
+    <text x="0" y="-50" font-family="Arial, sans-serif" font-size="11" fill="#333" text-anchor="middle">Subway</text>
+    <text x="0" y="-35" font-family="Arial, sans-serif" font-size="11" fill="#333" text-anchor="middle">Name</text>
+    <text x="0" y="70" font-family="Arial, sans-serif" font-size="9" fill="#666" text-anchor="middle">Block letters</text>
+  </g>
+  
+  <!-- 1972-2002: Arrow Era -->
+  <g transform="translate(540, 150)">
+    <circle cx="0" cy="0" r="30" fill="#008938" stroke="#006B2D" stroke-width="2"/>
+    <text x="0" y="5" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle" font-weight="bold">1972</text>
+    <text x="0" y="-55" font-family="Arial, sans-serif" font-size="11" fill="#333" text-anchor="middle">Arrow Era</text>
+    <text x="0" y="-40" font-family="Arial, sans-serif" font-size="11" fill="#333" text-anchor="middle">Begins</text>
+    <text x="0" y="75" font-family="Arial, sans-serif" font-size="9" fill="#666" text-anchor="middle">Yellow w/ green outline</text>
+    <!-- Small arrow icon -->
+    <path d="M -15 20 L 15 20 L 15 15 L 25 25 L 15 35 L 15 30 L -15 30 Z" fill="#FFC72C" opacity="0.6"/>
+  </g>
+  
+  <!-- 2002-2016: Digital Refinement -->
+  <g transform="translate(760, 150)">
+    <circle cx="0" cy="0" r="25" fill="#00A651" stroke="#008938" stroke-width="2"/>
+    <text x="0" y="5" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle" font-weight="bold">2002</text>
+    <text x="0" y="-50" font-family="Arial, sans-serif" font-size="11" fill="#333" text-anchor="middle">Digital</text>
+    <text x="0" y="-35" font-family="Arial, sans-serif" font-size="11" fill="#333" text-anchor="middle">Refinement</text>
+    <text x="0" y="70" font-family="Arial, sans-serif" font-size="9" fill="#666" text-anchor="middle">Cleaner proportions</text>
+  </g>
+  
+  <!-- 2016-Present: Fresh Forward -->
+  <g transform="translate(980, 150)">
+    <circle cx="0" cy="0" r="30" fill="#00C853" stroke="#00A651" stroke-width="3"/>
+    <text x="0" y="5" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle" font-weight="bold">2016</text>
+    <text x="0" y="-55" font-family="Arial, sans-serif" font-size="11" fill="#333" text-anchor="middle">Fresh Forward</text>
+    <text x="0" y="-40" font-family="Arial, sans-serif" font-size="11" fill="#333" text-anchor="middle">by Turner Duckworth</text>
+    <text x="0" y="75" font-family="Arial, sans-serif" font-size="9" fill="#666" text-anchor="middle">Bold, clean, modern</text>
+    <!-- Star badge -->
+    <polygon points="100,130 103,140 113,140 105,147 108,157 100,151 92,157 95,147 87,140 97,140" fill="#FFC72C" opacity="0.6"/>
+  </g>
+  
+  <!-- Current indicator -->
+  <g transform="translate(1100, 150)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="10" fill="#008938" text-anchor="start" font-weight="bold">PRESENT</text>
+  </g>
+  
+  <!-- Subtle decorative elements -->
+  <g opacity="0.1">
+    <circle cx="50" cy="50" r="30" fill="#008938"/>
+    <circle cx="1150" cy="250" r="35" fill="#FFC72C"/>
+  </g>
+</svg>

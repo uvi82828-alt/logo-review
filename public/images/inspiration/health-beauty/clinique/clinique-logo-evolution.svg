@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Clinique logo evolution timeline</title>
+  <desc id="desc">The consistent Clinique wordmark maintained since 1968 founding.</desc>
+  <rect width="1200" height="630" fill="#111"/>
+  <!-- Timeline markers -->
+  <line x1="150" y1="315" x2="1050" y2="315" stroke="#ACE1AF" stroke-width="2"/>
+  <circle cx="250" cy="315" r="8" fill="#ACE1AF"/>
+  <circle cx="600" cy="315" r="8" fill="#ACE1AF"/>
+  <circle cx="950" cy="315" r="8" fill="#ACE1AF"/>
+  <!-- Year labels -->
+  <text x="250" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ACE1AF">1968</text>
+  <text x="600" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ACE1AF">1990s</text>
+  <text x="950" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ACE1AF">Today</text>
+  <!-- Logo representations -->
+  <text x="250" y="380" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#fff">CLINIQUE</text>
+  <text x="600" y="380" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#fff">CLINIQUE</text>
+  <text x="950" y="380" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#fff">CLINIQUE</text>
+  <!-- Descriptions -->
+  <text x="250" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#999">Wordmark with horizontal lines</text>
+  <text x="600" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#999">Celadon green packaging</text>
+  <text x="950" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#999">Consistent identity</text>
+  <text x="600" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#ACE1AF">50+ YEARS OF CONSISTENCY</text>
+</svg>

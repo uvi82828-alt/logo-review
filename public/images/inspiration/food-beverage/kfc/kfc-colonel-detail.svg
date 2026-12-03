@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FAF8F6"/>
+      <stop offset="100%" style="stop-color:#F2EEEA"/>
+    </linearGradient>
+    <linearGradient id="portraitBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF"/>
+      <stop offset="100%" style="stop-color:#F7F7F7"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1000" height="700" fill="url(#bgGradient)"/>
+  
+  <!-- Title -->
+  <text x="500" y="50" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1A1A1A" text-anchor="middle">Colonel Sanders Portrait Details</text>
+  
+  <!-- Main portrait panel -->
+  <g transform="translate(300, 110)">
+    <rect x="0" y="0" width="400" height="500" rx="24" fill="url(#portraitBg)" stroke="#E0D8D0" stroke-width="2"/>
+    
+    <!-- Main portrait -->
+    <g transform="translate(200, 240)">
+      <!-- Hair silhouette -->
+      <path d="M -95 -110 
+               Q -125 -80 -130 -35
+               Q -135 20 -115 75
+               Q -90 135 -55 175
+               Q 0 205 55 175
+               Q 90 135 115 75
+               Q 135 20 130 -35
+               Q 125 -80 95 -110
+               Q 55 -145 0 -150
+               Q -55 -145 -95 -110 Z"
+            fill="#FFFFFF"/>
+      
+      <!-- Face -->
+      <ellipse cx="0" cy="10" rx="92" ry="118" fill="#F5E6D3"/>
+      
+      <!-- Glasses -->
+      <rect x="-68" y="-32" width="56" height="42" rx="8" fill="none" stroke="#1A1A1A" stroke-width="4"/>
+      <rect x="12" y="-32" width="56" height="42" rx="8" fill="none" stroke="#1A1A1A" stroke-width="4"/>
+      <line x1="-12" y1="-11" x2="12" y2="-11" stroke="#1A1A1A" stroke-width="4"/>
+      <line x1="-68" y1="-11" x2="-98" y2="-20" stroke="#1A1A1A" stroke-width="3"/>
+      <line x1="68" y1="-11" x2="98" y2="-20" stroke="#1A1A1A" stroke-width="3"/>
+      
+      <!-- Eyes -->
+      <circle cx="-40" cy="-11" r="7" fill="#1A1A1A"/>
+      <circle cx="40" cy="-11" r="7" fill="#1A1A1A"/>
+      
+      <!-- Nose -->
+      <path d="M -10 5 Q 0 28 10 5" fill="none" stroke="#C9A87C" stroke-width="3" stroke-linecap="round"/>
+      
+      <!-- Signature mustache -->
+      <path d="M -58 45 Q -30 62 0 56 Q 30 62 58 45 Q 32 38 0 42 Q -32 38 -58 45 Z" fill="#1A1A1A"/>
+      
+      <!-- Goatee -->
+      <path d="M -26 80 Q 0 102 26 80 Q 18 106 0 112 Q -18 106 -26 80 Z" fill="#1A1A1A"/>
+      
+      <!-- White suit collar -->
+      <path d="M -82 122 L -112 160 L -72 172 L 0 144 L 72 172 L 112 160 L 82 122" 
+            fill="#FFFFFF" stroke="#E0E0E0" stroke-width="2"/>
+      
+      <!-- Bow tie -->
+      <path d="M -30 138 Q -50 151 -30 166 L 0 150 L 30 166 Q 50 151 30 138 L 0 150 Z" fill="#1A1A1A"/>
+      
+      <!-- Decorative facial contour -->
+      <path d="M -74 32 Q -70 70 -48 98" fill="none" stroke="#E9D3B4" stroke-width="2" opacity="0.8"/>
+      <path d="M 74 32 Q 70 70 48 98" fill="none" stroke="#E9D3B4" stroke-width="2" opacity="0.8"/>
+    </g>
+  </g>
+  
+  <!-- Annotation callouts -->
+  <g font-family="Arial, sans-serif">
+    <!-- Glasses -->
+    <line x1="280" y1="210" x2="170" y2="170" stroke="#E4002B" stroke-width="3"/>
+    <circle cx="170" cy="170" r="6" fill="#E4002B"/>
+    <rect x="40" y="135" width="120" height="50" rx="10" fill="#FFFFFF" stroke="#E4002B" stroke-width="2"/>
+    <text x="100" y="155" font-size="15" font-weight="700" fill="#E4002B" text-anchor="middle">Signature</text>
+    <text x="100" y="173" font-size="13" fill="#444444" text-anchor="middle">wire-frame</text>
+    <text x="100" y="188" font-size="13" fill="#444444" text-anchor="middle">glasses</text>
+    
+    <!-- Bow tie -->
+    <line x1="415" y1="395" x2="210" y2="505" stroke="#E4002B" stroke-width="3"/>
+    <circle cx="210" cy="505" r="6" fill="#E4002B"/>
+    <rect x="50" y="475" width="140" height="52" rx="10" fill="#FFFFFF" stroke="#E4002B" stroke-width="2"/>
+    <text x="120" y="496" font-size="15" font-weight="700" fill="#E4002B" text-anchor="middle">Black ribbon</text>
+    <text x="120" y="514" font-size="13" fill="#444444" text-anchor="middle">bow tie marks</text>
+    <text x="120" y="529" font-size="13" fill="#444444" text-anchor="middle">southern heritage</text>
+    
+    <!-- Mustache -->
+    <line x1="500" y1="275" x2="820" y2="180" stroke="#E4002B" stroke-width="3"/>
+    <circle cx="820" cy="180" r="6" fill="#E4002B"/>
+    <rect x="835" y="145" width="125" height="52" rx="10" fill="#FFFFFF" stroke="#E4002B" stroke-width="2"/>
+    <text x="897" y="165" font-size="15" font-weight="700" fill="#E4002B" text-anchor="middle">Mustache</text>
+    <text x="897" y="183" font-size="13" fill="#444444" text-anchor="middle">iconic face</text>
+    <text x="897" y="198" font-size="13" fill="#444444" text-anchor="middle">anchor</text>
+    
+    <!-- Goatee -->
+    <line x1="500" y1="335" x2="840" y2="330" stroke="#E4002B" stroke-width="3"/>
+    <circle cx="840" cy="330" r="6" fill="#E4002B"/>
+    <rect x="855" y="300" width="105" height="50" rx="10" fill="#FFFFFF" stroke="#E4002B" stroke-width="2"/>
+    <text x="907" y="320" font-size="15" font-weight="700" fill="#E4002B" text-anchor="middle">Goatee</text>
+    <text x="907" y="338" font-size="13" fill="#444444" text-anchor="middle">sharp, graphic</text>
+    
+    <!-- White suit -->
+    <line x1="555" y1="430" x2="835" y2="515" stroke="#E4002B" stroke-width="3"/>
+    <circle cx="835" cy="515" r="6" fill="#E4002B"/>
+    <rect x="845" y="485" width="120" height="52" rx="10" fill="#FFFFFF" stroke="#E4002B" stroke-width="2"/>
+    <text x="905" y="505" font-size="15" font-weight="700" fill="#E4002B" text-anchor="middle">White suit</text>
+    <text x="905" y="523" font-size="13" fill="#444444" text-anchor="middle">clean contrast</text>
+    <text x="905" y="538" font-size="13" fill="#444444" text-anchor="middle">with red field</text>
+  </g>
+</svg>

@@ -1,0 +1,209 @@
+'use client';
+
+import Link from 'next/link';
+import { Header } from '@/components/header';
+import { Footer } from '@/components/footer';
+import { LogoAnalysisFlow } from '@/components/logo-analysis-flow';
+import SampleLogoReview, { CompleteCheckPreview, RealWorldFailureExamples } from '@/components/home/SampleLogoReview';
+
+import { PricingCards } from '@/app/pricing/pricing-cards';
+import { CheckCircle2, ChevronDown, ChevronUp } from 'lucide-react';
+import { useState } from 'react';
+import { analytics } from '@/lib/analytics';
+
+export default function HomePage() {
+  const [openFAQ, setOpenFAQ] = useState<number | null>(null);
+
+
+  const faqs = [
+    { question: 'Is the free Logo Review really free?', answer: 'Yes. Upload a JPG, PNG, or SVG and get a concise first impression without registration.' },
+    { question: 'What does Complete Logo Check add?', answer: 'It tests real-world readiness across small size, backgrounds, grayscale, social avatars, website headers, and file readiness—then shows what to fix before launch.' },
+    { question: 'Do I need an account?', answer: 'No account is required for the free review. An account is needed to purchase and save a Complete Logo Check.' },
+    { question: 'What file formats are supported?', answer: 'JPG, PNG, and SVG files up to 5MB are supported.' },
+    { question: 'How long does a review take?', answer: 'Most reviews complete in under 30 seconds.' },
+  ];
+
+  return (
+    <div className="flex min-h-screen flex-col">
+      <Header />
+      
+      <main className="flex-1">
+        {/* Hero Section with Tool Preview */}
+        <section className="relative overflow-hidden bg-[#FCFBF9]">
+          <div aria-hidden="true" className="pointer-events-none absolute right-[-8rem] top-[33rem] z-0 h-[19rem] w-[19rem] rounded-full blur-3xl lg:right-[8%] lg:top-16 lg:h-[31rem] lg:w-[31rem]" style={{ backgroundColor: 'rgba(217, 119, 6, 0.12)' }} />
+          <div className="container relative z-10 py-16 md:py-24">
+            <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
+              {/* Left: Value Proposition */}
+              <div className="flex flex-col justify-center">
+                <h1 className="mb-6 text-4xl font-bold leading-tight tracking-tight text-graphite-ink md:text-5xl lg:text-6xl">
+                  Get a Free AI Logo Review in 30 Seconds
+                </h1>
+                <p className="mb-8 text-lg text-muted-foreground md:text-xl">
+                  Get an overall score, key issues, and clear recommendations for your logo in about 30 seconds.
+                </p>
+                <div className="flex flex-wrap gap-4">
+                  <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                    <CheckCircle2 className="h-5 w-5 text-success-green" />
+                    <span>40 Credits per month</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                    <CheckCircle2 className="h-5 w-5 text-success-green" />
+                    <span>No registration required</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                    <CheckCircle2 className="h-5 w-5 text-success-green" />
+                    <span>Expert design recommendations</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Right: Upload Tool Preview */}
+              <div id="logo-review" className="flex flex-col scroll-mt-24">
+                <LogoAnalysisFlow />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <SampleLogoReview />
+        <RealWorldFailureExamples />
+        <CompleteCheckPreview />
+
+        <section className="bg-white py-16 md:py-20" aria-labelledby="choose-check-heading">
+          <div className="container mx-auto max-w-5xl">
+            <div className="mx-auto mb-10 max-w-2xl text-center">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#D97706]">Choose the answer you need</p>
+              <h2 id="choose-check-heading" className="mt-3 text-3xl font-bold tracking-tight text-graphite-ink md:text-4xl">Choose the right check for your logo</h2>
+              <p className="mt-3 text-base leading-7 text-zinc-600">Start with design feedback, or verify your logo before launch.</p>
+            </div>
+            <div className="grid gap-5 md:grid-cols-2">
+              <article className="flex h-full flex-col rounded-2xl border border-[#E8E1D6] bg-[#FFFEFC] p-6 md:p-7">
+                <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#57534E]">Free Logo Review</p>
+                <h3 className="mt-4 text-2xl font-semibold tracking-tight text-[#18181B]">Improve your logo</h3>
+                <p className="mt-2 text-sm font-medium italic text-zinc-500">How can I improve this logo?</p>
+                <p className="mt-5 max-w-sm text-sm leading-6 text-zinc-600">Get a quick design assessment before you spend more time refining it.</p>
+                <ul className="mt-5 space-y-2 text-sm text-zinc-700">
+                  <li>✓ Design feedback</li><li>✓ Potential issues</li><li>✓ Improvement ideas</li>
+                </ul>
+                <div className="mt-auto pt-7"><p className="text-xl font-semibold text-[#18181B]">Free</p><Link href="#logo-review" className="mt-4 inline-flex min-h-11 w-full items-center justify-center rounded-xl border border-[#18181B] px-4 py-3 text-sm font-bold text-[#18181B] transition duration-150 hover:bg-[#F7F4EE] active:scale-[0.98] active:bg-[#EEEAE2] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D97706] focus-visible:ring-offset-2">Review My Logo Free <span aria-hidden="true" className="ml-2 transition-transform duration-150 group-active:translate-x-0.5">→</span></Link></div>
+              </article>
+              <article className="relative flex h-full flex-col rounded-2xl border border-[#F3D38A] border-t-2 border-t-[#FBBF24] bg-[#FFF9ED] p-6 md:p-7">
+                <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#B45309]">Complete Logo Check</p>
+                <h3 className="mt-4 text-2xl font-semibold tracking-tight text-[#18181B]">Verify before you launch</h3>
+                <p className="mt-2 text-sm font-medium italic text-[#92400E]">Is this logo actually ready to launch?</p>
+                <p className="mt-5 max-w-sm text-sm leading-6 text-zinc-700">Test how your logo actually performs in real-world use.</p>
+                <ul className="mt-5 space-y-2 text-sm text-zinc-800">
+                  <li>✓ 6 real-world checks</li><li>✓ Verified problems</li><li>✓ Exact fixes &amp; variants needed</li><li>✓ Ready / Warning / Not Ready result</li>
+                </ul>
+                <div className="mt-auto pt-7"><p className="text-xl font-semibold text-[#18181B]">$2.99 <span className="text-sm font-normal text-zinc-600">· One-time</span></p><Link href="/tools/file-resolution-readiness" className="mt-4 inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-[#FBBF24] px-4 py-3 text-sm font-bold text-[#18181B] transition duration-150 hover:bg-[#FCD34D] active:scale-[0.98] active:bg-[#F59E0B] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B45309] focus-visible:ring-offset-2">Run Complete Logo Check <span aria-hidden="true" className="ml-2">→</span></Link></div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        {/* How It Works — Three Steps */}
+        <section className="bg-[#F7F4EE] py-16 md:py-20" aria-labelledby="how-it-works-heading">
+          <div className="container mx-auto max-w-[1120px]">
+            <header className="mx-auto mb-10 max-w-2xl text-center"><h2 id="how-it-works-heading" className="text-3xl font-bold tracking-tight text-graphite-ink md:text-4xl">How Logo Review Works</h2><p className="mt-3 text-base leading-7 text-zinc-600">Start with a free review. Go deeper when you&apos;re ready to launch.</p></header>
+            <div className="grid gap-5 md:grid-cols-3">{[['01', 'Upload your logo', ''], ['02', 'Get design feedback', 'See strengths, potential issues, and what to improve.'], ['03', 'Verify launch readiness when needed', 'Run real-world checks before you publish or deliver your logo.']].map(([number, title, description]) => <article key={number} className="border-t border-[#DCD8D0] pt-5"><p className="text-xs font-semibold tracking-[0.12em] text-[#D97706]">{number}</p><h3 className="mt-3 text-xl font-semibold tracking-tight text-[#18181B]">{title}</h3>{description && <p className="mt-3 text-sm leading-6 text-zinc-600">{description}</p>}</article>)}</div>
+          </div>
+        </section>
+
+        {/* Pricing lead-in CTA */}
+        <section className="bg-[#18181B] px-6 py-14 text-center text-white" aria-labelledby="pricing-cta-heading">
+          <div className="mx-auto max-w-3xl">
+            <h2 id="pricing-cta-heading" className="text-2xl font-semibold tracking-tight md:text-3xl">Is your logo actually ready to launch?</h2>
+            <div className="mt-5 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-zinc-300"><span>6 real-world checks</span><span>Clear readiness result</span><span>Exact fixes before launch</span></div>
+            <Link href="/tools/file-resolution-readiness" className="mt-7 inline-flex min-h-12 items-center justify-center rounded-xl bg-[#FBBF24] px-5 py-3 text-sm font-bold text-[#18181B] transition duration-150 hover:bg-[#FCD34D] active:scale-[0.98] active:bg-[#F59E0B] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24] focus-visible:ring-offset-2 focus-visible:ring-offset-[#18181B]">Check My Logo <span aria-hidden="true" className="ml-2">→</span></Link>
+          </div>
+        </section>
+
+        {/* Pricing Section */}
+        <section className="py-16 md:py-24">
+          <div className="container">
+            <h2 className="mb-4 text-center text-3xl font-bold text-graphite-ink md:text-4xl">Choose the way you review logos</h2>
+            <div className="mx-auto mb-10 grid max-w-3xl gap-4 md:grid-cols-2">
+              <Link href="/tools/file-resolution-readiness" className="rounded-xl border-2 border-solar-amber bg-[#FFF9ED] p-5 text-left transition duration-150 hover:bg-[#FFF4D6] active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-solar-amber focus-visible:ring-offset-2">
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-solar-amber">Just checking one logo?</p>
+                <p className="mt-2 text-lg font-semibold text-graphite-ink">Complete Logo Check — $2.99 one-time</p>
+              </Link>
+              <Link href="/pricing" className="rounded-xl border border-border bg-white p-5 text-left transition-colors hover:border-solar-amber">
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">Review logos regularly?</p>
+                <p className="mt-2 text-lg font-semibold text-graphite-ink">See Plus &amp; Pro plans</p>
+              </Link>
+            </div>
+            <PricingCards showComparison={false} />
+            <div className="mt-8 text-center">
+              <Link href="/pricing" className="font-medium text-solar-amber hover:underline">
+                View full pricing details →
+              </Link>
+            </div>
+          </div>
+        </section>
+
+        {/* FAQ Section */}
+        <section className="py-16 md:py-24" id="faq">
+          <div className="container">
+            <h2 className="mb-12 text-center text-3xl font-bold text-graphite-ink md:text-4xl">
+              Frequently Asked Questions
+            </h2>
+            <div className="mx-auto max-w-3xl space-y-4">
+              {faqs.map((faq, index) => (
+                <div
+                  key={index}
+                  className="rounded-lg border border-border bg-card overflow-hidden"
+                >
+                  <button
+                    className="flex w-full items-center justify-between p-6 text-left"
+                    onClick={() => {
+                      const newOpen = openFAQ !== index;
+                      setOpenFAQ(openFAQ === index ? null : index);
+                      if (newOpen) {
+                        analytics.trackFaqExpand(faq.question);
+                      }
+                    }}
+                  >
+                    <span className="font-semibold text-graphite-ink">
+                      {faq.question}
+                    </span>
+                    {openFAQ === index ? (
+                      <ChevronUp className="h-5 w-5 text-muted-foreground" />
+                    ) : (
+                      <ChevronDown className="h-5 w-5 text-muted-foreground" />
+                    )}
+                  </button>
+                  {openFAQ === index && (
+                    <div className="border-t border-border px-6 py-4 text-muted-foreground">
+                      {faq.answer}
+                    </div>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <Footer />
+
+      <section aria-label="Partner links" className="border-t border-gray-800 bg-graphite-ink py-6">
+        <div className="container">
+          <p className="mb-3 text-center text-xs font-semibold uppercase tracking-[0.18em] text-gray-400">Partner Links</p>
+          <div className="flex gap-3 overflow-x-auto pb-2" style={{ WebkitOverflowScrolling: 'touch' }}>
+            {[
+              ['Business Chinese AI', 'https://businesschineseai.com'],
+              ['ImageChat', 'https://imagechat.co'],
+              ['AIMusicTest', 'https://aimusictest.com'],
+            ].map(([name, href]) => (
+              <a key={href} href={href} target="_blank" rel="noopener noreferrer" className="flex min-w-[190px] shrink-0 items-center gap-2 rounded-xl border border-gray-700 bg-gray-900/60 px-3 py-2 transition hover:border-solar-amber">
+                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-solar-amber text-[10px] font-bold text-graphite-ink">{name === 'AIMusicTest' ? 'AI' : name === 'ImageChat' ? 'IC' : 'BC'}</span>
+                <strong className="block whitespace-nowrap text-sm text-white">{name}</strong>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}

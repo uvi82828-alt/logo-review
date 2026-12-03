@@ -1,0 +1,27 @@
+{
+  "slug": "nike-logo-design",
+  "brand": "Nike",
+  "title": "Nike Logo Analysis - Why the Swoosh Works",
+  "category": "fashion",
+  "industry": "Fashion / Sportswear",
+  "styles": ["Minimalist", "Modern"],
+  "colors": ["Black", "White", "Nike Orange"],
+  "description": "Nike logo analysis covering the Swoosh's design concept, Carolyn Davidson's story, color strategy, evolution, and product applications.",
+  "assets": [
+    {"file": "nike-logo-hero.jpg", "role": "hero", "width": 1200, "height": 630},
+    {"file": "nike-logo-evolution.jpg", "role": "evolution", "width": 1000, "height": 400},
+    {"file": "nike-logo-designer-story.jpg", "role": "designer-story", "width": 800, "height": 500},
+    {"file": "nike-logo-application-1.jpg", "role": "application", "width": 800, "height": 600},
+    {"file": "nike-logo-application-2.jpg", "role": "application", "width": 800, "height": 600}
+  ],
+  "brandFacts": {
+    "founded": "1964 as Blue Ribbon Sports",
+    "nameAdopted": "1971",
+    "designer": "Carolyn Davidson",
+    "headquarters": "Beaverton, Oregon, USA"
+  },
+  "seo": {
+    "canonical": "https://logoreview.org/inspiration/fashion/nike-logo-design",
+    "keywords": ["nike logo", "nike swoosh", "nike logo analysis", "sportswear logo", "minimalist logo", "fashion logo design"]
+  }
+}

@@ -1,0 +1,28 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Spotify Logo</title>
+  <desc id="desc">Spotify logo with green sound wave arcs on a dark background</desc>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1DB954" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#1DB954" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1DB954" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .arc { fill: none; stroke: #FFFFFF; stroke-width: 2.3; stroke-linecap: round; }
+    </style>
+  </defs>
+
+  <!-- dark stage-like background -->
+  <rect width="1200" height="630" fill="#191414"/>
+
+  <!-- subtle green glow -->
+  <circle cx="600" cy="315" r="330" fill="url(#glow)"/>
+
+  <!-- Spotify mark -->
+  <g transform="translate(600,315) scale(22) translate(-12,-12)">
+    <circle cx="12" cy="12" r="12" fill="#1DB954"/>
+    <path class="arc" d="M 5.2 16.2 Q 12 17.6 18.9 15.4"/>
+    <path class="arc" d="M 5.4 13.5 Q 12 14.8 18.9 12.6"/>
+    <path class="arc" d="M 5.6 10.8 Q 12 11.9 18.9 9.8"/>
+  </g>
+</svg>

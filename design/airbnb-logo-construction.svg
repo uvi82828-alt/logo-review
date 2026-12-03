@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2400" height="1800" viewBox="0 0 2400 1800" role="img" aria-labelledby="title desc">
+<title id="title">Airbnb Bélo construction diagram showing the four readings of the single stroke</title>
+<desc id="desc">A technical line diagram of the Airbnb Bélo in Rausch red overlaid with proportion guides, annotated as a person with raised arms, a location pin, an inverted heart and the letter A.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#fff7f7"/></linearGradient>
+  <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+    <path d="M60 0H0V60" fill="none" stroke="#f2e9ea" stroke-width="1"/>
+  </pattern>
+  <g id="belo3" fill="#FF5A5F">
+    <path d="M12.001 18.275c-1.353-1.697-2.148-3.184-2.413-4.457-.263-1.027-.16-1.848.291-2.465.477-.71 1.188-1.056 2.121-1.056s1.643.345 2.12 1.063c.446.61.558 1.432.286 2.465-.291 1.298-1.085 2.785-2.412 4.458zm9.601 1.14c-.185 1.246-1.034 2.28-2.2 2.783-2.253.98-4.483-.583-6.392-2.704 3.157-3.951 3.74-7.028 2.385-9.018-.795-1.14-1.933-1.695-3.394-1.695-2.944 0-4.563 2.49-3.927 5.382.37 1.565 1.352 3.343 2.917 5.332-.98 1.085-1.91 1.856-2.732 2.333-.636.344-1.245.558-1.828.609-2.679.399-4.778-2.2-3.825-4.88.132-.345.395-.98.845-1.961l.025-.053c1.464-3.178 3.242-6.79 5.285-10.795l.053-.132.58-1.116c.45-.822.635-1.19 1.351-1.643.346-.21.77-.315 1.246-.315.954 0 1.698.558 2.016 1.007.158.239.345.557.582.953l.558 1.089.08.159c2.041 4.004 3.821 7.608 5.279 10.794l.026.025.533 1.22.318.764c.243.613.294 1.222.213 1.858zm1.22-2.39c-.186-.583-.505-1.271-.9-2.094v-.03c-1.889-4.006-3.642-7.608-5.307-10.844l-.111-.163C15.317 1.461 14.468 0 12.001 0c-2.44 0-3.476 1.695-4.535 3.898l-.081.16c-1.669 3.236-3.421 6.843-5.303 10.847v.053l-.559 1.22c-.21.504-.317.768-.345.847C-.172 20.74 2.611 24 5.98 24c.027 0 .132 0 .265-.027h.372c1.75-.213 3.554-1.325 5.384-3.317 1.829 1.989 3.635 3.104 5.382 3.317h.372c.133.027.239.027.265.027 3.37.003 6.152-3.261 4.802-6.975z"/>
+  </g>
+</defs>
+
+<rect width="2400" height="1800" fill="url(#bg)"/>
+<rect x="180" y="180" width="2040" height="1440" fill="url(#grid)" opacity=".55"/>
+
+<text x="180" y="140" font-family="Liberation Sans, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="7" fill="#767676">BÉLO · SYMBOL CONSTRUCTION</text>
+<text x="180" y="240" font-family="Liberation Sans, Arial, sans-serif" font-size="56" font-weight="700" fill="#2d2d2d">One stroke, four readings</text>
+
+<!-- proportion guides -->
+<g stroke="#FFB9BC" stroke-width="2" stroke-dasharray="12 10" fill="none">
+  <rect x="660" y="300" width="1056" height="1056"/>
+  <circle cx="1188" cy="828" r="528"/>
+  <line x1="1188" y1="250" x2="1188" y2="1420"/>
+  <line x1="560" y1="520" x2="1816" y2="520"/>
+  <line x1="560" y1="1136" x2="1816" y2="1136"/>
+</g>
+
+<!-- the mark -->
+<use xlink:href="#belo3" transform="translate(660 300) scale(44)"/>
+
+<!-- annotations -->
+<g font-family="Liberation Sans, Arial, sans-serif" fill="#2d2d2d">
+  <!-- person -->
+  <polyline points="1188,360 640,360 640,430" fill="none" stroke="#FF5A5F" stroke-width="3"/>
+  <text x="470" y="336" font-size="34" font-weight="700">Person</text>
+  <text x="470" y="372" font-size="24" fill="#767676">arms raised · the widest point of the stroke</text>
+  <!-- pin -->
+  <polyline points="1188,1356 1188,1500 560,1500" fill="none" stroke="#FF5A5F" stroke-width="3"/>
+  <text x="470" y="1476" font-size="34" font-weight="700" text-anchor="end">Location pin</text>
+  <text x="470" y="1512" font-size="24" fill="#767676" text-anchor="end">the tip resolves at the vertical axis</text>
+  <!-- heart -->
+  <polyline points="1188,640 1900,640 1900,560" fill="none" stroke="#FF5A5F" stroke-width="3"/>
+  <text x="1930" y="536" font-size="34" font-weight="700">Inverted heart</text>
+  <text x="1930" y="572" font-size="24" fill="#767676">the inner loop, read upside down</text>
+  <!-- letter A -->
+  <polyline points="1188,1000 1900,1000 1900,1080" fill="none" stroke="#FF5A5F" stroke-width="3"/>
+  <text x="1930" y="1056" font-size="34" font-weight="700">Letter A</text>
+  <text x="1930" y="1092" font-size="24" fill="#767676">lowercase “a” from Airbnb, stood upright</text>
+</g>
+
+<line x1="180" y1="1630" x2="2220" y2="1630" stroke="#F1E1E2" stroke-width="3"/>
+<text x="180" y="1680" font-family="Liberation Sans, Arial, sans-serif" font-size="26" fill="#767676">No gradients · no enclosed shapes · no shading — identity lives in the stroke proportion and the loop geometry.</text>
+<text x="180" y="1720" font-family="Liberation Sans, Arial, sans-serif" font-size="24" fill="#a8a8a8">Original editorial diagram, drawn from the symbol geometry described by DesignStudio (2014). Reads four ways by design.</text>
+</svg>

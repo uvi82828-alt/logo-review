@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background: Coca-Cola Red -->
+  <rect width="1200" height="630" fill="#F40009"/>
+  
+  <!-- Title -->
+  <text x="600" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#FFFFFF" font-weight="bold">
+    Coca-Cola Logo: 130 Years of Iconic Design
+  </text>
+  
+  <!-- Main Logo Script (stylized representation) -->
+  <g transform="translate(600, 315)">
+    <!-- This is a stylized representation of the Spencerian script -->
+    <!-- Coca -->
+    <path d="M-400,-20 Q-420,-60 -380,-80 Q-340,-90 -320,-60 Q-300,-30 -320,0 Q-340,30 -360,20"
+          stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M-310,-70 Q-280,-90 -250,-70 Q-220,-50 -230,-20 Q-240,10 -260,30"
+          stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M-220,-70 Q-190,-90 -160,-70 Q-130,-50 -140,-20 Q-150,10 -170,30"
+          stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M-130,-60 Q-100,-80 -70,-60 Q-50,-40 -60,-10 Q-70,20 -90,40"
+          stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round"/>
+    
+    <!-- Hyphen -->
+    <line x1="-20" y1="-10" x2="20" y2="-10" stroke="#FFFFFF" stroke-width="6"/>
+    
+    <!-- Cola -->
+    <path d="M50,-20 Q30,-60 70,-80 Q110,-90 130,-60 Q150,-30 130,0 Q110,30 90,20"
+          stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M140,-70 Q170,-90 200,-70 Q230,-50 220,-20 Q210,10 190,30"
+          stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M230,-70 Q260,-90 290,-70 Q320,-50 310,-20 Q300,10 280,30"
+          stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M320,-60 Q350,-80 380,-60 Q400,-40 390,-10 Q380,20 360,40 Q340,60 330,50"
+          stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Design Note -->
+  <text x="600" y="550" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF">
+    Spencerian Script • Hand-Drawn Since 1886
+  </text>
+  
+  <!-- Color Reference -->
+  <rect x="900" y="560" width="60" height="20" fill="#F40009" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="980" y="575" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF">
+    #F40009
+  </text>
+  
+  <!-- Decorative Elements -->
+  <circle cx="100" cy="100" r="60" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.3"/>
+  <circle cx="1100" cy="100" r="60" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.3"/>
+</svg>

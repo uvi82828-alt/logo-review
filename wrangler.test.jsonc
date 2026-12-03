@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "main": "worker-entry.js",
+  "name": "logo-review-test",
+  "compatibility_date": "2026-07-24",
+  "account_id": "d274535184312a4e1863b611f34a242e",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {"directory": ".open-next/assets", "binding": "ASSETS"},
+  "vars": {
+    "TEST_AI_IP_ALLOWLIST": "198.2.206.81"
+  },
+  "services": [{"binding": "WORKER_SELF_REFERENCE", "service": "logo-review-test"}],
+  "r2_buckets": [{"binding": "STORAGE", "bucket_name": "logo-review-test-storage"}],
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "logo-review-test-db",
+    "database_id": "20f4dcaf-c4d7-4a04-9d44-0b0e21369d2f",
+    "migrations_dir": "database/migrations"
+  }],
+  "kv_namespaces": [{"binding": "CACHE", "id": "58ae51be32aa4bfc8fa1d97c06de2adc"}],
+  "images": {"binding": "IMAGES"},
+  "routes": []
+}

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200">
+  <!-- Background -->
+  <rect width="600" height="200" fill="#fafafa"/>
+  
+  <!-- Title -->
+  <text x="300" y="25" 
+        font-family="Arial, sans-serif" 
+        font-size="16" 
+        fill="#333" 
+        text-anchor="middle"
+        font-weight="bold">Brand Color Palette</text>
+  
+  <!-- Primary Brown -->
+  <g transform="translate(50, 50)">
+    <!-- Color swatch -->
+    <rect x="0" y="0" width="140" height="100" fill="#7C4A03" rx="5"/>
+    
+    <!-- Color info -->
+    <text x="70" y="125" 
+          font-family="Arial, sans-serif" 
+          font-size="12" 
+          fill="#333" 
+          text-anchor="middle"
+          font-weight="bold">Primary Brown</text>
+    <text x="70" y="145" 
+          font-family="Courier New, monospace" 
+          font-size="11" 
+          fill="#666" 
+          text-anchor="middle">#7C4A03</text>
+    <text x="70" y="165" 
+          font-family="Arial, sans-serif" 
+          font-size="9" 
+          fill="#999" 
+          text-anchor="middle">Logo background</text>
+    
+    <!-- Checkerboard pattern for contrast -->
+    <g opacity="0.1">
+      <rect x="0" y="0" width="140" height="100" fill="url(#checker)" rx="5"/>
+    </g>
+  </g>
+  
+  <!-- Secondary Red -->
+  <g transform="translate(230, 50)">
+    <!-- Color swatch -->
+    <rect x="0" y="0" width="140" height="100" fill="#C8102E" rx="5"/>
+    
+    <!-- Color info -->
+    <text x="70" y="125" 
+          font-family="Arial, sans-serif" 
+          font-size="12" 
+          fill="#333" 
+          text-anchor="middle"
+          font-weight="bold">Secondary Red</text>
+    <text x="70" y="145" 
+          font-family="Courier New, monospace" 
+          font-size="11" 
+          fill="#666" 
+          text-anchor="middle">#C8102E</text>
+    <text x="70" y="165" 
+          font-family="Arial, sans-serif" 
+          font-size="9" 
+          fill="#999" 
+          text-anchor="middle">Accent color</text>
+  </g>
+  
+  <!-- White -->
+  <g transform="translate(410, 50)">
+    <!-- Color swatch with border -->
+    <rect x="0" y="0" width="140" height="100" fill="#FFFFFF" stroke="#ddd" stroke-width="2" rx="5"/>
+    
+    <!-- Color info -->
+    <text x="70" y="125" 
+          font-family="Arial, sans-serif" 
+          font-size="12" 
+          fill="#333" 
+          text-anchor="middle"
+          font-weight="bold">White</text>
+    <text x="70" y="145" 
+          font-family="Courier New, monospace" 
+          font-size="11" 
+          fill="#666" 
+          text-anchor="middle">#FFFFFF</text>
+    <text x="70" y="165" 
+          font-family="Arial, sans-serif" 
+          font-size="9" 
+          fill="#999" 
+          text-anchor="middle">Pepper icon</text>
+    
+    <!-- Subtle "W" for visibility -->
+    <text x="70" y="65" 
+          font-family="Arial Black, Arial, sans-serif" 
+          font-size="40" 
+          fill="#f0f0f0" 
+          text-anchor="middle"
+          opacity="0.5">W</text>
+  </g>
+  
+  <!-- Decorative line -->
+  <line x1="50" y1="35" x2="550" y2="35" stroke="#7C4A03" stroke-width="1" opacity="0.2"/>
+  
+  <!-- Usage note at bottom -->
+  <text x="300" y="190" 
+        font-family="Arial, sans-serif" 
+        font-size="8" 
+        fill="#999" 
+        text-anchor="middle">Earth-inspired palette reflecting natural, authentic ingredients</text>
+  
+  <!-- Checkerboard pattern definition -->
+  <defs>
+    <pattern id="checker" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#fff" opacity="0.5"/>
+      <rect x="10" y="10" width="10" height="10" fill="#fff" opacity="0.5"/>
+    </pattern>
+  </defs>
+</svg>

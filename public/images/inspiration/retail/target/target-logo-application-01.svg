@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+  <title id="title">Target bullseye applied to a shopping cart, paper bag, phone app icon and employee badge</title>
+  <desc id="desc">Editorial application scene showing the Target red bullseye across retail touchpoints: a red shopping cart with the mark on its basket, a white paper bag with the mark and a red band, a smartphone displaying the red app icon with a white bullseye, and a red employee name badge and store signage, all in the red-and-white brand palette.</desc>
+    <defs>
+      <linearGradient id="studio" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#FFFFFF"/>
+        <stop offset="60%" stop-color="#F6F6F8"/>
+        <stop offset="100%" stop-color="#ECEDF1"/>
+      </linearGradient>
+      <linearGradient id="redgrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#D81414"/>
+        <stop offset="100%" stop-color="#B00000"/>
+      </linearGradient>
+      <filter id="objshadow" x="-20%" y="-20%" width="140%" height="150%">
+        <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#0B1220" flood-opacity="0.16"/>
+      </filter>
+      <filter id="blur18"><feGaussianBlur stdDeviation="18"/></filter>
+      <pattern id="weave" width="16" height="16" patternUnits="userSpaceOnUse">
+        <rect width="16" height="16" fill="#8A8F98"/>
+        <path d="M0 0 L16 16 M16 0 L0 16" stroke="#9AA0A8" stroke-width="2" opacity="0.7"/>
+      </pattern>
+      <pattern id="confetti" width="34" height="34" patternUnits="userSpaceOnUse">
+        <rect width="34" height="34" fill="#F3F4F6"/>
+        <circle cx="8" cy="9" r="3.4" fill="#CC0000" opacity="0.5"/>
+        <circle cx="25" cy="24" r="3" fill="#CC0000" opacity="0.35"/>
+      </pattern>
+    </defs>
+<rect width="1536" height="864" fill="url(#studio)"/>
+<text x="72" y="74" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="34" font-weight="700" font-style="normal" fill="#111111" letter-spacing="0" text-anchor="start" opacity="1.0">One mark, every surface in the store</text>
+<text x="72" y="110" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="17" font-weight="400" font-style="normal" fill="#6B7280" letter-spacing="0" text-anchor="start" opacity="1.0">Two rings, one colour and a deliberately transparent inner ring — the same bullseye works on red, on white and on a busy photographic surface</text>
+<rect x="72" y="148" width="660" height="336" rx="26" fill="#FFFFFF" stroke="#E4E5E9" stroke-width="2"/>
+<text x="106" y="200" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#CC0000" letter-spacing="1.5" text-anchor="start" opacity="1.0">SHOPPING CART · RED FIELD</text>
+<g transform="translate(150,236) scale(1.3)">
+<polygon points="16,52 176,52 158,138 34,138" fill="url(#redgrad)"/>
+<polygon points="30,66 164,66 152,122 42,122" fill="#FFFFFF"/>
+<g opacity="1.0"><circle cx="97" cy="94" r="21.84" fill="none" stroke="#CC0000" stroke-width="4.32"/><circle cx="97" cy="94" r="4.32" fill="#CC0000"/></g>
+<path d="M 16 52 L 0 4 L -26 4" fill="none" stroke="#CC0000" stroke-width="10" stroke-linecap="round"/>
+<path d="M 176 52 L 222 10 L 248 10" fill="none" stroke="#CC0000" stroke-width="10" stroke-linecap="round"/>
+<circle cx="52" cy="170" r="15" fill="#111111"/>
+<circle cx="146" cy="170" r="15" fill="#111111"/>
+</g>
+<text x="470" y="300" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="22" font-weight="700" font-style="normal" fill="#111111" letter-spacing="0" text-anchor="start" opacity="1.0">Red as a</text>
+<text x="470" y="330" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="22" font-weight="700" font-style="normal" fill="#111111" letter-spacing="0" text-anchor="start" opacity="1.0">surface, not</text>
+<text x="470" y="360" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="22" font-weight="700" font-style="normal" fill="#111111" letter-spacing="0" text-anchor="start" opacity="1.0">an accent</text>
+<text x="470" y="400" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#6B7280" letter-spacing="0" text-anchor="start" opacity="1.0">The basket itself</text>
+<text x="470" y="422" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#6B7280" letter-spacing="0" text-anchor="start" opacity="1.0">carries the mark</text>
+<rect x="804" y="148" width="660" height="336" rx="26" fill="#FFFFFF" stroke="#E4E5E9" stroke-width="2"/>
+<text x="838" y="200" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#CC0000" letter-spacing="1.5" text-anchor="start" opacity="1.0">PAPER BAG · WHITE FIELD</text>
+<g transform="translate(900,222)">
+<path d="M 34 44 Q 34 0 96 0 Q 158 0 158 44" fill="none" stroke="#C9CBD2" stroke-width="9" stroke-linecap="round"/>
+<rect x="0" y="40" width="192" height="204" rx="10" fill="#FFFFFF" stroke="#E2E3E8" stroke-width="3" filter="url(#objshadow)"/>
+<rect x="0" y="40" width="192" height="9" fill="#F1F1F3"/>
+<rect x="0" y="120" width="192" height="26" fill="#CC0000"/>
+<g opacity="1.0"><circle cx="96" cy="176" r="40.04" fill="none" stroke="#CC0000" stroke-width="7.92"/><circle cx="96" cy="176" r="7.92" fill="#CC0000"/></g>
+</g>
+<text x="1180" y="300" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="22" font-weight="700" font-style="normal" fill="#111111" letter-spacing="0" text-anchor="start" opacity="1.0">Transparent</text>
+<text x="1180" y="330" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="22" font-weight="700" font-style="normal" fill="#111111" letter-spacing="0" text-anchor="start" opacity="1.0">inner ring</text>
+<text x="1180" y="400" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#6B7280" letter-spacing="0" text-anchor="start" opacity="1.0">The gap lets the</text>
+<text x="1180" y="422" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#6B7280" letter-spacing="0" text-anchor="start" opacity="1.0">surface read through</text>
+<rect x="72" y="508" width="660" height="300" rx="26" fill="#FFFFFF" stroke="#E4E5E9" stroke-width="2"/>
+<text x="106" y="560" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#CC0000" letter-spacing="1.5" text-anchor="start" opacity="1.0">APP ICON · DIGITAL</text>
+<g transform="translate(150,536) rotate(-6)">
+<rect x="0" y="0" width="210" height="252" rx="30" fill="#1B1D21" stroke="#3A3E45" stroke-width="4" filter="url(#objshadow)"/>
+<rect x="12" y="12" width="186" height="228" rx="22" fill="#0F1114"/>
+<rect x="30" y="34" width="150" height="150" rx="36" fill="url(#redgrad)"/>
+<g opacity="1.0"><circle cx="105" cy="109" r="47.32" fill="none" stroke="#FFFFFF" stroke-width="9.36"/><circle cx="105" cy="109" r="9.36" fill="#FFFFFF"/></g>
+<rect x="30" y="198" width="112" height="12" rx="6" fill="#3A3E45"/>
+<rect x="30" y="218" width="72" height="10" rx="5" fill="#2A2D33"/>
+</g>
+<text x="470" y="640" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="22" font-weight="700" font-style="normal" fill="#111111" letter-spacing="0" text-anchor="start" opacity="1.0">16-pixel proof</text>
+<text x="470" y="672" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#6B7280" letter-spacing="0" text-anchor="start" opacity="1.0">Two rings and one dot stay</text>
+<text x="470" y="694" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#6B7280" letter-spacing="0" text-anchor="start" opacity="1.0">crisp from favicon to</text>
+<text x="470" y="716" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#6B7280" letter-spacing="0" text-anchor="start" opacity="1.0">building-sized sign</text>
+<rect x="470" y="742" width="46" height="46" rx="11" fill="#CC0000"/>
+<g opacity="1.0"><circle cx="493" cy="765" r="13.65" fill="none" stroke="#FFFFFF" stroke-width="2.7"/><circle cx="493" cy="765" r="2.7" fill="#FFFFFF"/></g>
+<rect x="804" y="508" width="660" height="300" rx="26" fill="#FFFFFF" stroke="#E4E5E9" stroke-width="2"/>
+<text x="838" y="560" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#CC0000" letter-spacing="1.5" text-anchor="start" opacity="1.0">BADGE &amp; SIGNAGE · PHYSICAL RETAIL</text>
+<g transform="translate(880,556)">
+<path d="M 60 0 L 60 -22 M 96 0 L 96 -22" stroke="#B9BCC4" stroke-width="6" stroke-linecap="round"/>
+<rect x="0" y="-4" width="300" height="196" rx="16" fill="url(#redgrad)" filter="url(#objshadow)"/>
+<g opacity="1.0"><circle cx="74" cy="92" r="38.22" fill="none" stroke="#FFFFFF" stroke-width="7.56"/><circle cx="74" cy="92" r="7.56" fill="#FFFFFF"/></g>
+<rect x="140" y="66" width="126" height="15" rx="7" fill="#FFFFFF" opacity="0.94"/>
+<rect x="140" y="94" width="94" height="11" rx="5" fill="#FFFFFF" opacity="0.7"/>
+<rect x="140" y="118" width="60" height="10" rx="5" fill="#FFFFFF" opacity="0.45"/>
+</g>
+<text x="1180" y="640" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="22" font-weight="700" font-style="normal" fill="#111111" letter-spacing="0" text-anchor="start" opacity="1.0">Three colour</text>
+<text x="1180" y="672" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="22" font-weight="700" font-style="normal" fill="#111111" letter-spacing="0" text-anchor="start" opacity="1.0">ways only</text>
+<text x="1180" y="712" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#6B7280" letter-spacing="0" text-anchor="start" opacity="1.0">Target Red, black,</text>
+<text x="1180" y="734" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#6B7280" letter-spacing="0" text-anchor="start" opacity="1.0">or white — nothing else</text>
+<text x="1180" y="766" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#6B7280" letter-spacing="0" text-anchor="start" opacity="1.0">is permitted</text>
+<text x="72" y="846" font-family="'Liberation Sans', Arial, 'DejaVu Sans', Helvetica, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#9CA3AF" letter-spacing="0" text-anchor="start" opacity="1.0">Editorial illustration for design analysis — redraw of the published bullseye construction; no official Target artwork or photograph reused.</text>
+</svg>

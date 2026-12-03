@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <defs>
+    <style>
+      .bg { fill: #f9fafb; }
+      .card { fill: #ffffff; stroke: #e5e7eb; stroke-width: 2; rx: 16; }
+      .lbl { fill: #9ca3af; font-family: system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+      .year { fill: #111827; font-family: system-ui, -apple-system, sans-serif; font-size: 18px; font-weight: 800; }
+      .desc { fill: #6b7280; font-family: system-ui, -apple-system, sans-serif; font-size: 12px; }
+      .arrow { stroke: #d1d5db; stroke-width: 3; fill: none; }
+      .n-round { fill: #111827; }
+      .n-white { fill: none; stroke: #ffffff; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+      .n-dark { fill: none; stroke: #111827; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+      .n-gray { fill: none; stroke: #4b5563; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+      .foot { fill: #6b7280; font-family: system-ui, -apple-system, sans-serif; font-size: 12px; }
+      .head { fill: #111827; font-family: system-ui, -apple-system, sans-serif; font-size: 22px; font-weight: 800; letter-spacing: -0.5px; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="800" height="400"/>
+
+  <text class="head" x="40" y="48">Notion Logo Evolution</text>
+
+  <!-- Panel 1: 2013–2016 Maker era -->
+  <rect class="card" x="40" y="76" width="158" height="226"/>
+  <text class="lbl" x="60" y="104">2013–2016</text>
+  <text class="year" x="60" y="126">Maker Group</text>
+  <rect x="70" y="146" width="98" height="78" rx="10" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2"/>
+  <text x="119" y="172" text-anchor="middle" style="font-family:system-ui; font-size:16px; font-weight:700; fill:#374151;">Maker</text>
+  <text x="119" y="194" text-anchor="middle" style="font-family:system-ui; font-size:11px; fill:#9ca3af;">productivity tool</text>
+  <text class="desc" x="60" y="258" style="width:120px;">Wordmark-led identity for the early note-taking experiment.</text>
+  <text class="desc" x="60" y="276">No standalone symbol yet.</text>
+
+  <!-- arrow -->
+  <path class="arrow" d="M 214 189 L 238 189"/>
+  <path d="M 234 184 L 242 189 L 234 194 Z" fill="#d1d5db"/>
+
+  <!-- Panel 2: 2016–2018 Launch N -->
+  <rect class="card" x="246" y="76" width="158" height="226"/>
+  <text class="lbl" x="266" y="104">2016–2018</text>
+  <text class="year" x="266" y="126">Launch era</text>
+  <rect x="276" y="146" width="98" height="78" rx="10" fill="#ffffff" stroke="#111827" stroke-width="3"/>
+  <path class="n-dark" d="M 304 166 C 302 190, 303 206, 306 210 C 308 214, 312 215, 314 211 L 344 168 C 347 164, 351 167, 350 171 L 342 210 C 341 214, 346 218, 349 214 C 352 210, 352 180, 350 166"/>
+  <text class="desc" x="266" y="258">Hand-drawn N debuts as the</text>
+  <text class="desc" x="266" y="276">app icon on launch.</text>
+
+  <!-- arrow -->
+  <path class="arrow" d="M 420 189 L 444 189"/>
+  <path d="M 440 184 L 448 189 L 440 194 Z" fill="#d1d5db"/>
+
+  <!-- Panel 3: 2018–2020 Refined -->
+  <rect class="card" x="452" y="76" width="158" height="226"/>
+  <text class="lbl" x="472" y="104">2018–2020</text>
+  <text class="year" x="472" y="126">Refinement</text>
+  <rect x="482" y="146" width="98" height="78" rx="24" fill="#111827"/>
+  <path class="n-white" d="M 510 166 C 508 190, 509 206, 512 210 C 514 214, 518 215, 520 211 L 550 168 C 553 164, 557 167, 556 171 L 548 210 C 547 214, 552 218, 555 214 C 558 210, 558 180, 556 166"/>
+  <text class="desc" x="472" y="258">The N settles into a rounded</text>
+  <text class="desc" x="472" y="276">black tile on every touchpoint.</text>
+
+  <!-- arrow -->
+  <path class="arrow" d="M 626 189 L 650 189"/>
+  <path d="M 646 184 L 654 189 L 646 194 Z" fill="#d1d5db"/>
+
+  <!-- Panel 4: 2020–present Current -->
+  <rect class="card" x="658" y="76" width="118" height="226"/>
+  <text class="lbl" x="678" y="104">Today</text>
+  <text class="year" x="678" y="126">Current mark</text>
+  <rect x="688" y="146" width="58" height="58" rx="14" fill="#111827"/>
+  <path class="n-white" d="M 703 162 C 702 178, 703 188, 705 190 C 706 192, 709 193, 710 190 L 729 163 C 731 160, 734 163, 733 165 L 727 190 C 726 193, 730 195, 732 192 C 734 189, 734 176, 733 162" stroke-width="6"/>
+  <text class="desc" x="678" y="258">Black tile, white hand-drawn N,</text>
+  <text class="desc" x="678" y="276">zero ornament.</text>
+
+  <text class="foot" x="40" y="344">Editorial reconstruction based on public references; simplified shapes, not official artwork.</text>
+  <text class="foot" x="40" y="364">The identity kept one idea — a hand-written letter N — and let everything else fall away.</text>
+</svg>

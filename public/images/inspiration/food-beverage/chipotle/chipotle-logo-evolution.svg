@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
+  <defs>
+    <linearGradient id="timelineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#7C4A03;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#7C4A03;stop-opacity:0.3"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1000" height="300" fill="#fafafa"/>
+  
+  <!-- Timeline base -->
+  <rect x="50" y="250" width="900" height="4" fill="url(#timelineGrad)" rx="2"/>
+  
+  <!-- Timeline dots -->
+  <circle cx="125" cy="252" r="8" fill="#7C4A03"/>
+  <circle cx="375" cy="252" r="8" fill="#7C4A03"/>
+  <circle cx="625" cy="252" r="8" fill="#7C4A03"/>
+  <circle cx="875" cy="252" r="8" fill="#7C4A03"/>
+  
+  <!-- Stage 1: 1993 - Simple Wordmark -->
+  <g transform="translate(125, 120)">
+    <!-- Simple text logo representation -->
+    <text x="0" y="0" 
+          font-family="Arial, sans-serif" 
+          font-size="20" 
+          font-weight="bold"
+          fill="#333" 
+          text-anchor="middle">CHIPOTLE</text>
+    <text x="0" y="20" 
+          font-family="Arial, sans-serif" 
+          font-size="10" 
+          fill="#666" 
+          text-anchor="middle">Mexican Grill</text>
+  </g>
+  <text x="125" y="280" 
+        font-family="Arial, sans-serif" 
+        font-size="12" 
+        fill="#7C4A03" 
+        text-anchor="middle"
+        font-weight="bold">1993</text>
+  
+  <!-- Stage 2: Late 1990s - Pepper Introduction -->
+  <g transform="translate(375, 110)">
+    <!-- Wordmark with pepper -->
+    <text x="0" y="0" 
+          font-family="Arial Rounded MT Bold, Arial, sans-serif" 
+          font-size="18" 
+          font-weight="bold"
+          fill="#7C4A03" 
+          text-anchor="middle">CHIPOTLE</text>
+    <!-- Small pepper icon next to text -->
+    <g transform="translate(-50, -35)">
+      <ellipse cx="0" cy="0" rx="12" ry="25" fill="#8B4513" transform="rotate(-30)"/>
+      <rect x="-3" y="-35" width="6" height="8" fill="#5D8A3E"/>
+    </g>
+  </g>
+  <text x="375" y="280" 
+        font-family="Arial, sans-serif" 
+        font-size="12" 
+        fill="#7C4A03" 
+        text-anchor="middle"
+        font-weight="bold">Late 1990s</text>
+  
+  <!-- Stage 3: 2009 - Circular Badge -->
+  <g transform="translate(625, 120)">
+    <!-- Circular badge -->
+    <circle cx="0" cy="0" r="50" fill="#7C4A03"/>
+    <circle cx="0" cy="0" r="42" fill="none" stroke="white" stroke-width="3"/>
+    <!-- Pepper icon -->
+    <ellipse cx="0" cy="-5" rx="15" ry="30" fill="white"/>
+    <rect x="-4" y="-38" width="8" height="10" fill="white"/>
+    <!-- Text -->
+    <text x="0" y="40" 
+          font-family="Arial Black, Arial, sans-serif" 
+          font-size="10" 
+          fill="white" 
+          text-anchor="middle"
+          letter-spacing="2">CHIPOTLE</text>
+  </g>
+  <text x="625" y="280" 
+        font-family="Arial, sans-serif" 
+        font-size="12" 
+        fill="#7C4A03" 
+        text-anchor="middle"
+        font-weight="bold">2009</text>
+  
+  <!-- Stage 4: Present - Simplified Modern -->
+  <g transform="translate(875, 120)">
+    <!-- Modern circular badge -->
+    <circle cx="0" cy="0" r="50" fill="#7C4A03"/>
+    <circle cx="0" cy="0" r="43" fill="none" stroke="white" stroke-width="2.5"/>
+    <!-- Simplified pepper icon -->
+    <path d="M -8 -35 
+             Q -15 -20 -15 0
+             Q -15 20 -5 30
+             Q 5 20 15 0
+             Q 15 -20 8 -35
+             Q 0 -40 -8 -35 Z"
+          fill="white"/>
+    <path d="M -4 -35 Q 0 -42 4 -35" fill="white"/>
+    <!-- Text -->
+    <text x="0" y="42" 
+          font-family="Arial Black, Arial, sans-serif" 
+          font-size="9" 
+          fill="white" 
+          text-anchor="middle"
+          letter-spacing="2">CHIPOTLE</text>
+  </g>
+  <text x="875" y="280" 
+        font-family="Arial, sans-serif" 
+        font-size="12" 
+        fill="#7C4A03" 
+        text-anchor="middle"
+        font-weight="bold">Present</text>
+  
+  <!-- Title -->
+  <text x="500" y="30" 
+        font-family="Arial, sans-serif" 
+        font-size="16" 
+        fill="#333" 
+        text-anchor="middle"
+        font-weight="bold">Logo Evolution Timeline</text>
+  
+  <!-- Arrows between stages -->
+  <g fill="#7C4A03" opacity="0.5">
+    <polygon points="200,252 190,247 190,257"/>
+    <polygon points="450,252 440,247 440,257"/>
+    <polygon points="700,252 690,247 690,257"/>
+  </g>
+</svg>
