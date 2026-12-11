@@ -80,13 +80,13 @@ export default function TermsPage() {
               Paid features may be offered as a one-time purchase or as a recurring subscription. Prices, billing frequency, and the included features are shown before checkout. Payments are processed by our payment provider, and you authorize the applicable charge when you complete checkout.
             </p>
             <ul className="list-disc list-inside mb-4 space-y-2">
-              <li><strong>Complete Logo Check (one-time purchase):</strong> the purchase is generally non-refundable after the check or report has been successfully completed. If the service cannot be delivered because of a technical failure on our side, contact us at <a href="mailto:support@logoreview.org" className="text-solar-amber hover:underline">support@logoreview.org</a> with the account email and payment details. We may issue a refund or restore the unused entitlement after reviewing the request.</li>
+              <li><strong>Complete Logo Check (one-time purchase):</strong> the purchase is generally non-refundable after the complete report has been successfully generated.</li>
               <li><strong>Plus and Pro subscriptions:</strong> you may cancel at any time from the account or subscription controls, or by contacting support. Cancellation stops the next renewal and normally takes effect at the end of the current paid billing period. You keep access to the paid features until that period ends unless we state otherwise.</li>
-              <li><strong>Subscription refunds:</strong> subscription charges are generally non-refundable once the relevant billing period has started, except where required by applicable law or where we determine that a material service failure prevented reasonable use of the paid service.</li>
+              <li><strong>Subscription refunds:</strong> subscription charges are generally non-refundable once the current billing period has started.</li>
               <li><strong>Failed analysis and Credits:</strong> if an analysis fails before a usable result is completed and the failure is attributable to the service, any reserved Credits for that analysis are automatically returned. A returned Credit is not a cash refund and does not cancel a separate subscription or payment.</li>
             </ul>
             <p className="mb-6">
-              Refund requests should be submitted promptly to support@logoreview.org and should include the account email, approximate purchase date, product, and a description of the problem. We may request reasonable information needed to locate and review the transaction. Nothing in this section limits any non-waivable consumer rights.
+              For non-delivery, duplicate charges, or platform failures affecting a one-time purchase or subscription, contact support@logoreview.org for a manual review. We may issue a refund or restore an unused entitlement after reviewing the request. Refund requests should be submitted promptly and include the account email, approximate purchase date, product, and a description of the problem. We may request reasonable information needed to locate and review the transaction. Nothing in this section limits your consumer rights under applicable law.
             </p>
 
             <h2 className="text-2xl font-semibold text-graphite-ink mt-8 mb-4">

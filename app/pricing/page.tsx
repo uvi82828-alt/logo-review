@@ -98,8 +98,7 @@ export default function PricingPage() {
                   Do you offer refunds?
                 </summary>
                 <p className="mt-2 text-muted-foreground">
-                  If you&apos;re not satisfied within the first 7 days, 
-                  contact us for a full refund. No questions asked.
+                  One-time Complete Logo Check purchases are generally non-refundable after the complete report is successfully generated. Subscription charges are generally non-refundable once the current billing period has started. For non-delivery, duplicate charges, or platform failures, contact support@logoreview.org for a manual review; we may issue a refund or restore an unused entitlement. This does not limit your consumer rights under applicable law.
                 </p>
               </details>
             </div>
