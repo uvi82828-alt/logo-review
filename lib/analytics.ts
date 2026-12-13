@@ -41,6 +41,22 @@ function sanitizeParams(params?: AnalyticsParams): SanitizedAnalyticsParams | un
   ) as SanitizedAnalyticsParams;
 }
 
+export function trackSiteEvent(name: string, props?: Record<string, string | number | boolean>) {
+  if (typeof window === 'undefined') return;
+  const payload = { name, path: window.location.pathname, props: props ?? {}, sid: '' };
+  const eventsWindow = window as Window & { __shipsiteEvents?: Array<{ name: string; path: string; at: string }> };
+  eventsWindow.__shipsiteEvents = eventsWindow.__shipsiteEvents ?? [];
+  eventsWindow.__shipsiteEvents.push({ name, path: payload.path, at: new Date().toISOString() });
+  const analyticsWindow = window as AnalyticsWindow;
+  analyticsWindow.gtag?.('event', name, payload.props);
+  analyticsWindow.plausible?.(name, { props: payload.props });
+  analyticsWindow.clarity?.('event', name);
+  analyticsWindow.clarity?.('set', 'funnel_step', name);
+  const body = JSON.stringify(payload);
+  if (navigator.sendBeacon) navigator.sendBeacon('/api/_site/events', new Blob([body], { type: 'application/json' }));
+  else void fetch('/api/_site/events', { method: 'POST', headers: { 'content-type': 'application/json' }, body, keepalive: true });
+}
+
 export function trackEvent(
   action: string,
   category: string,
