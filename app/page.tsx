@@ -109,6 +109,23 @@ export default function HomePage() {
           </div>
         </section>
 
+        <section className="bg-white py-16 md:py-20" aria-labelledby="logo-review-guide-heading">
+          <div className="container mx-auto max-w-5xl">
+            <div className="mx-auto max-w-3xl">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#D97706]">A practical first pass</p>
+              <h2 id="logo-review-guide-heading" className="mt-3 text-3xl font-bold tracking-tight text-graphite-ink md:text-4xl">A logo review checklist you can use</h2>
+              <p className="mt-4 text-base leading-7 text-zinc-600">Wondering how to review a logo? Start with its intended audience and use, then look for observable evidence rather than relying on personal taste. These checks follow the design feedback and evaluation dimensions used in our existing review guidance.</p>
+              <ol className="mt-8 space-y-5">
+                <li className="border-t border-[#E8E1D6] pt-5"><h3 className="font-semibold text-[#18181B]">1. Check the first read and distinctiveness</h3><p className="mt-2 text-sm leading-6 text-zinc-600">View the mark briefly. Is the symbol or wordmark easy to recognize, and does it have a clear hierarchy? Compare it with relevant competitors at the same size to spot possible confusion, as described in our <Link href="/blog/how-to-review-a-logo-design" className="font-medium text-[#B45309] underline underline-offset-4">logo review guide</Link>.</p></li>
+                <li className="border-t border-[#E8E1D6] pt-5"><h3 className="font-semibold text-[#18181B]">2. Test practical variations</h3><p className="mt-2 text-sm leading-6 text-zinc-600">Check small sizes, contrast on light and dark backgrounds, grayscale, typography, and balance. Consider the real places the logo will appear, such as a mobile header or social avatar. Our <Link href="/evaluation-criteria" className="font-medium text-[#B45309] underline underline-offset-4">evaluation criteria</Link> explain these review dimensions.</p></li>
+                <li className="border-t border-[#E8E1D6] pt-5"><h3 className="font-semibold text-[#18181B]">3. Turn observations into useful feedback</h3><p className="mt-2 text-sm leading-6 text-zinc-600">Describe what you noticed, where it matters, and the smallest change that could address it. For more prompts, use the <Link href="/blog/logo-design-checklist" className="font-medium text-[#B45309] underline underline-offset-4">logo design checklist</Link>; then use the review tool for a structured first pass.</p></li>
+              </ol>
+              <p className="mt-6 text-sm leading-6 text-zinc-600">For logo design feedback on your own mark, upload it in the existing free review tool to receive an overall score, key issues, and recommendations. The result is a starting point for discussion, not a substitute for your brand context.</p>
+              <Link href="#logo-review" className="mt-5 inline-flex min-h-11 items-center justify-center rounded-xl bg-[#18181B] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-[#27272A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24] focus-visible:ring-offset-2">Use the logo review tool <span aria-hidden="true" className="ml-2 text-[#FBBF24]">→</span></Link>
+            </div>
+          </div>
+        </section>
+
         {/* Pricing lead-in CTA */}
         <section className="bg-[#18181B] px-6 py-14 text-center text-white" aria-labelledby="pricing-cta-heading">
           <div className="mx-auto max-w-3xl">
