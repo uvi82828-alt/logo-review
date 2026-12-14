@@ -7,7 +7,7 @@ import { signIn, useSession } from 'next-auth/react';
 import { UploadZone } from '@/components/upload-zone';
 import { BrandInfoForm } from '@/components/brand-info-form';
 import { Loader2, X } from 'lucide-react';
-import { analytics } from '@/lib/analytics';
+import { analytics, trackSiteEvent } from '@/lib/analytics';
 import { type AiModelId } from '@/lib/ai-models';
 import { COMPLETE_CHECK_COST, QUICK_REVIEW_COST } from '@/lib/entitlements';
 import type { BrandInfo, AnalysisGoal } from '@/lib/types';
@@ -158,6 +158,7 @@ export function LogoAnalysisFlow() {
     setState('analyzing');
     setIsAnalyzing(true);
     analytics.trackAnalyzeStart();
+    trackSiteEvent('task_start');
 
     try {
       // The AI review uses the original uploaded preview. Do not run the
@@ -205,11 +206,13 @@ export function LogoAnalysisFlow() {
       }
 
       analytics.trackAnalyzeSuccess(result.data.id, result.data.overall_score);
+      trackSiteEvent('task_complete');
       window.sessionStorage.setItem(`logo-review:${result.data.id}`, JSON.stringify(result.data));
       router.push(`/report/${result.data.id}`);
     } catch (error) {
       console.error('Analysis error:', error);
       analytics.trackAnalyzeError(error instanceof Error ? error.message : 'Unknown error');
+      trackSiteEvent('task_error', { reason: 'analysis_failed' });
       const reason = error instanceof Error ? error.message : 'Unknown error';
       alert(
         reason && reason !== 'Analysis failed'
