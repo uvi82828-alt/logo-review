@@ -41,6 +41,9 @@ export default function HomePage() {
                 <p className="mb-8 text-lg text-muted-foreground md:text-xl">
                   Get an overall score, key issues, and clear recommendations for your logo in about 30 seconds.
                 </p>
+                <Link href="/logo-checker" className="mb-6 inline-flex min-h-11 w-fit items-center justify-center rounded-xl bg-[#18181B] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-[#27272A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24] focus-visible:ring-offset-2">
+                  Try the Logo Checker <span aria-hidden="true" className="ml-2 text-[#FBBF24]">→</span>
+                </Link>
                 <div className="flex flex-wrap gap-4">
                   <div className="flex items-center gap-2 text-sm text-muted-foreground">
                     <CheckCircle2 className="h-5 w-5 text-success-green" />
