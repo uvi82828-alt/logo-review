@@ -157,3 +157,18 @@
 .blog-prose li { margin: .5rem 0; padding-left: .25rem; }
 .blog-prose figure { line-height: 1.5; }
 @media (max-width: 640px) { .blog-prose { font-size: 1rem; line-height: 1.85; } .blog-prose h2 { margin-top: 2.75rem; font-size: 1.35rem; } }
+
+/* Dark-mode text contrast fixes limited to the examples and blog routes. */
+@custom-variant dark (&:is(.dark *));
+.dark:has(main a[href^="/examples/"]) main,
+.dark:has(main a[href^="/blog/"]) main {
+  color: #F8FAFC;
+}
+.dark:has(main a[href^="/examples/"]) main :is(.text-graphite-ink, .text-slate-gray, .text-muted-foreground),
+.dark:has(main a[href^="/blog/"]) main :is(.text-graphite-ink, .text-slate-gray, .text-muted-foreground) {
+  color: #F8FAFC;
+}
+.dark:has(main a[href^="/examples/"]) main :is(.bg-white, .bg-whisper-gray, .bg-white *) :is(.text-graphite-ink, .text-slate-gray, .text-muted-foreground),
+.dark:has(main a[href^="/blog/"]) main :is(.bg-white, .bg-whisper-gray, .bg-white *) :is(.text-graphite-ink, .text-slate-gray, .text-muted-foreground) {
+  color: #18181B;
+}
