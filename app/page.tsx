@@ -68,6 +68,74 @@ export default function HomePage() {
           </div>
         </section>
 
+        <section className="bg-white py-16 md:py-20" aria-labelledby="logo-scenarios-heading">
+          <div className="container mx-auto max-w-5xl">
+            <div className="mx-auto mb-10 max-w-3xl text-center">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#D97706]">Logo checks for real work</p>
+              <h2 id="logo-scenarios-heading" className="mt-3 text-3xl font-bold tracking-tight text-graphite-ink md:text-4xl">Choose a logo review for the task at hand</h2>
+              <p className="mt-3 text-base leading-7 text-zinc-600">Use the AI Logo Review to discuss design feedback and revision priorities; use the real-world checks to inspect practical placements and file readiness before a decision.</p>
+            </div>
+            <div className="grid gap-5 md:grid-cols-3">
+              <article className="rounded-2xl border border-[#E8E1D6] bg-[#FFFEFC] p-6">
+                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#B45309]">01 · Client revisions</p>
+                <h3 className="mt-3 text-xl font-semibold tracking-tight text-[#18181B]">Give a client clear logo revision feedback</h3>
+                <p className="mt-3 text-sm leading-6 text-zinc-600">When a client asks for revisions, use the AI Logo Review to assess clarity, composition, color, typography, and distinctiveness. Discuss the findings against the brief, separate observed issues from personal preference, and agree on the most useful changes to try.</p>
+                <Link href="/logo-checker" className="mt-5 inline-flex min-h-11 items-center font-semibold text-[#B45309] underline underline-offset-4">Upload a logo for a review <span aria-hidden="true" className="ml-2">→</span></Link>
+              </article>
+              <article className="rounded-2xl border border-[#E8E1D6] bg-[#FFFEFC] p-6">
+                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#B45309]">02 · Before buying or printing</p>
+                <h3 className="mt-3 text-xl font-semibold tracking-tight text-[#18181B]">Check a logo before you buy or print</h3>
+                <p className="mt-3 text-sm leading-6 text-zinc-600">Before approving a purchase or print run, use the real-world checks to inspect small-size legibility, backgrounds, grayscale, and file readiness. These checks help flag issues to resolve before production; confirm final print specifications with your printer.</p>
+                <Link href="/tools/file-resolution-readiness" className="mt-5 inline-flex min-h-11 items-center font-semibold text-[#B45309] underline underline-offset-4">Open the existing readiness check <span aria-hidden="true" className="ml-2">→</span></Link>
+              </article>
+              <article className="rounded-2xl border border-[#E8E1D6] bg-[#FFFEFC] p-6">
+                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#B45309]">03 · Taking over an existing brand</p>
+                <h3 className="mt-3 text-xl font-semibold tracking-tight text-[#18181B]">Review a logo when you inherit an older brand</h3>
+                <p className="mt-3 text-sm leading-6 text-zinc-600">When taking over an older brand, use brand logo analysis to review clarity, scalability, color, typography, accessibility, uniqueness, and competitor differentiation. Then use the AI Logo Review for focused design feedback, or real-world checks to see how the current mark performs in practical placements.</p>
+                <Link href="/tools/brand-logo-analysis" className="mt-5 inline-flex min-h-11 items-center font-semibold text-[#B45309] underline underline-offset-4">Open brand logo analysis <span aria-hidden="true" className="ml-2">→</span></Link>
+              </article>
+            </div>
+            <div className="mt-8 border-t border-[#E8E1D6] pt-6 text-center">
+              <p className="mx-auto max-w-2xl text-sm leading-6 text-zinc-600">The homepage review is a quick AI design assessment for feedback and revision discussions. For checks across small sizes, backgrounds, grayscale, avatars, headers, and file readiness, use the existing real-world readiness tool.</p>
+              <div className="mt-4 flex flex-wrap justify-center gap-3">
+                <Link href="/logo-checker" className="inline-flex min-h-12 items-center justify-center rounded-xl bg-[#18181B] px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-[#27272A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24] focus-visible:ring-offset-2">Use the AI Logo Review <span aria-hidden="true" className="ml-2 text-[#FBBF24]">→</span></Link>
+                <Link href="/tools/file-resolution-readiness" className="inline-flex min-h-12 items-center justify-center rounded-xl border border-[#18181B] px-6 py-3 text-sm font-bold text-[#18181B] transition-colors hover:bg-[#F7F4EE] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D97706] focus-visible:ring-offset-2">Run real-world checks <span aria-hidden="true" className="ml-2">→</span></Link>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-[#F7F4EE] py-16 md:py-20" aria-labelledby="logo-tester-workflow-heading">
+          <div className="container mx-auto max-w-5xl">
+            <div className="mx-auto mb-10 max-w-3xl text-center">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#D97706]">A practical logo tester workflow</p>
+              <h2 id="logo-tester-workflow-heading" className="mt-3 text-3xl font-bold tracking-tight text-graphite-ink md:text-4xl">Test your logo, understand the review, and choose what to change</h2>
+              <p className="mt-3 text-base leading-7 text-zinc-600">Use the existing AI Logo Review as a structured first pass. Treat its findings as input for your design judgment and brand context.</p>
+            </div>
+            <ol className="grid gap-6 md:grid-cols-3">
+              <li className="border-t border-[#DCD8D0] pt-5">
+                <p className="text-xs font-semibold tracking-[0.12em] text-[#D97706]">01 · Submit your logo</p>
+                <h3 className="mt-3 text-xl font-semibold tracking-tight text-[#18181B]">Upload the mark you want to test</h3>
+                <p className="mt-3 text-sm leading-6 text-zinc-600">Submit a JPG, PNG, or SVG in the online review tool. Start with the version you are considering and the intended use in mind.</p>
+              </li>
+              <li className="border-t border-[#DCD8D0] pt-5">
+                <p className="text-xs font-semibold tracking-[0.12em] text-[#D97706]">02 · Understand the score and findings</p>
+                <h3 className="mt-3 text-xl font-semibold tracking-tight text-[#18181B]">Read the evidence behind the result</h3>
+                <p className="mt-3 text-sm leading-6 text-zinc-600">Use the overall score as a summary, then review the reported strengths, potential issues, and recommendations across clarity, composition, color, and distinctiveness. Check which observations matter for your brief rather than treating a score as a verdict.</p>
+              </li>
+              <li className="border-t border-[#DCD8D0] pt-5">
+                <p className="text-xs font-semibold tracking-[0.12em] text-[#D97706]">03 · Set revision priorities</p>
+                <h3 className="mt-3 text-xl font-semibold tracking-tight text-[#18181B]">Choose the most useful next change</h3>
+                <p className="mt-3 text-sm leading-6 text-zinc-600">Start with issues that affect recognition or clarity in the logo’s intended use. Separate actionable findings from subjective preferences, choose a focused change to try, and review the revised mark against the same goals.</p>
+              </li>
+            </ol>
+            <div className="mt-8 border-t border-[#DCD8D0] pt-6 text-center">
+              <p className="mx-auto max-w-2xl text-sm leading-6 text-zinc-600">Ready to submit a mark and work through its score and findings? Return to the existing online AI Logo Review.</p>
+              <Link href="/logo-checker" className="mt-4 inline-flex min-h-12 items-center justify-center rounded-xl bg-[#18181B] px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-[#27272A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24] focus-visible:ring-offset-2">Open the online Logo Checker <span aria-hidden="true" className="ml-2 text-[#FBBF24]">→</span></Link>
+            </div>
+          </div>
+        </section>
+
         <SampleLogoReview />
         <RealWorldFailureExamples />
         <CompleteCheckPreview />
