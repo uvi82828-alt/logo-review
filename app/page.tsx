@@ -72,6 +72,33 @@ export default function HomePage() {
         <RealWorldFailureExamples />
         <CompleteCheckPreview />
 
+        <section className="bg-[#F7F4EE] py-16 md:py-20" aria-labelledby="logo-check-scenarios-heading">
+          <div className="container mx-auto max-w-5xl">
+            <div className="mx-auto mb-10 max-w-2xl text-center">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#D97706]">Logo checker scenarios</p>
+              <h2 id="logo-check-scenarios-heading" className="mt-3 text-3xl font-bold tracking-tight text-graphite-ink md:text-4xl">Check your logo where it will actually appear</h2>
+              <p className="mt-3 text-base leading-7 text-zinc-600">Choose a real-world check to see whether your logo is ready for common digital placements.</p>
+            </div>
+            <div className="grid gap-5 md:grid-cols-3">
+              <article className="flex flex-col rounded-2xl border border-[#E8E1D6] bg-white p-6">
+                <h3 className="text-xl font-semibold tracking-tight text-[#18181B]">Will it stay legible when small?</h3>
+                <p className="mt-3 flex-1 text-sm leading-6 text-zinc-600">Review 128, 64, 32, and 16px versions to spot fine details or lettering that may lose clarity at compact sizes.</p>
+                <Link href="/tools/file-resolution-readiness" className="mt-5 inline-flex min-h-11 items-center font-semibold text-[#B45309] underline underline-offset-4">Run the small-size check <span aria-hidden="true" className="ml-2">→</span></Link>
+              </article>
+              <article className="flex flex-col rounded-2xl border border-[#E8E1D6] bg-white p-6">
+                <h3 className="text-xl font-semibold tracking-tight text-[#18181B]">Will it work as a social avatar?</h3>
+                <p className="mt-3 flex-1 text-sm leading-6 text-zinc-600">Check a fixed square crop and circular mask for lost artwork, then review icon recognition and wordmark readability at 64px.</p>
+                <Link href="/tools/file-resolution-readiness" className="mt-5 inline-flex min-h-11 items-center font-semibold text-[#B45309] underline underline-offset-4">Run the social-avatar check <span aria-hidden="true" className="ml-2">→</span></Link>
+              </article>
+              <article className="flex flex-col rounded-2xl border border-[#E8E1D6] bg-white p-6">
+                <h3 className="text-xl font-semibold tracking-tight text-[#18181B]">Will it fit a website header?</h3>
+                <p className="mt-3 flex-1 text-sm leading-6 text-zinc-600">Review fixed desktop and mobile navigation previews for logo height, horizontal space, wordmark visibility, and tagline fit.</p>
+                <Link href="/tools/file-resolution-readiness" className="mt-5 inline-flex min-h-11 items-center font-semibold text-[#B45309] underline underline-offset-4">Run the website-header check <span aria-hidden="true" className="ml-2">→</span></Link>
+              </article>
+            </div>
+          </div>
+        </section>
+
         <section className="bg-white py-16 md:py-20" aria-labelledby="choose-check-heading">
           <div className="container mx-auto max-w-5xl">
             <div className="mx-auto mb-10 max-w-2xl text-center">
