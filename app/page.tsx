@@ -31,10 +31,10 @@ export default function HomePage() {
         {/* Hero Section with Tool Preview */}
         <section className="relative overflow-hidden bg-[#FCFBF9]">
           <div aria-hidden="true" className="pointer-events-none absolute right-[-8rem] top-[33rem] z-0 h-[19rem] w-[19rem] rounded-full blur-3xl lg:right-[8%] lg:top-16 lg:h-[31rem] lg:w-[31rem]" style={{ backgroundColor: 'rgba(217, 119, 6, 0.12)' }} />
-          <div className="container relative z-10 py-16 md:py-24">
-            <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
+          <div className="container relative z-10 py-4 md:py-24">
+            <div className="grid gap-4 md:gap-12 lg:grid-cols-2 lg:gap-16">
               {/* Left: Value Proposition */}
-              <div className="flex flex-col justify-center">
+              <div className="order-2 flex flex-col justify-center lg:order-1">
                 <h1 className="mb-6 text-4xl font-bold leading-tight tracking-tight text-graphite-ink md:text-5xl lg:text-6xl">
                   Get a Free AI Logo Review in 30 Seconds
                 </h1>
@@ -61,8 +61,34 @@ export default function HomePage() {
               </div>
 
               {/* Right: Upload Tool Preview */}
-              <div id="logo-review" className="flex flex-col scroll-mt-24">
+              <div id="logo-review" className="order-1 flex flex-col scroll-mt-24 lg:order-2">
                 <LogoAnalysisFlow />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-white py-12 md:py-16" aria-labelledby="logo-background-grayscale-heading">
+          <div className="container mx-auto max-w-5xl">
+            <div className="mx-auto max-w-3xl">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#D97706]">Logo review · background and grayscale tests</p>
+              <h2 id="logo-background-grayscale-heading" className="mt-3 text-3xl font-bold tracking-tight text-graphite-ink md:text-4xl">What a logo background test shows</h2>
+              <p className="mt-4 text-base leading-7 text-zinc-600">Complete Logo Check places a transparent logo on four preview surfaces: white, light neutral, mid-gray, and dark. Its local visibility check reports a status for each surface; an optional AI review can add observations about clarity, lettering, symbol separation, visible edges, colors, and whether a reversed variant may be needed. A logo with a fixed image background may be skipped because the logo cannot be reliably separated automatically.</p>
+
+              <h3 className="mt-8 text-xl font-semibold tracking-tight text-[#18181B]">Light and dark background examples</h3>
+              <p className="mt-3 text-sm leading-6 text-zinc-600">The existing MARÉA example shows the mark working on a light surface and losing visibility on a dark one. This illustrates why the same artwork can have different results across surfaces; it is an example, not a claim that every logo will receive that outcome.</p>
+
+              <h3 className="mt-8 text-xl font-semibold tracking-tight text-[#18181B]">How to understand a logo grayscale test result</h3>
+              <p className="mt-3 text-sm leading-6 text-zinc-600">The grayscale check compares the original with a grayscale version and evaluates icon recognition, wordmark readability, and internal detail contrast. PASS means these remain clear; WARNING means the logo is recognizable but some detail loses contrast; FAIL means the icon or wordmark becomes materially unreadable or key structure disappears. These statuses describe this visual check, not print suitability or overall design quality.</p>
+
+              <h3 className="mt-8 text-xl font-semibold tracking-tight text-[#18181B]">Turn a finding into a next step</h3>
+              <p className="mt-3 text-sm leading-6 text-zinc-600">Use the specific surface or grayscale finding to decide what to review: for example, compare a surface-specific light or reversed variant on the affected background, or strengthen separation where grayscale details merge. Export and review the revised artwork in the same scenario; treat the result as evidence for your decision, not an automatic redesign.</p>
+
+              <h3 className="mt-8 text-xl font-semibold tracking-tight text-[#18181B]">Return to the homepage to upload and check</h3>
+              <p className="mt-3 text-sm leading-6 text-zinc-600">Use the AI Logo Review for design feedback and revision ideas. For the existing background and grayscale checks alongside the other real-world checks, choose Complete Logo Check.</p>
+              <div className="mt-5 flex flex-wrap gap-3">
+                <Link href="#logo-review" className="inline-flex min-h-11 items-center justify-center rounded-xl bg-[#18181B] px-5 py-3 text-sm font-bold text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24] focus-visible:ring-offset-2">Upload for AI Logo Review <span aria-hidden="true" className="ml-2 text-[#FBBF24]">→</span></Link>
+                <Link href="/tools/file-resolution-readiness" className="inline-flex min-h-11 items-center justify-center rounded-xl border border-[#18181B] px-5 py-3 text-sm font-bold text-[#18181B] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D97706] focus-visible:ring-offset-2">Run Complete Logo Check <span aria-hidden="true" className="ml-2">→</span></Link>
               </div>
             </div>
           </div>
