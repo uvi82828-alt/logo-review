@@ -68,6 +68,26 @@ export default function HomePage() {
           </div>
         </section>
 
+        <section className="bg-white py-12 md:py-16" aria-labelledby="logo-analysis-results-heading">
+          <div className="container mx-auto max-w-5xl">
+            <div className="mx-auto max-w-3xl">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#D97706]">Logo analysis · reading a review</p>
+              <h2 id="logo-analysis-results-heading" className="mt-3 text-3xl font-bold tracking-tight text-graphite-ink md:text-4xl">Start with the logo analysis results shown on the page</h2>
+              <p className="mt-4 text-base leading-7 text-zinc-600">Read the overall score as a summary, then look at the displayed strengths, issues, and recommendations. Use those visible findings to decide what deserves a closer look for your intended use.</p>
+
+              <h3 className="mt-8 text-xl font-semibold tracking-tight text-[#18181B]">Fictional example: choose a next step from the result</h3>
+              <p className="mt-3 text-sm leading-6 text-zinc-600"><strong>Fictional demonstration, not a real review:</strong> if a result shown on the page notes that supporting details feel crowded around a wordmark, you could try simplifying a few details and then compare the revised design with the same concern in mind. This illustrates how to respond to that displayed observation; it does not report a new check or result.</p>
+
+              <h3 className="mt-8 text-xl font-semibold tracking-tight text-[#18181B]">Demo boundary: not a customer testimonial or an unshown check</h3>
+              <p className="mt-3 text-sm leading-6 text-zinc-600">This fictional demonstration is not a customer review or testimonial. It explains only the kind of result actually displayed on this page and does not imply that any unshown or unverified checks were performed.</p>
+
+              <h3 className="mt-8 text-xl font-semibold tracking-tight text-[#18181B]">Return to the tool and review your own logo</h3>
+              <p className="mt-3 text-sm leading-6 text-zinc-600">Upload your logo to see its own review results and consider the displayed findings in your brand context.</p>
+              <Link href="#logo-review" className="mt-5 inline-flex min-h-11 items-center justify-center rounded-xl bg-[#18181B] px-5 py-3 text-sm font-bold text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24] focus-visible:ring-offset-2">Review your logo <span aria-hidden="true" className="ml-2 text-[#FBBF24]">→</span></Link>
+            </div>
+          </div>
+        </section>
+
         <section className="bg-white py-12 md:py-16" aria-labelledby="logo-background-grayscale-heading">
           <div className="container mx-auto max-w-5xl">
             <div className="mx-auto max-w-3xl">
