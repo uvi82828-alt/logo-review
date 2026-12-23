@@ -48,7 +48,6 @@ export async function POST(request: Request) {
     await db.prepare(
       'INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?)',
     ).bind(id, body.name, body.path, JSON.stringify(safeProps(body.props)), new Date().toISOString(), sid).run();
-    await db.prepare("DELETE FROM shipsite_events WHERE occurred_at < ?").bind(new Date(Date.now() - 90 * 86400_000).toISOString()).run();
     return NextResponse.json({ success: true }, { status: 201 });
   } catch {
     return NextResponse.json({ success: false, error: 'Unable to store event.' }, { status: 503 });
