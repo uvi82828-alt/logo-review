@@ -2,10 +2,11 @@
 
 import Script from 'next/script';
 import { usePathname, useSearchParams } from 'next/navigation';
-import { Suspense, useEffect } from 'react';
+import { Suspense, useEffect, useRef } from 'react';
 import { useCookieConsent } from './cookie-consent-context';
 
 const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || 'G-GJ1VGNL9D3';
+const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || 'GTM-N7JW2RJV';
 
 type GoogleAnalyticsWindow = Window & {
   gtag?: (...args: unknown[]) => void;
@@ -14,8 +15,14 @@ type GoogleAnalyticsWindow = Window & {
 function GoogleAnalyticsPageView() {
   const pathname = usePathname();
   const searchParams = useSearchParams();
+  const isInitialRender = useRef(true);
 
   useEffect(() => {
+    if (isInitialRender.current) {
+      isInitialRender.current = false;
+      return;
+    }
+
     const analyticsWindow = window as GoogleAnalyticsWindow;
     if (!GA_MEASUREMENT_ID || !analyticsWindow.gtag) return;
 
@@ -30,6 +37,20 @@ function GoogleAnalyticsPageView() {
 
 export function GoogleAnalytics() {
   const { hasConsent } = useCookieConsent();
+
+  useEffect(() => {
+    if (process.env.NODE_ENV === 'development' || !hasConsent || !GTM_ID) return;
+
+    const existing = document.querySelector<HTMLScriptElement>(
+      `script[src="https://www.googletagmanager.com/gtm.js?id=${GTM_ID}"]`,
+    );
+    if (existing) return;
+
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`;
+    document.head.appendChild(script);
+  }, [hasConsent]);
   
   if (process.env.NODE_ENV === 'development' || !GA_MEASUREMENT_ID || !hasConsent) {
     return null;
