@@ -8,7 +8,7 @@ const FORBIDDEN_EVENTS = new Set([
 const ALLOWED_PROPS = new Set([
   'entrance', 'referrer', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content',
   'returning', 'retry', 'probe', 'reason', 'plan', 'plan_id', 'offer_id', 'variant',
-  'moment', 'where', 'attempt_id',
+  'moment', 'where',
 ]);
 
 function safeProps(value: unknown): Record<string, string | number | boolean> {
@@ -32,7 +32,7 @@ export async function POST(request: Request) {
   if (FORBIDDEN_EVENTS.has(body.name)) {
     return NextResponse.json({ success: false, error: 'This event is recorded by the payment system only.' }, { status: 400 });
   }
-  if (typeof body.path !== 'string' || !body.path.startsWith('/') || body.path.length > 500) {
+  if (typeof body.path !== 'string' || !body.path.startsWith('/') || body.path.length > 500 || /[?#]/.test(body.path)) {
     return NextResponse.json({ success: false, error: 'Invalid path.' }, { status: 400 });
   }
   const sid = typeof body.sid === 'string' && /^[a-f0-9]{16}$/.test(body.sid) ? body.sid : '';
@@ -50,6 +50,18 @@ export async function POST(request: Request) {
     // Build markers are sourced only from trusted Worker bindings. Never retain
     // browser-provided site_version_id or site_commit_sha values.
     const deploymentVersion = bindings.SHIPSITE_EVENT_VERSION;
+    if (typeof deploymentVersion === 'string' && /^[a-zA-Z0-9._-]{1,80}$/.test(deploymentVersion)) {
+      props.site_version_id = deploymentVersion;
+    } else {
+      const deploymentCommit = bindings.SHIPSITE_EVENT_COMMIT_SHA;
+      if (typeof deploymentCommit === 'string' && /^[a-f0-9]{40}$/.test(deploymentCommit)) {
+        props.site_commit_sha = deploymentCommit;
+      }
+    }
+    // Browser-supplied marker fields are never retained, including when no
+    // trusted deployment marker is available.
+    delete props.site_version_id;
+    delete props.site_commit_sha;
     if (typeof deploymentVersion === 'string' && /^[a-zA-Z0-9._-]{1,80}$/.test(deploymentVersion)) {
       props.site_version_id = deploymentVersion;
     } else {
